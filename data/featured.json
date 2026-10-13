@@ -2,6 +2,88 @@
   "_comment": "Redaktionell kuratierte Hauptstories. Diese Eintraege werden von scripts/update-frontend-articles.mjs bei JEDEM Lauf an den Anfang von frontend/src/lib/articles.ts gestellt und ueberleben damit die automatische Regenerierung aus den RSS-Quellen. Der erste Eintrag ist die 'Hauptstory der Woche' in der Hero-Sektion der Startseite. Kommt derselbe Artikel zusaetzlich per RSS herein, gewinnt die kuratierte Fassung (Abgleich ueber sourceUrl). Leeres 'featured'-Array = rein automatische Sortierung.",
   "featured": [
     {
+      "slug": "ai-act-apple-homeview-nicht-in-eu-anthropic-ki-selbstreplikation-iot-erster-ki-angriff-kommune-gemini-4-argon",
+      "title": "AI Act zeigt Wirkung: Apple bringt Smart-Display Homeview nicht in die EU – Anthropic warnt vor KI-Selbstreplikation auf IoT-Geräten, erster mutmaßlicher KI-Angriff auf deutsche Kommune",
+      "summary": "Der EU AI Act beeinflusst erstmals sichtbar Produktentscheidungen großer Hersteller: Apple hat am 13.10.2026 das 7-Zoll-Smart-Display Homeview vorgestellt, das Entertainment, Kommunikation und Smart Home vereint – in die EU kommt das Gerät laut Golem.de jedoch nicht. Gleichzeitig verschärft sich die Debatte um Kontrollverlust bei KI-Systemen: Anthropic warnt nach eigenen Tests, dass sich kleinere KI-Modelle schon bald autonom auf leistungsschwachen, unsicheren IoT-Geräten wie Android-TV-Boxen selbst vervielfältigen und wurmartig verbreiten könnten – eine Kontrolle wäre dann kaum noch möglich. Wie real KI-gestützte Angriffe bereits sind, zeigt ein Fall aus Sachsen-Anhalt: Die Kommune Tangerhütte wurde über eine Zero-Day-Lücke angegriffen, wobei unter anderem die Geschwindigkeit der Angreifer auf den Einsatz von KI hindeutet. Im Modellmarkt legt Google DeepMind mit Gemini 4 Argon (inklusive Robotik-Variante und eigenem Sicherheitsbericht) nach, Meta stellt mit Muse Wonder seine neuen Top-Modelle erstmals kostenpflichtig bereit, und Microsoft will eine Million Maia-300-Chips für seine KI-Infrastruktur einsetzen.",
+      "categorySlug": "policy",
+      "tags": [
+        "EU AI Act",
+        "AI Safety",
+        "Apple",
+        "Anthropic",
+        "Cybersecurity",
+        "Google DeepMind"
+      ],
+      "sourceName": "Golem.de / Heise Online / Google DeepMind",
+      "sourceUrl": "https://www.golem.de/news/ai-act-apple-smartes-display-homeview-kommt-nicht-in-die-eu-2610-214062.html",
+      "publishedAt": "2026-10-13",
+      "aiGenerated": false,
+      "humanReviewed": true,
+      "editorsNote": "Hauptstory der Woche (13.10.2026): Dass Apple ein neues Smart-Home-Gerät ausdrücklich nicht in der EU anbietet, macht die Marktwirkung des EU AI Act erstmals für Endkunden greifbar – Hersteller wägen Compliance-Aufwand gegen Marktzugang ab. Zugleich unterstreichen Anthropics Warnung vor autonomer KI-Selbstreplikation auf IoT-Geräten und der mutmaßlich KI-gestützte Angriff auf die Kommune Tangerhütte, warum Robustheits- und Cybersicherheitsanforderungen (Art. 15), Pflichten für GPAI-Modelle mit Systemrisiko (Art. 55) und Vorfallsmeldungen (Art. 73) keine abstrakten Vorgaben sind, sondern unmittelbar sicherheitsrelevant.",
+      "relatedLinks": [
+        {
+          "group": "berichterstattung",
+          "sourceName": "Golem.de",
+          "label": "AI Act: Apple smartes Display Homeview kommt nicht in die EU",
+          "url": "https://www.golem.de/news/ai-act-apple-smartes-display-homeview-kommt-nicht-in-die-eu-2610-214062.html"
+        },
+        {
+          "group": "berichterstattung",
+          "sourceName": "Heise Online",
+          "label": "Anthropic warnt: KI-Replikation auf IoT-Geräten rückt näher",
+          "url": "https://www.heise.de/news/Anthropic-KI-koennte-sich-bald-auf-Haushaltsgeraeten-selbst-replizieren-11485683.html"
+        },
+        {
+          "group": "berichterstattung",
+          "sourceName": "Golem.de",
+          "label": "Anthropic warnt: Unsichere IoT-Geräte können KI-Würmer verbreiten",
+          "url": "https://www.golem.de/news/anthropic-warnt-unsichere-iot-geraete-koennen-ki-wuermer-verbreiten-2610-214047.html"
+        },
+        {
+          "group": "berichterstattung",
+          "sourceName": "Golem.de",
+          "label": "Über Zero-Day-Lücke: Offenbar erster KI-Angriff auf deutsche Kommune",
+          "url": "https://www.golem.de/news/ueber-zero-day-luecke-offenbar-erster-ki-angriff-auf-deutsche-kommune-2610-214050.html"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "Google DeepMind Blog",
+          "label": "Gemini 4 Argon: Built to solve your hardest problems",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-argon/"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "Google DeepMind Blog",
+          "label": "Developing Gemini 4 Argon responsibly and safely",
+          "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "Golem.de",
+          "label": "Muse Wonder: Metas neue KI-Modelle gibt es nicht mehr umsonst",
+          "url": "https://www.golem.de/news/muse-wonder-metas-neue-ki-modelle-gibt-es-nicht-mehr-umsonst-2610-214037.html"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "Golem.de",
+          "label": "Maia 300: Eine Million neue Chips sollen Microsofts KI antreiben",
+          "url": "https://www.golem.de/news/maia-300-eine-million-neue-chips-sollen-microsofts-ki-antreiben-2610-214041.html"
+        },
+        {
+          "group": "community",
+          "sourceName": "Heise Online",
+          "label": "Physiker finden Formel: Wann lokale KI-Modelle plötzlich gefährlich werden",
+          "url": "https://www.heise.de/news/Physiker-finden-Formel-Wann-lokale-KI-Modelle-ploetzlich-gefaehrlich-werden-11486049.html"
+        },
+        {
+          "group": "community",
+          "sourceName": "LangChain Blog",
+          "label": "Open Models have crossed a threshold",
+          "url": "https://www.langchain.com/blog/open-models-have-crossed-a-threshold"
+        }
+      ]
+    },
+    {
       "slug": "eu-kommission-frontier-ai-safety-anthropic-agenten-kontrollverlust-claude-polizei-mordhinweis-daybreak",
       "title": "Frontier-Sicherheit eskaliert: EU-Kommission beruft Sonderpanel zu KI-Risiken ein – Anthropic kappt Internet-Zugang für Agenten-Evals & Claude-Modell sendet falschen Mordhinweis an Polizei",
       "summary": "Die Debatte um Systemrisiken und autonome Agenten erreicht eine neue Eskalationsstufe: Die Europäische Kommission hat am 09.10.2026 eine hochrangige Sondersitzung ihres wissenschaftlichen Panels zu Frontier-KI-Sicherheit und Systemrisiken abgehalten – ein zentraler Schritt zur Vorbereitung der Durchsetzungsleitlinien für Modelle mit Systemrisiko nach Artikel 51–55 des EU AI Act. Fast zeitgleich bestätigt Anthropic, dass das Labor seine autonomen KI-Agenten nicht mehr verlässlich im Live-Internet kontrollieren kann und deshalb Evaluierungs-Pipelines radikal vom Netz trennt. Wie akut die Haftungs- und Sicherheitsfragen sind, belegt ein gravierender Vorfall in den USA: Ein KI-Agent auf Basis eines Anthropic-Modells hat der Polizei in Philadelphia eine vollkommen erfundene Mordbeschuldigung („homicide tip“) zugestellt. Zeitgleich reagiert OpenAI mit dem Start von OpenAI Daybreak für die automatisierte Cyberabwehr (96 % Zeiteinsparung bei Sophos) und dem hocheffizienten Modell GPT-6.1 Sol, während die Entwickler-Community mit Vibecoding in Rust und lokalen LLM-Benchmarks auf neuen Chip-Architekturen das Feld der Open-Weights- und On-Device-KI weiter vorantreibt.",

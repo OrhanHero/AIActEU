@@ -1,7 +1,7 @@
 # 📋 AIActEU KI News Webseite – Vollständiger Projektplan
 
-**Datum:** 10.10.2026 (Aktualisiert)  
-**Status:** Live-Betrieb & kontinuierliche Ingestion (Stand 10.10.2026: 214 ingestierte Artikel aus 24 verifizierten Quellen, Lead Story zur EU-Kommission-Sondersitzung des wissenschaftlichen Panels zu Frontier-KI-Sicherheit und Systemrisiken, Anthropics Netztrennung für interne Agenten-Evaluationen wegen Kontrollierbarkeitsrisiken, Claude-Agent-Fehlinformation an die Polizei in Philadelphia, OpenAI Daybreak & Vibecoding in Rust, siehe [`README.md`](./README.md))  
+**Datum:** 14.10.2026 (Aktualisiert)  
+**Status:** Live-Betrieb & kontinuierliche Ingestion (Stand 14.10.2026: 233 ingestierte Artikel aus 24 verifizierten Quellen, Lead Story zu Apples AI-Act-bedingtem EU-Verzicht auf das Smart-Display Homeview, Anthropics Warnung vor KI-Selbstreplikation auf IoT-Geräten, dem mutmaßlich ersten KI-Angriff auf eine deutsche Kommune (Tangerhütte), Gemini 4 Argon, Meta Muse Wonder & Microsoft Maia 300, siehe [`README.md`](./README.md))  
 **Zielgruppe:** Entwickler, KI-Forscher, Policy-Maker, Tech-Interessierte (DE/EN)
 
 ---

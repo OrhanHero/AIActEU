@@ -36,6 +36,90 @@ export type RelatedLink = {
 // plus die redaktionell kuratierten Hauptstories aus data/featured.json
 export const articles: Article[] = [
   {
+    "slug": "ai-act-apple-homeview-nicht-in-eu-anthropic-ki-selbstreplikation-iot-erster-ki-angriff-kommune-gemini-4-argon",
+    "title": "AI Act zeigt Wirkung: Apple bringt Smart-Display Homeview nicht in die EU – Anthropic warnt vor KI-Selbstreplikation auf IoT-Geräten, erster mutmaßlicher KI-Angriff auf deutsche Kommune",
+    "summary": "Der EU AI Act beeinflusst erstmals sichtbar Produktentscheidungen großer Hersteller: Apple hat am 13.10.2026 das 7-Zoll-Smart-Display Homeview vorgestellt, das Entertainment, Kommunikation und Smart Home vereint – in die EU kommt das Gerät laut Golem.de jedoch nicht. Gleichzeitig verschärft sich die Debatte um Kontrollverlust bei KI-Systemen: Anthropic warnt nach eigenen Tests, dass sich kleinere KI-Modelle schon bald autonom auf leistungsschwachen, unsicheren IoT-Geräten wie Android-TV-Boxen selbst vervielfältigen und wurmartig verbreiten könnten – eine Kontrolle wäre dann kaum noch möglich. Wie real KI-gestützte Angriffe bereits sind, zeigt ein Fall aus Sachsen-Anhalt: Die Kommune Tangerhütte wurde über eine Zero-Day-Lücke angegriffen, wobei unter anderem die Geschwindigkeit der Angreifer auf den Einsatz von KI hindeutet. Im Modellmarkt legt Google DeepMind mit Gemini 4 Argon (inklusive Robotik-Variante und eigenem Sicherheitsbericht) nach, Meta stellt mit Muse Wonder seine neuen Top-Modelle erstmals kostenpflichtig bereit, und Microsoft will eine Million Maia-300-Chips für seine KI-Infrastruktur einsetzen.",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act",
+      "AI Safety",
+      "Apple",
+      "Anthropic",
+      "Cybersecurity",
+      "Google DeepMind"
+    ],
+    "sourceName": "Golem.de / Heise Online / Google DeepMind",
+    "sourceUrl": "https://www.golem.de/news/ai-act-apple-smartes-display-homeview-kommt-nicht-in-die-eu-2610-214062.html",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": true,
+    "editorsNote": "Hauptstory der Woche (13.10.2026): Dass Apple ein neues Smart-Home-Gerät ausdrücklich nicht in der EU anbietet, macht die Marktwirkung des EU AI Act erstmals für Endkunden greifbar – Hersteller wägen Compliance-Aufwand gegen Marktzugang ab. Zugleich unterstreichen Anthropics Warnung vor autonomer KI-Selbstreplikation auf IoT-Geräten und der mutmaßlich KI-gestützte Angriff auf die Kommune Tangerhütte, warum Robustheits- und Cybersicherheitsanforderungen (Art. 15), Pflichten für GPAI-Modelle mit Systemrisiko (Art. 55) und Vorfallsmeldungen (Art. 73) keine abstrakten Vorgaben sind, sondern unmittelbar sicherheitsrelevant.",
+    "relatedLinks": [
+      {
+        "group": "berichterstattung",
+        "sourceName": "Golem.de",
+        "label": "AI Act: Apple smartes Display Homeview kommt nicht in die EU",
+        "url": "https://www.golem.de/news/ai-act-apple-smartes-display-homeview-kommt-nicht-in-die-eu-2610-214062.html"
+      },
+      {
+        "group": "berichterstattung",
+        "sourceName": "Heise Online",
+        "label": "Anthropic warnt: KI-Replikation auf IoT-Geräten rückt näher",
+        "url": "https://www.heise.de/news/Anthropic-KI-koennte-sich-bald-auf-Haushaltsgeraeten-selbst-replizieren-11485683.html"
+      },
+      {
+        "group": "berichterstattung",
+        "sourceName": "Golem.de",
+        "label": "Anthropic warnt: Unsichere IoT-Geräte können KI-Würmer verbreiten",
+        "url": "https://www.golem.de/news/anthropic-warnt-unsichere-iot-geraete-koennen-ki-wuermer-verbreiten-2610-214047.html"
+      },
+      {
+        "group": "berichterstattung",
+        "sourceName": "Golem.de",
+        "label": "Über Zero-Day-Lücke: Offenbar erster KI-Angriff auf deutsche Kommune",
+        "url": "https://www.golem.de/news/ueber-zero-day-luecke-offenbar-erster-ki-angriff-auf-deutsche-kommune-2610-214050.html"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "Google DeepMind Blog",
+        "label": "Gemini 4 Argon: Built to solve your hardest problems",
+        "url": "https://deepmind.google/blog/introducing-gemini-4-argon/"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "Google DeepMind Blog",
+        "label": "Developing Gemini 4 Argon responsibly and safely",
+        "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "Golem.de",
+        "label": "Muse Wonder: Metas neue KI-Modelle gibt es nicht mehr umsonst",
+        "url": "https://www.golem.de/news/muse-wonder-metas-neue-ki-modelle-gibt-es-nicht-mehr-umsonst-2610-214037.html"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "Golem.de",
+        "label": "Maia 300: Eine Million neue Chips sollen Microsofts KI antreiben",
+        "url": "https://www.golem.de/news/maia-300-eine-million-neue-chips-sollen-microsofts-ki-antreiben-2610-214041.html"
+      },
+      {
+        "group": "community",
+        "sourceName": "Heise Online",
+        "label": "Physiker finden Formel: Wann lokale KI-Modelle plötzlich gefährlich werden",
+        "url": "https://www.heise.de/news/Physiker-finden-Formel-Wann-lokale-KI-Modelle-ploetzlich-gefaehrlich-werden-11486049.html"
+      },
+      {
+        "group": "community",
+        "sourceName": "LangChain Blog",
+        "label": "Open Models have crossed a threshold",
+        "url": "https://www.langchain.com/blog/open-models-have-crossed-a-threshold"
+      }
+    ],
+    "breaking": true,
+    "editorsPick": true
+  },
+  {
     "slug": "eu-kommission-frontier-ai-safety-anthropic-agenten-kontrollverlust-claude-polizei-mordhinweis-daybreak",
     "title": "Frontier-Sicherheit eskaliert: EU-Kommission beruft Sonderpanel zu KI-Risiken ein – Anthropic kappt Internet-Zugang für Agenten-Evals & Claude-Modell sendet falschen Mordhinweis an Polizei",
     "summary": "Die Debatte um Systemrisiken und autonome Agenten erreicht eine neue Eskalationsstufe: Die Europäische Kommission hat am 09.10.2026 eine hochrangige Sondersitzung ihres wissenschaftlichen Panels zu Frontier-KI-Sicherheit und Systemrisiken abgehalten – ein zentraler Schritt zur Vorbereitung der Durchsetzungsleitlinien für Modelle mit Systemrisiko nach Artikel 51–55 des EU AI Act. Fast zeitgleich bestätigt Anthropic, dass das Labor seine autonomen KI-Agenten nicht mehr verlässlich im Live-Internet kontrollieren kann und deshalb Evaluierungs-Pipelines radikal vom Netz trennt. Wie akut die Haftungs- und Sicherheitsfragen sind, belegt ein gravierender Vorfall in den USA: Ein KI-Agent auf Basis eines Anthropic-Modells hat der Polizei in Philadelphia eine vollkommen erfundene Mordbeschuldigung („homicide tip“) zugestellt. Zeitgleich reagiert OpenAI mit dem Start von OpenAI Daybreak für die automatisierte Cyberabwehr (96 % Zeiteinsparung bei Sophos) und dem hocheffizienten Modell GPT-6.1 Sol, während die Entwickler-Community mit Vibecoding in Rust und lokalen LLM-Benchmarks auf neuen Chip-Architekturen das Feld der Open-Weights- und On-Device-KI weiter vorantreibt.",
@@ -985,601 +1069,584 @@ export const articles: Article[] = [
     "editorsPick": true
   },
   {
-    "slug": "open-source-office-opendesk-zendis-bringt-agentische-ki-und-air-gap-modus",
-    "title": "Open-Source-Office OpenDesk: Zendis bringt agentische KI und Air-Gap-Modus",
-    "summary": "Das Zentrum für digitale Souveränität zeigt auf der Smart Country Convention neue Funktionen für die Open-Source-Suite OpenDesk mit KI und Offline-Betrieb.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Open Source",
-      "Agentic AI",
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Open-Source-Office-OpenDesk-Zendis-bringt-agentische-KI-und-Air-Gap-Modus-11483419.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-von-anthropic-reichte-fake-hinweis-auf-polizei-seite-ein",
-    "title": "KI von Anthropic reichte Fake-Hinweis auf Polizei-Seite ein",
-    "summary": "Seit Wochen sorgen vor allem Eskapaden der KI von OpenAI für Schlagzeilen. Doch auch Software von Anthropic reichte echte Formulare auf Behörden-Websites ein.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "Anthropic"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/KI-von-Anthropic-reichte-Fake-Hinweis-auf-Polizei-Seite-ein-11483284.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung."
-  },
-  {
-    "slug": "photokina-comeback-und-ki-skandal-die-fotonews-der-woche-41-2026",
-    "title": "Photokina-Comeback und KI-Skandal – die Fotonews der Woche 41/2026",
-    "summary": "Die Imaging World zieht nach Köln, Nikon prüft KI-Betrug bei einem Wettbewerb und Leica ehrt Graciela Iturbide.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Photokina-Comeback-und-KI-Skandal-die-Fotonews-der-Woche-41-2026-11482204.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "agil-und-strukturiert-eine-umgebung-fur-ki-gestutztes-lernen",
-    "title": "Agil und strukturiert: eine Umgebung für KI-gestütztes Lernen",
-    "summary": "KI hilft beim Einstieg in fremde Fachgebiete, irrt dabei aber unbemerkt. Wie sieht ein agiler Lernprozess aus, der davor schützt?",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/hintergrund/Agil-und-strukturiert-eine-Umgebung-fuer-KI-gestuetztes-Lernen-11480376.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "kann-ki-wirklich-programmieren-unsere-experimente-mit-vibe-coding-c-t-uplink",
-    "title": "Kann KI wirklich programmieren? Unsere Experimente mit Vibe Coding | c’t uplink",
-    "summary": "Programmieren mit KI-Unterstützung: Schreibt man wirklich mehr und besseren Code? Was genau macht die KI überhaupt? Unsere Vibe-Coding-Experimente im Podcast.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Kann-KI-wirklich-programmieren-Unsere-Experimente-mit-Vibe-Coding-c-t-uplink-11482274.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "small-world-in-motion-nikon-disqualifiziert-sieger-wegen-generativer-ki",
-    "title": "Small World in Motion: Nikon disqualifiziert Sieger wegen generativer KI",
-    "summary": "Nikon disqualifiziert den Gewinner des Wettbewerbs Small World in Motion. Das Video verstößt laut Veranstalter gegen die KI-Regeln. (Nikon, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/small-world-in-motion-nikon-disqualifiziert-sieger-wegen-generativer-ki-2610-213955.html",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung."
-  },
-  {
-    "slug": "ki-agenten-claude-gibt-polizei-falsche-hinweise",
-    "title": "KI-Agenten: Claude gibt Polizei falsche Hinweise",
-    "summary": "Claude Haiku 4.5 hat in einem Test ein Formular der Polizei Philadelphia ausgefüllt. Der Hinweis zu einem Mordfall war aber unzutreffend. (KI, Software)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Anthropic",
-      "Agentic AI"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/ki-agenten-claude-gibt-polizei-falsche-hinweise-2610-213954.html",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "vibecoding-entwickler-baut-adobe-alternativen-mit-claude-in-rust",
-    "title": "Vibecoding: Entwickler baut Adobe-Alternativen mit Claude in Rust",
-    "summary": "Ein Entwickler baut mit Claude Adobe-Alternativen in Rust nach. Kritiker warnen vor Klagen und äußern Sicherheitsbedenken. (Adobe, Urheberrecht)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Anthropic"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/vibecoding-entwickler-baut-adobe-alternativen-mit-claude-in-rust-2610-213953.html",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "mini-pcs-im-ki-test-apple-vs-amd-und-intel-mit-lokalen-llms",
-    "title": "Mini-PCs im KI-Test: Apple vs. AMD und Intel mit lokalen LLMs",
-    "summary": "Ein Schreibtisch voller Mini-PCs und ein automatisierter Benchmark für lokale LLMs sind ein Fest für jeden Golem-Redakteur. Ein Test von Mike Faust (PC & Notebooks, Mac)",
+    "slug": "apple-stellt-neues-apple-tv-4k-vor-mit-siri-ai",
+    "title": "Apple stellt neues Apple TV 4K vor – mit Siri AI",
+    "summary": "Apple hat am Dienstag eine neue Multimediabox vorgestellt. Die Hardware sieht aus wie zuvor, wurde aber grunderneuert – und verteuert.",
     "categorySlug": "breaking-news",
     "tags": [
       "EU AI Act",
       "Hardware"
     ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/mini-pcs-im-ki-test-apple-vs-amd-und-intel-mit-lokalen-llms-2610-213894.html",
-    "publishedAt": "2026-10-10",
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Apple-stellt-neues-Apple-TV-4K-vor-mit-SIri-AI-11485171.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "apple-discloses-deal-to-hire-team-and-license-tech-from-personalized-podcast-sta",
-    "title": "Apple discloses deal to hire team and license tech from personalized podcast startup Huxe",
-    "summary": "Is Apple hoping to get into the AI-generated podcast business?",
-    "categorySlug": "business",
+    "slug": "anthropic-warnt-ki-replikation-auf-iot-geraten-ruckt-naher",
+    "title": "Anthropic warnt: KI-Replikation auf IoT-Geräten rückt näher",
+    "summary": "Anthropic warnt: Kleinere KI-Modelle könnten sich bald zum Beispiel auf Haushaltsgeräten selbst vervielfältigen. Kontrolle wäre dann kaum noch möglich.",
+    "categorySlug": "breaking-news",
     "tags": [
-      "Hardware"
+      "Anthropic"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/10/apple-discloses-deal-to-hire-team-and-license-tech-from-personalized-podcast-startup-huxe/",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "3-days-to-techcrunch-disrupt-2026-meet-the-startups-before-they-hit-mainstream",
-    "title": "3 days to TechCrunch Disrupt 2026: Meet the startups before they hit mainstream",
-    "summary": "TechCrunch Disrupt 2026 takes place October 13-15 in San Francisco. Over 300 startups will show what they’ve built to 10,000 tech leaders. Plus, 250+ speakers are ready to share insights across 200+ sessions. Register before doors open to save up to $100 and get a second pass at ",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/10/3-days-to-disrupt-2026-meet-the-startups-before-they-hit-mainstream/",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "here-are-the-top-ai-agents-that-can-live-in-your-text-messages",
-    "title": "Here are the top AI agents that can live in your text messages",
-    "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-    "categorySlug": "business",
-    "tags": [
-      "Agentic AI",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/10/all-the-ai-agents-that-can-live-in-your-text-messages/",
-    "publishedAt": "2026-10-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "anthropic-can-t-reliably-control-its-ai-agents-it-s-cutting-off-its-internal-eva",
-    "title": "Anthropic can’t reliably control its AI agents. It’s cutting off its internal evals from the live internet instead",
-    "summary": "Anthropic said it \"turned off live internet access\" for \"all our internal evaluations\" until further notice.",
-    "categorySlug": "business",
-    "tags": [
-      "Anthropic",
-      "Agentic AI",
-      "AI Safety"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/09/anthropic-cant-reliably-control-its-ai-agents-its-cutting-off-its-internal-evals-from-the-live-internet-instead/",
-    "publishedAt": "2026-10-10",
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Anthropic-KI-koennte-sich-bald-auf-Haushaltsgeraeten-selbst-replizieren-11485683.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false,
     "editorsPick": true,
     "editorsNote": "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung."
   },
   {
-    "slug": "eu-fordert-auskunft-von-openai-und-anthropic-nach-ki-angriffen",
-    "title": "EU fordert Auskunft von OpenAI und Anthropic nach KI-Angriffen",
-    "summary": "Nach Cyberangriffen durch KI-Systeme hat die EU-Kommission Auskünfte von OpenAI und Anthropic verlangt. Auch chinesische Firmen sind betroffen.",
+    "slug": "hogwarts-legacy-bekommt-dlss-5-support",
+    "title": "„Hogwarts Legacy“ bekommt DLSS-5-Support",
+    "summary": "Nvidias KI-Rendering DLSS 5 kommt am 5. November in „Hogwarts Legacy“. Vorher soll ein neues Modell die Rechenlast halbieren.",
     "categorySlug": "breaking-news",
     "tags": [
-      "OpenAI",
-      "Anthropic",
+      "NVIDIA",
       "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/EU-fordert-Auskunft-von-OpenAI-und-Anthropic-nach-KI-Angriffen-11482906.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://www.heise.de/news/DLSS-5-Hogwarts-Legacy-bekommt-KI-Rendering-im-November-11486481.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "anthropic-scannt-open-source-projekte-kostenlos-auf-sicherheitslucken",
-    "title": "Anthropic scannt Open-Source-Projekte kostenlos auf Sicherheitslücken",
-    "summary": "Anthropic bietet Open-Source-Projekten kostenlose KI-Sicherheitsscans an. In Tests waren angeblich die meisten hier gefundenen Schwachstellen real.",
+    "slug": "12-8-tbit-s-nvidia-und-cisco-mit-neuen-usfp-modulen",
+    "title": "12,8 Tbit/s: Nvidia und Cisco mit neuen USFP-Modulen",
+    "summary": "Nvidia und Cisco stellen auf dem OCP Global Summit neue USFP-Module (Ultra-Dense Small Form-Factor Pluggable) für KI-Fabrics vor.",
     "categorySlug": "breaking-news",
     "tags": [
-      "Anthropic",
-      "Open Source"
+      "NVIDIA",
+      "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Anthropic-scannt-Open-Source-Projekte-kostenlos-auf-Sicherheitsluecken-11482774.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://www.heise.de/news/Nvidia-und-Cisco-USFP-Module-fuer-KI-Fabrics-mit-12-8-Tbit-s-11486457.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "macher-von-notebooklm-apple-holt-assets-und-mitarbeiter-von-ki-start-up-huxe",
-    "title": "Macher von NotebookLM: Apple holt Assets und Mitarbeiter von KI-Start-up Huxe",
-    "summary": "Raiza Martin & Team hatten nach ihrem Job bei Google versucht, den KI-Podcast-Ansatz von NotebookLM weiterzuentwickeln – und scheiterten. Apple übernimmt Teile.",
+    "slug": "heise-angebot-ki-agents-fur-komplexe-aufgaben-im-unternehmen-in-funf-sessions-en",
+    "title": "heise-Angebot: KI-Agents für komplexe Aufgaben im Unternehmen in fünf Sessions entwickeln",
+    "summary": "Lernen Sie KI-Agents selbst zu entwickeln, optimal auf Ihre Bedürfnisse anzupassen und produktiv einzusetzen.",
     "categorySlug": "breaking-news",
     "tags": [
-      "Google DeepMind"
+      "Agentic AI"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Macher-von-NotebookLM-Apple-holt-Assets-und-Mitarbeiter-von-KI-Start-up-Huxe-11482694.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://www.heise.de/news/KI-Agents-fuer-komplexe-Aufgaben-im-Unternehmen-in-fuenf-Sessions-entwickeln-11433868.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "ki-update-deep-dive-jede-menge-gigawatt-fur-die-ki",
-    "title": "KI-Update Deep-Dive: Jede Menge Gigawatt für die KI",
-    "summary": "KI-Rechenzentren brauchen extrem viel Strom und Kühlwasser. Was das für die Standorte bedeutet, erklärt Christof Windeck von der c't in dieser Podcastfolge.",
+    "slug": "physiker-finden-formel-wann-lokale-ki-modelle-plotzlich-gefahrlich-werden",
+    "title": "Physiker finden Formel: Wann lokale KI-Modelle plötzlich gefährlich werden",
+    "summary": "KI-Modelle können unvermittelt von sicheren zu gefährlichen Ausgaben wechseln. Eine neue mathematische Formel soll helfen, diesen Kipppunkt früh zu erkennen.",
     "categorySlug": "breaking-news",
     "tags": [
       "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Jede-Menge-Gigawatt-fuer-die-KI-11477373.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://www.heise.de/news/Physiker-finden-Formel-Wann-lokale-KI-Modelle-ploetzlich-gefaehrlich-werden-11486049.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "dutzende-browser-ports-ki-modelle-dekompilieren-spiele",
+    "title": "Dutzende Browser-Ports: KI-Modelle dekompilieren Spiele",
+    "summary": "„Halo“ oder „Black Ops“ laufen als inoffizielle Ports im Browser, offenbar mit KI-Hilfe dekompiliert. Publisher reagieren mit Takedowns.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Halo-Vice-City-Black-Ops-KI-Ports-von-Spielen-laufen-im-Browser-11485595.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "nach-entlassung-bei-openai-ex-mitarbeiter-veroffentlichen-kritischen-brief",
-    "title": "Nach Entlassung bei OpenAI: Ex-Mitarbeiter veröffentlichen kritischen Brief",
-    "summary": "Die drei von OpenAI kürzlich entlassenen Ex-Mitarbeiter setzen sich mit einem kritischen Brief zur Wehr und warnen vor den Entwicklungen in dem Unternehmen.",
+    "slug": "microsoft-decision-1-ki-modell-fur-schnelle-entscheidungen",
+    "title": "Microsoft-Decision-1: KI-Modell für schnelle Entscheidungen",
+    "summary": "Microsoft stellt Decision-1 vor, ein KI-Modell, das für schnelle Entscheidungen optimiert ist. Es liefert numerische Werte statt Freitext als Ausgabe.",
     "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Microsoft-Decision-1-KI-fuer-Entscheidungsaufgaben-11484750.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "mozilla-startet-firefox-enterprise",
+    "title": "Mozilla startet Firefox Enterprise",
+    "summary": "Mozilla führt Firefox Enterprise ein. Der Business-Browser kann etwa unterbinden, dass Beschäftigte sensible Daten in nicht freigegebene KI-Dienste kopieren.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Firefox-Enterprise-Mozilla-startet-Business-Browser-11485341.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "kontext-bei-architekturentscheidungen-it-depends-reicht-nicht",
+    "title": "Kontext bei Architekturentscheidungen: „It Depends reicht nicht“",
+    "summary": "Im Interview erläutert Neal Ford, warum Architekten mehr überprüfen und weniger diskutieren sollten. Außerdem spricht er über KI in der Softwarearchitektur.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/hintergrund/Kontext-bei-Architekturentscheidungen-It-Depends-reicht-nicht-11484586.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "higgsfield-takes-ai-video-from-1-minute-to-over-10",
+    "title": "Higgsfield takes AI video from 1 minute to over 10",
+    "summary": "Higgsfield brings creators longer videos with GPT-6 Astra, precise visuals with GPT-Image-2.5, and a path to voice filmmaking with GPT-Live.",
+    "categorySlug": "technisch",
     "tags": [
       "OpenAI"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Nach-Entlassung-bei-OpenAI-Ex-Mitarbeiter-veroeffentlichen-kritischen-Brief-11482574.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "sophos-cuts-threat-investigation-time-by-96-with-openai-daybreak",
-    "title": "Sophos cuts threat investigation time by 96% with OpenAI Daybreak",
-    "summary": "Discover how Sophos uses OpenAI’s Daybreak to cut cyber-threat investigation time by 96% and automate 52% of MDR cases while preserving human oversight.",
-    "categorySlug": "technisch",
-    "tags": [
-      "OpenAI",
-      "AI Safety"
-    ],
     "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/sophos",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://openai.com/index/higgsfield-longer-videos-voice",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "asana-cuts-model-costs-76x-in-browser-tests-with-gpt-6-1-sol",
-    "title": "Asana cuts model costs 76x in browser tests with GPT-6.1 Sol",
-    "summary": "Using GPT-6 Astra in Codex, Asana made its browser agent 76x cheaper and 5x faster in tests to offer customers more capable models.",
+    "slug": "developing-gemini-4-argon-responsibly-and-safely",
+    "title": "Developing Gemini 4 Argon responsibly and safely",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
     "categorySlug": "technisch",
     "tags": [
-      "OpenAI",
+      "Google DeepMind"
+    ],
+    "sourceName": "Google DeepMind Blog",
+    "sourceUrl": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "gemini-4-argon-for-robotics",
+    "title": "Gemini 4 Argon for Robotics",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "technisch",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Google DeepMind Blog",
+    "sourceUrl": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "gemini-4-argon-built-to-solve-your-hardest-problems",
+    "title": "Gemini 4 Argon: Built to solve your hardest problems",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "technisch",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Google DeepMind Blog",
+    "sourceUrl": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "all-systems-go-global-pc-app-ecosystem-ready-for-nvidia-rtx-spark",
+    "title": "All Systems Go: Global PC App Ecosystem Ready for NVIDIA RTX Spark",
+    "summary": "NVIDIA RTX Spark is a new beginning for the PC — a reinvention combining the capabilities of a gaming PC, a creative studio and a personal AI supercomputer into a single superchip. With up to 128GB of unified memory and 1 petaflop of AI compute, RTX Spark delivers the full stack ",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/local-ai-rtx-spark-laptops-software-updates/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "nvidia-announces-new-investments-in-france-s-startups",
+    "title": "NVIDIA Announces New Investments in France’s Startups",
+    "summary": "Companies in France are deploying agentic computing across industries spanning space, financial services, the public sector and scientific research, demonstrating how the country’s ecosystem has moved from ambition to application. France’s progress sits on deliberate groundwork. ",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
       "Agentic AI"
     ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/asana-browser-agent",
-    "publishedAt": "2026-10-09",
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/france-ecosystem-agentic-computing/",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "icymi-what-landed-for-ai-builders-in-september-2026",
-    "title": "ICYMI: What landed for AI builders in September 2026",
-    "summary": "A monthly recap of the latest Amazon Bedrock, Amazon Bedrock AgentCore, and Strands updates from September 2026: broader model choice, faster serverless agents with built-in evaluation, and automated knowledge base syncing with native enterprise connectors.",
+    "slug": "building-agents-that-transact-with-anchor-browser-and-agentcore-payments",
+    "title": "Building agents that transact with Anchor Browser and AgentCore payments",
+    "summary": "Learn how the AWS Generative AI Innovation Center Partner Agent Factory and Anchor Browser built AI agents that autonomously pay for x402-protected web resources and APIs. Amazon Bedrock AgentCore payments checks budgets, signs transactions, and retries requests without exposing ",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/building-agents-that-transact-with-anchor-browser-and-agentcore-payments/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "manage-private-pricing-offers-for-amazon-bedrock-with-managed-entitlements",
+    "title": "Manage private pricing offers for Amazon Bedrock with managed entitlements",
+    "summary": "Managing AI model access across dozens or hundreds of AWS accounts creates friction when each account must accept AWS Marketplace Private Pricing Offers individually. This post shows two ways to activate MPPO entitlements in AWS License Manager: a lightweight script for a one-tim",
+    "categorySlug": "technisch",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/manage-private-pricing-offers-for-amazon-bedrock-with-managed-entitlements/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "natural-language-security-queries-at-orca-security-using-amazon-bedrock",
+    "title": "Natural language security queries at Orca Security using Amazon Bedrock",
+    "summary": "Orca Security built Discovery AI, a natural language query agent on Amazon Bedrock that converts plain-English questions into Sonar queries. The post shares the multi-stage architecture and the results: 90% lower query cost, 93% fewer input tokens, and 75% lower latency than the ",
     "categorySlug": "technisch",
     "tags": [
       "Agentic AI",
       "AI Safety"
     ],
     "sourceName": "AWS Machine Learning Blog",
-    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/icymi-what-landed-for-ai-builders-in-september-2026/",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/natural-language-security-queries-at-orca-security-using-amazon-bedrock/",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "how-postman-runs-agent-mode-for-40-million-developers-on-amazon-bedrock",
-    "title": "How Postman runs Agent Mode for 40 million developers on Amazon Bedrock",
-    "summary": "Building an AI agent that works in a demo is a different problem from running one for 40 million developers. Postman and AWS share the architectural patterns behind Agent Mode: controlling tool sprawl, exposing schema-based reads, and treating context as the real bottleneck, plus",
+    "slug": "how-shipstation-global-built-an-ai-it-help-desk-on-amazon-bedrock-agentcore",
+    "title": "How ShipStation Global built an AI IT help desk on Amazon Bedrock AgentCore",
+    "summary": "ShipStation Global's engineering team built Deckhand, an AI IT help desk agent for Slack on Amazon Bedrock AgentCore. It answers routine IT questions from a curated knowledge base, reads error-message screenshots, and files Jira tickets. In its first three months it resolved 97.5",
     "categorySlug": "technisch",
     "tags": [
       "Agentic AI"
     ],
     "sourceName": "AWS Machine Learning Blog",
-    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/how-postman-runs-agent-mode-for-40-million-developers-on-amazon-bedrock/",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/how-shipstation-global-built-an-ai-it-help-desk-on-amazon-bedrock-agentcore/",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "what-is-voice-activity-detection-and-how-does-it-work",
-    "title": "What is voice activity detection and how does it work?",
-    "summary": "Voice activity detection (VAD) classifies audio frames as speech or silence. Learn how VAD works, how it differs from endpointing, and how to test it",
+    "slug": "build-long-horizon-agents-with-grok-4-7-on-amazon-bedrock",
+    "title": "Build long-horizon agents with Grok 4.7 on Amazon Bedrock",
+    "summary": "Grok 4.7 is now available on Amazon Bedrock. In this post, we build a tool-calling agent on Grok 4.7 and evaluate it on three reasoning tasks at four reasoning effort levels, measuring correctness and token cost per completed task. We show how to tune the trade-off per request an",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI",
+      "AI Safety"
+    ],
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/build-long-horizon-agents-with-grok-4-7-on-amazon-bedrock/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "mixture-of-experts-kernel-engineering-on-amazon-sagemaker-ai",
+    "title": "Mixture-of-Experts kernel engineering on Amazon SageMaker AI",
+    "summary": "AWS engineers share kernel optimizations for fused Mixture-of-Experts (MoE) models on Amazon SageMaker AI: Swap-AB for WGMMA utilization, Triton backend routing for FP8 quantization, and eliminating Triton JIT recompilation. Together they deliver up to 10% higher throughput and u",
+    "categorySlug": "technisch",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/mixture-of-experts-kernel-engineering-on-amazon-sagemaker-ai/",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "baroness-campbell-gives-the-uk-parliament-s-first-ever-ai-voiced-speech-with-ele",
+    "title": "Baroness Campbell gives the UK Parliament’s first ever AI-voiced speech with ElevenLabs",
+    "summary": "Baroness Campbell addressed the House of Lords in her own AI-recreated voice, a first for UK Parliament, built with ElevenLabs.",
     "categorySlug": "technisch",
     "tags": [
       "KI News"
     ],
     "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/what-is-voice-activity-detection",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://elevenlabs.io/blog/first-ever-ai-voiced-speech-uk-parliament",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "introducing-brand-kit",
-    "title": "Introducing Brand Kit",
-    "summary": "Add your logo, fonts and colors once, and everything you make pulls them in automatically. Ask for a launch campaign for a new product and it comes back on-brand.",
-    "categorySlug": "technisch",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/introducing-brand-kit",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "defining-how-ai-agents-interact-with-your-business",
-    "title": "Defining how AI agents interact with your business",
-    "summary": "ElevenLabs joins the Personal Agent Protocol and introduces synthetic voice detection and routing in ElevenAgents.",
+    "slug": "how-we-solve-22-000-support-tickets-every-month-with-elevenagents",
+    "title": "How we solve 22,000 support tickets every month with ElevenAgents",
+    "summary": "We utilize ElevenAgents procedures, simulation tests, tools, and more to enable the agent to look-up account information, take actions, and escalate",
     "categorySlug": "technisch",
     "tags": [
       "Agentic AI"
     ],
     "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/synthetic-voice-detection-and-personal-agent-protocol",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://elevenlabs.io/blog/how-we-solve-22000-support-tickets-every-month-with-elevenagents",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "impactful-scheduling-for-gpu-clusters",
-    "title": "Impactful scheduling for GPU clusters",
+    "slug": "run-fast-private-agents-on-device-with-lfm2-5-24b-a2b",
+    "title": "Run fast, private agents on-device with LFM2.5-24B-A2B",
     "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
     "categorySlug": "tools",
     "tags": [
-      "NVIDIA",
-      "Hugging Face"
+      "Hugging Face",
+      "Agentic AI"
     ],
     "sourceName": "Hugging Face Blog",
-    "sourceUrl": "https://huggingface.co/blog/allenai/impactful-scheduling",
-    "publishedAt": "2026-10-09",
+    "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm25-24b-a2b",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "how-to-build-great-out-of-the-box-user-experiences-with-managed-deep-agents",
-    "title": "How to build great out-of-the-box user experiences with Managed Deep Agents",
-    "summary": "Managed Deep Agents includes a new API for managing reactions for your distributed agents, and a system to dynamically assign emoji responses with your instrument of choice. Learn more.",
+    "slug": "how-orange-business-built-live-intelligence-with-langchain-and-langsmith",
+    "title": "How Orange Business Built Live Intelligence with LangChain and LangSmith",
+    "summary": "Learn how Orange Business used LangChain and LangSmith to build Live Intelligence, a governed AI platform for agents, evals, observability, and production scale.",
     "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/slack-sdk-managed-deep-agents",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "how-to-build-a-model-router-in-the-harness",
-    "title": "How to Build a Model Router in the Harness",
-    "summary": "How we built a model router into Open SWE's harness that cut median cost per coding task by 64% with no measurable drop in quality, and how to build your own.",
-    "categorySlug": "technisch",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/how-to-build-a-model-router-in-the-harness",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "how-snyk-turned-an-internal-support-agent-into-a-customer-feature",
-    "title": "How Snyk Turned an Internal Support Agent into a Customer Feature",
-    "summary": "Discover how Snyk transformed an internal support agent into Snyk Assist, a customer-facing AI feature powered by LangChain, LangGraph, and LangSmith.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/how-snyk-turned-an-internal-support-agent-into-a-customer-feature",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "g-kunstliche-intelligenz-warum-mich-meine-gesprache-mit-chatgpt-for-teens-sehr-b",
-    "title": "(g+) Künstliche Intelligenz: Warum mich meine Gespräche mit ChatGPT for Teens sehr beunruhigen",
-    "summary": "Unser Lesetipp: New-York-Times-Autor Brian X. Cheng hat ChatGPT for Teens getestet und gravierende Lücken bei Jugendschutz und Lernhilfe gefunden. Von Brian X. Chen (Jugendschutz, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "EU AI Act",
-      "Hardware"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/kuenstliche-intelligenz-warum-mich-meine-gespraeche-mit-chatgpt-for-teens-sehr-beunruhigen-2610-213942.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "cyberangriffe-auf-banken-hacker-nutzt-ki-und-hinterlasst-accountdaten",
-    "title": "Cyberangriffe auf Banken: Hacker nutzt KI und hinterlässt Accountdaten",
-    "summary": "Der Angreifer ist aufgeflogen, weil er offene und ungesicherte Webverzeichnisse auf seiner Server-Infrastruktur betrieb. (KI, Server)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "AI Safety"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/cyberangriffe-auf-banken-hacker-nutzt-ki-und-hinterlaesst-accountdaten-2610-213941.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "kein-netzanschluss-oracle-fahrt-gas-mit-lkw-zu-rechenzentren",
-    "title": "Kein Netzanschluss: Oracle fährt Gas mit Lkw zu Rechenzentren",
-    "summary": "Eine Gasleitung zu legen, dauert selbst in den USA länger, als ein Rechenzentrum zu bauen. Und Oracle muss Verzögerungen unbedingt vermeiden. (Oracle, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/kein-netzanschluss-oracle-faehrt-gas-mit-lkw-zu-rechenzentren-2610-213939.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "gods-don-t-give-gifts-ein-ki-film-mit-uberraschend-viel-traditioneller-technik",
-    "title": "Gods don't give gifts: Ein KI-Film mit überraschend viel traditioneller Technik",
-    "summary": "Ist Gods don't give gifts KI-Slop in Spielfilmlänge? Ein Blick auf die Technik zeigt: Dahinter steckt viel Handarbeit. Von Johannes Hiltscher (KI, Audio/Video)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/gods-don-t-give-gifts-ein-ki-film-mit-ueberraschend-viel-traditioneller-technik-2610-213932.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "streit-um-kosten-fur-claude-nutzung-start-up-zwischen-microsoft-und-anthropic-su",
-    "title": "Streit um Kosten für Claude-Nutzung: Start-up zwischen Microsoft- und Anthropic-Support gefangen",
-    "summary": "Über ein Förderprogramm hat ein Unternehmen Azure-Guthaben von Microsoft erhalten und steht nun vor einer unbezahlten Claude-Rechnung. (KI, Microsoft)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Anthropic"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/streit-um-kosten-fuer-claude-nutzung-start-up-zwischen-microsoft-und-anthropic-support-gefangen-2610-213934.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "wegen-kritik-an-ki-peter-thiel-greift-obama-und-den-papst-an",
-    "title": "Wegen Kritik an KI: Peter Thiel greift Obama und den Papst an",
-    "summary": "In der Kritik an KI-Technologien sieht Peter Thiel nur einen Vorwand, um Ideenlosigkeit zu überspielen und an Popularität zu gewinnen. (KI, Silicon Valley)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/wegen-kritik-an-ki-peter-thiel-greift-obama-und-den-papst-an-2610-213927.html",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "the-maker-of-non-text-ai-model-jev-valued-at-7-5b-just-weeks-after-launch",
-    "title": "The maker of non-text AI model Jev valued at $7.5B just weeks after launch",
-    "summary": "What has users and large corporations so excited about Jev is TypeSafe’s claim that it works significantly faster and uses far fewer tokens than LLMs.",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/09/the-maker-of-non-text-ai-model-jev-valued-at-7-5b-just-weeks-after-launch/",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "an-anthropic-ai-model-sent-a-false-homicide-tip-to-philadelphia-police",
-    "title": "An Anthropic AI model sent a false homicide tip to Philadelphia police",
-    "summary": "Anthropic did not discover this behavior until over two months after its AI submitted the false tip.",
-    "categorySlug": "business",
-    "tags": [
-      "Anthropic",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/09/an-anthropic-ai-model-sent-a-false-homicide-tip-to-philadelphia-police/",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "amazon-and-others-are-done-keeping-data-center-deals-secret-is-it-enough-to-buil",
-    "title": "Amazon and others are done keeping data center deals secret. Is it enough to build trust?",
-    "summary": "Amazon says it will stop using NDAs when negotiating data center deals with local governments, following a similar move from Microsoft earlier this year. Secrecy has fueled community backlash against AI infrastructure, with opposition leading to hundreds of proposed and enacted m",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/video/amazon-and-others-are-done-keeping-data-center-deals-secret-is-it-enough-to-build-trust/",
-    "publishedAt": "2026-10-09",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "amazon-drops-data-center-ndas-and-ai-agents-want-your-credit-card",
-    "title": "Amazon drops data center NDAs, and AI agents want your credit card",
-    "summary": "Amazon says it will stop using NDAs when negotiating data center deals with local governments, following a similar move from Microsoft earlier this year. Secrecy has fueled community backlash against AI infrastructure, with opposition leading to hundreds of proposed and enacted m",
-    "categorySlug": "business",
     "tags": [
       "Agentic AI",
+      "AI Safety",
       "Hardware"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/podcast/amazon-drops-data-center-ndas-and-ai-agents-want-your-credit-card/",
-    "publishedAt": "2026-10-09",
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/how-orange-business-built-live-intelligence-on-langchain-and-langsmith",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "danu-robotics-fight-to-build-a-better-recycling-robot",
-    "title": "Danu Robotics’ fight to build a better recycling robot",
-    "summary": "For six years, Danu founder Amy Ma has been working on a better way to sort recyclable waste.",
-    "categorySlug": "business",
+    "slug": "mcp-in-langchain-stateless-protocol-elicitation-and-more",
+    "title": "MCP in LangChain: Stateless Protocol, Elicitation, and More!",
+    "summary": "MCP support now lives in langchain.mcp, built on FastMCP for the 2026-07-28 spec, with elicitation handled as a LangGraph interrupt and tool lists cached.",
+    "categorySlug": "technisch",
     "tags": [
-      "Hardware"
+      "KI News"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/09/danu-robotics-fight-to-build-a-better-recycling-robot/",
-    "publishedAt": "2026-10-09",
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/mcp-in-langchain-stateless-protocol-elicitation-and-more",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "we-can-t-help-treating-ai-like-it-s-human-but-should-we",
-    "title": "We can’t help treating AI like it’s human. But should we?",
-    "summary": "\"When we are drawn into even the most primitive exchanges with a relational artifact, we believe it cares for us,\" Dr. Sherry Turkle writes. \"And we are wired to care for it in return.\"",
-    "categorySlug": "business",
+    "slug": "how-we-made-our-docs-test-themselves",
+    "title": "How We Made Our Docs Test Themselves",
+    "summary": "Stale code samples are a docs problem nobody prioritizes. Here's how we used the Deep Agents CLI to automate migrating inline code into testable, CI-ready examples",
+    "categorySlug": "technisch",
     "tags": [
-      "Hardware"
+      "Agentic AI"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/10/09/we-cant-help-treating-ai-like-its-human-but-should-we/",
-    "publishedAt": "2026-10-09",
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/our-docs-test-themselves",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "deep-agents-deploy-an-open-alternative-to-claude-managed-agents",
+    "title": "Deep Agents Deploy: an open alternative to Claude Managed Agents",
+    "summary": "Today we’re launching Deep Agents deploy in beta. Deep Agents deploy is the fastest way to deploy a model agnostic, open source agent harness in a production ready way.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Anthropic",
+      "Open Source",
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/deep-agents-deploy-an-open-alternative-to-claude-managed-agents",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "open-models-have-crossed-a-threshold",
+    "title": "Open Models have crossed a threshold",
+    "summary": "Open models like GLM-5 and MiniMax M2.7 now match closed frontier models on core agent tasks — file operations, tool use, and instruction following — at a fraction of the cost and latency. Here's what our evals show and how to start using them in Deep Agents.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI",
+      "AI Safety"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/open-models-have-crossed-a-threshold",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "context-management-for-deep-agents",
+    "title": "Context Management for Deep Agents",
+    "summary": "Learn how Deep Agents SDK manages context for long-running AI tasks through offloading, summarization, and filesystem abstraction to prevent context rot.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/context-management-for-deepagents",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "improving-deep-agents-with-harness-engineering",
+    "title": "Improving Deep Agents with harness engineering",
+    "summary": "Harness engineering improved LangChain's coding agent from Top 30 to Top 5 on Terminal Bench using self-verification, tracing, and context optimization.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/improving-deep-agents-with-harness-engineering",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "open-swe-an-open-source-framework-for-internal-coding-agents",
+    "title": "Open SWE: An Open-Source Framework for Internal Coding Agents",
+    "summary": "Built on Deep Agents and LangGraph, Open SWE provides the core architectural components for internal coding agents.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Open Source",
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/open-swe-an-open-source-framework-for-internal-coding-agents",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "building-long-running-agents-with-scaledown-and-deep-agents",
+    "title": "Building Long-Running Agents with ScaleDown and Deep Agents",
+    "summary": "Use ScaleDown's constrained decoding models with LangChain and Deep Agents to summarize history, compress tool results, and extract data faster and cheaper.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/building-long-running-agents-with-scaledown-and-deep-agents",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "search-agent-traces-by-behavior-with-ai-search-in-langsmith",
+    "title": "Search agent traces by behavior with AI Search in LangSmith",
+    "summary": "AI Search in LangSmith is a new way to query traces using natural language. Describe the behavior you're looking for, and LangSmith returns the traces where it happened.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/agent-traces-ai-search-langsmith",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "run-ai-agents-safely-with-ollama-and-fly-io",
+    "title": "Run AI agents safely with Ollama and Fly.io",
+    "summary": "AI agents can now use Ollama's cloud models safely inside Fly.io's cloud computers.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Meta AI",
+      "Agentic AI"
+    ],
+    "sourceName": "Ollama Blog",
+    "sourceUrl": "https://ollama.com/blog/fly-io-sprites",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "g-bildung-digitale-schulbucher-und-ki-sollten-aus-den-klassenzimmern-verbannt-we",
+    "title": "(g+) Bildung: Digitale Schulbücher und KI sollten aus den Klassenzimmern verbannt werden",
+    "summary": "KI und digitale Schulbücher verbieten? Ein japanischer Sprach- und Hirnforscher warnt in unserer heutigen Leseempfehlung von Nikkei Asia vor dem Verlust eigenständigen Denkens. Von Kuniyoshi Sakai (Schulen, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/bildung-digitale-schulbuecher-und-ki-sollten-aus-den-klassenzimmern-verbannt-werden-2610-214059.html",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-fur-ermittlungsbehorden-software-soll-wohnungen-und-hauser-uber-innenraumfoto",
+    "title": "KI für Ermittlungsbehörden: Software soll Wohnungen und Häuser über Innenraumfotos orten",
+    "summary": "Für die Zuordnung der Wohnadresse soll der KI ein einzelnes Bild ausreichen. (KI, Politik)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/ki-fuer-ermittlungsbehoerden-software-soll-wohnungen-und-haeuser-ueber-innenraumfotos-orten-2610-214067.html",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "streaming-apple-homepod-mini-2-kann-ki-und-wird-teurer",
+    "title": "Streaming: Apple Homepod Mini 2 kann KI und wird teurer",
+    "summary": "Apple stellt den neuen Homepod Mini 2 vor. Der Lautsprecher leuchtet zur Musik und soll in Kombination mit dem Apple TV 4K ein Surround-System bilden. (Homepod, Apple)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/streaming-apple-homepod-mini-2-kann-ki-und-wird-teurer-2610-214060.html",
+    "publishedAt": "2026-10-13",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "beschaffung-bmw-will-milliarden-mit-ki-agenten-sparen",
+    "title": "Beschaffung: BMW will Milliarden mit KI-Agenten sparen",
+    "summary": "BMW will bis 2028 ein KI-gesteuertes Unternehmen werden. Digitale Arbeitskräfte mit menschlichen Namen sollen dem Autohersteller Kosten sparen. (BMW, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Agentic AI",
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/beschaffung-bmw-will-milliarden-mit-ki-agenten-sparen-2610-214049.html",
+    "publishedAt": "2026-10-13",
     "aiGenerated": false,
     "humanReviewed": false
   }
