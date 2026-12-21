@@ -9,13 +9,14 @@
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
-> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`PDF`](docs/AIActEU_Working_Paper_v1.0.pdf) / [`MD`](docs/WORKING_PAPER.md) · **Dataset (32 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`PDF`](docs/AIActEU_Working_Paper_v1.0.pdf) / [`MD`](docs/WORKING_PAPER.md) · **One-Page Exposé (DE)**: [`PDF`](docs/AIActEU_Research_Expose_v1.0.pdf) · **Dataset (32 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
 
 ## Research Artifacts
 
 | Artifact | Path / Link | Description |
 |---|---|---|
-| **Working Paper v1.0 (PDF & MD)** | [`AIActEU_Working_Paper_v1.0.pdf`](docs/AIActEU_Working_Paper_v1.0.pdf) · [`WORKING_PAPER.md`](docs/WORKING_PAPER.md) | Publication-ready academic paper (EN/DE), EU AI Act background, metrics, baseline findings, and OpenAI evaluation agenda |
+| **Working Paper v1.0 (PDF & MD)** | [`AIActEU_Working_Paper_v1.0.pdf`](docs/AIActEU_Working_Paper_v1.0.pdf) · [`WORKING_PAPER.md`](docs/WORKING_PAPER.md) | Publication-ready academic paper (EN/DE, 9 pp.), EU AI Act background, research gap, metrics, baseline findings, and OpenAI/local evaluation agenda |
+| **One-Page Research Exposé (DE)** | [`AIActEU_Research_Expose_v1.0.pdf`](docs/AIActEU_Research_Expose_v1.0.pdf) | Neutral 1-page A4 German research overview (problem statement, research gap vs. 2024–2026 benchmarks, RQ1–RQ3, baseline KPIs, roadmap & core references) |
 | **Benchmark Dataset (v1.0.0)** | [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) | 32 anonymized SME, controlling & tax-advisory cases across 4 sectors, 4 risk tiers & Art. 6(3) derogation edge cases |
 | **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8594**, 4×4 confusion matrix |
 | **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 32 cases, confusion matrix, and 5 prompting strategies |

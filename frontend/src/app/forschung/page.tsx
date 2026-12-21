@@ -414,6 +414,14 @@ export default function ForschungPage() {
             Working Paper (PDF) ↗
           </a>
           <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/AIActEU_Research_Expose_v1.0.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
+          >
+            1-Seiten-Exposé (PDF, DE) ↗
+          </a>
+          <a
             href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/WORKING_PAPER.md"
             target="_blank"
             rel="noopener noreferrer"
@@ -702,6 +710,16 @@ export default function ForschungPage() {
                   className="hover:text-foreground hover:underline"
                 >
                   Working Paper v1.0 ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/AIActEU_Research_Expose_v1.0.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground hover:underline"
+                >
+                  1-Seiten-Exposé (PDF, DE) ↗
                 </a>
               </li>
               <li>
