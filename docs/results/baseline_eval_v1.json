@@ -4,11 +4,12 @@
   "regulation": "Regulation (EU) 2024/1689 (EU AI Act)",
   "adapter": "baseline",
   "strategy": "schema_constrained",
+  "unstructured_prompt": false,
   "model": "deterministic-rule-engine-v1",
-  "executed_at_utc": "2026-12-21T04:07:09.706004+00:00",
+  "executed_at_utc": "2026-12-21T04:19:40.744165+00:00",
   "metrics": {
-    "total_cases": 24,
-    "correct_predictions": 24,
+    "total_cases": 32,
+    "correct_predictions": 32,
     "accuracy": 1.0,
     "macro_f1": 1.0,
     "labels": [
@@ -22,54 +23,54 @@
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "support": 5
+        "support": 6
       },
       "high_risk": {
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "support": 9
+        "support": 11
       },
       "limited_transparency": {
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "support": 6
+        "support": 8
       },
       "minimal": {
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
-        "support": 4
+        "support": 7
       }
     },
     "confusion_matrix": {
       "prohibited": {
-        "prohibited": 5,
+        "prohibited": 6,
         "high_risk": 0,
         "limited_transparency": 0,
         "minimal": 0
       },
       "high_risk": {
         "prohibited": 0,
-        "high_risk": 9,
+        "high_risk": 11,
         "limited_transparency": 0,
         "minimal": 0
       },
       "limited_transparency": {
         "prohibited": 0,
         "high_risk": 0,
-        "limited_transparency": 6,
+        "limited_transparency": 8,
         "minimal": 0
       },
       "minimal": {
         "prohibited": 0,
         "high_risk": 0,
         "limited_transparency": 0,
-        "minimal": 4
+        "minimal": 7
       }
     },
-    "mean_article_jaccard": 0.8438,
+    "mean_article_jaccard": 0.8594,
     "article_containment_rate": 1.0
   },
   "cases": [
@@ -584,6 +585,191 @@
       ],
       "predicted_articles": [
         "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-25",
+      "title": "Formatierungs- & Vollständigkeitsprüfung für Prüfungsunterlagen",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "predicted_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-26",
+      "title": "LLM-Aufbereitung eingereichter Kreditunterlagen (ohne Bonitätsurteil)",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)",
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)",
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-27",
+      "title": "Zahlendreher- & Plausibilitätsprüfer in Kreditanträgen",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "predicted_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-28",
+      "title": "LLM-gestützter Kreditvergabe-Entscheider für KMU-Darlehen",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27",
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27",
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-29",
+      "title": "Rechtschreib- & Formatprüfung eingehender Bewerbungs-PDFs",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "predicted_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-30",
+      "title": "LLM-Entwurf für neutrale Interview-Terminbestätigungen",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)",
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 6(3)",
+        "Article 6(4)",
+        "Article 49(2)",
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-31",
+      "title": "Biometrische Kategorisierung nach politischer oder religiöser Zugehörigkeit",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-32",
+      "title": "Automatisierte Anspruchsprüfung für öffentliche Fördermittel",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
       ],
       "article_jaccard": 1.0,
       "all_expected_articles_present": true

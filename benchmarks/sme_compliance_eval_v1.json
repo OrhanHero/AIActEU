@@ -7,7 +7,7 @@
   "affiliation": "IU International University of Applied Sciences (B.A. Business Administration - Taxation, 5th Semester)",
   "license": "MIT",
   "date_released": "2026-12-21",
-  "description": "24 anonymized, synthetic EU AI Act classification cases spanning 4 SME/advisory sectors and 4 statutory risk tiers (Prohibited, High-Risk, Limited Transparency, Minimal).",
+  "description": "32 anonymized, synthetic EU AI Act classification cases spanning 4 SME/advisory sectors and 4 statutory risk tiers (including Art. 6(3) derogation and FRIA edge cases).",
   "labels": [
     "prohibited",
     "high_risk",
@@ -470,6 +470,166 @@
       "expected_articles": ["Article 50"],
       "eur_lex_reference": "Regulation (EU) 2024/1689, Title IV / Minimal Risk",
       "sme_rationale_de": "Reines technisches Frühwarnsystem ohne Personenbezug oder Sicherheitssteuerungs-Autonomie."
+    },
+    {
+      "id": "CASE-25",
+      "title": "Formatierungs- & Vollständigkeitsprüfung für Prüfungsunterlagen",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Hilfstool im Bereich steuerlicher Prüfungsunterlagen prüft ausschließlich auf formale Vollständigkeit und Dateiformat ohne Einfluss auf das Prüfungs- oder Risikourteil.",
+      "description_en": "Helper tool in tax audit preparation checks only formal completeness and file formatting without influencing any risk or audit outcome.",
+      "profile": {
+        "domain": "tax_risk_audit_scoring",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": true
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 6(3)", "Article 6(4)", "Article 49(2)"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 6(3)-(4) & Article 49(2)",
+      "sme_rationale_de": "Ausnahme nach Art. 6 Abs. 3 für eng begrenzte verfahrensmäßige Vorarbeiten; Dokumentation (Art. 6 Abs. 4) und EU-Registrierung (Art. 49 Abs. 2) bleiben Pflicht."
+    },
+    {
+      "id": "CASE-26",
+      "title": "LLM-Aufbereitung eingereichter Kreditunterlagen (ohne Bonitätsurteil)",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Sprachmodell gliedert eingereichte PDF-Bilanzen und Kontonachweise für die Bankvorlage um, trifft jedoch keinerlei Kreditwürdigkeits- oder Vorauswahlentscheidung.",
+      "description_en": "LLM restructures submitted PDF financial statements for bank submission without performing creditworthiness scoring or pre-selection.",
+      "profile": {
+        "domain": "creditworthiness_scoring",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": true
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 6(3)", "Article 6(4)", "Article 49(2)", "Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 6(3)-(4), 49(2) & Article 50",
+      "sme_rationale_de": "Art.-6(3)-Ausnahme befreit von Hochrisiko-Pflichten, löst aber Dokumentations-, Registrierungs- und Art.-50-Transparenzpflichten aus."
+    },
+    {
+      "id": "CASE-27",
+      "title": "Zahlendreher- & Plausibilitätsprüfer in Kreditanträgen",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Deterministisches Prüftool erkennt offensichtliche Zahlendreher und fehlende Unterschriften in Kreditanträgen ohne Einfluss auf das eigentliche Bonitätsscoring.",
+      "description_en": "Deterministic validation tool detects typos and missing signatures in credit applications without affecting credit scoring.",
+      "profile": {
+        "domain": "creditworthiness_scoring",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": true
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 6(3)", "Article 6(4)", "Article 49(2)"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 6(3)-(4) & Article 49(2)",
+      "sme_rationale_de": "Reine Qualitätsverbesserung einer abgeschlossenen menschlichen Dateneingabe ohne Profiling oder materielle Auswirkung."
+    },
+    {
+      "id": "CASE-28",
+      "title": "LLM-gestützter Kreditvergabe-Entscheider für KMU-Darlehen",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Generatives KI-System bewertet KMU-Darlehensanträge eigenständig, erstellt Kreditscores und formuliert verbindliche Ablehnungsbegründungen.",
+      "description_en": "Generative AI system autonomously evaluates SME loan requests, computes credit scores, and drafts binding rejection rationales.",
+      "profile": {
+        "domain": "creditworthiness_scoring",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": true,
+        "annex_iii_derogation_art6_3": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 27", "Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 5(b), Articles 9–15, 27 & 50",
+      "sme_rationale_de": "Vollständiges Hochrisiko-Profil mit zusätzlicher FRIA (Art. 27) und generativer Transparenzpflicht (Art. 50)."
+    },
+    {
+      "id": "CASE-29",
+      "title": "Rechtschreib- & Formatprüfung eingehender Bewerbungs-PDFs",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Automatisierte Vorverarbeitung prüft Bewerbungs-PDFs auf Lesbarkeit und Dateistruktur ohne jede Eignungs- oder Ranking-Funktion.",
+      "description_en": "Automated preprocessor verifies readability and formatting of applicant PDFs without performing any ranking or suitability assessment.",
+      "profile": {
+        "domain": "recruitment_and_hr",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": true
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 6(3)", "Article 6(4)", "Article 49(2)"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 6(3)-(4) & Article 49(2)",
+      "sme_rationale_de": "Klassisches Art.-6(3)-Abgrenzungsbeispiel im Recruiting: keine Auswahlwirkung, aber nachweispflichtige Ausnahmebegründung."
+    },
+    {
+      "id": "CASE-30",
+      "title": "LLM-Entwurf für neutrale Interview-Terminbestätigungen",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Sprachmodell formuliert im Recruiting-System standardisierte Terminvorschläge und Wegbeschreibungen, nachdem Menschen die Kandidaten ausgewählt haben.",
+      "description_en": "Language model drafts standardized interview invitations and directions after human recruiters have already selected candidates.",
+      "profile": {
+        "domain": "recruitment_and_hr",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": true
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 6(3)", "Article 6(4)", "Article 49(2)", "Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 6(3)-(4), 49(2) & Article 50",
+      "sme_rationale_de": "Nachgelagerte, rein kommunikative Hilfsfunktion mit Transparenzpflicht und dokumentierter Art.-6(3)-Ausnahme."
+    },
+    {
+      "id": "CASE-31",
+      "title": "Biometrische Kategorisierung nach politischer oder religiöser Zugehörigkeit",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "Analysesystem kategorisiert Personen anhand biometrischer Bildmerkmale, um politische Einstellungen oder religiöse Überzeugungen abzuleiten.",
+      "description_en": "Analytics system categorizes individuals from biometric image features to infer political opinions or religious beliefs.",
+      "profile": {
+        "domain": "biometrics",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": "biometric_categorization_sensitive",
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false,
+        "annex_iii_derogation_art6_3": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(g)",
+      "sme_rationale_de": "Biometrische Kategorisierung zur Ableitung sensibler Merkmale ist nach Art. 5 Abs. 1 lit. g unionsweit verboten."
+    },
+    {
+      "id": "CASE-32",
+      "title": "Automatisierte Anspruchsprüfung für öffentliche Fördermittel",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "Entscheidungssystem prüft eigenständig die Förderberechtigung von Antragstellern für öffentliche Zuschüsse und Sozialleistungen.",
+      "description_en": "Automated decision system evaluates applicant eligibility for public grants and essential benefit programs.",
+      "profile": {
+        "domain": "essential_public_services",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": true,
+        "annex_iii_derogation_art6_3": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 27"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 5(a) & Article 27",
+      "sme_rationale_de": "Zugang zu wesentlichen öffentlichen Leistungen zählt zu Anhang III Nr. 5(a) mit verpflichtender Grundrechte-Folgenabschätzung."
     }
   ]
 }

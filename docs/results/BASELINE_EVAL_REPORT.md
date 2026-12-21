@@ -4,36 +4,36 @@
 - **Regulation**: Regulation (EU) 2024/1689 (EU AI Act)
 - **Adapter / Model**: `baseline` / `deterministic-rule-engine-v1`
 - **Strategy**: `schema_constrained`
-- **Executed (UTC)**: `2026-12-21T04:07:09.706004+00:00`
+- **Executed (UTC)**: `2026-12-21T04:19:40.744165+00:00`
 
 ## Summary Metrics
 
 | Metric | Value |
 |---|---:|
-| Total Cases | 24 |
-| Correct Tier Predictions | 24 / 24 |
+| Total Cases | 32 |
+| Correct Tier Predictions | 32 / 32 |
 | Accuracy | 100.00 % |
 | Macro-F1 | 1.0000 |
-| Mean Article Jaccard | 0.8438 |
+| Mean Article Jaccard | 0.8594 |
 | Article Containment Rate | 100.00 % |
 
 ## Per-Class Classification Metrics
 
 | Risk Tier | Precision | Recall | F1 | Support |
 |---|---:|---:|---:|---:|
-| `prohibited` | 1.0000 | 1.0000 | 1.0000 | 5 |
-| `high_risk` | 1.0000 | 1.0000 | 1.0000 | 9 |
-| `limited_transparency` | 1.0000 | 1.0000 | 1.0000 | 6 |
-| `minimal` | 1.0000 | 1.0000 | 1.0000 | 4 |
+| `prohibited` | 1.0000 | 1.0000 | 1.0000 | 6 |
+| `high_risk` | 1.0000 | 1.0000 | 1.0000 | 11 |
+| `limited_transparency` | 1.0000 | 1.0000 | 1.0000 | 8 |
+| `minimal` | 1.0000 | 1.0000 | 1.0000 | 7 |
 
 ## Confusion Matrix (Rows = Expected, Columns = Predicted)
 
 | Expected \ Predicted | `prohibited` | `high_risk` | `limited_transparency` | `minimal` |
 |---|---: | ---: | ---: | ---:|
-| `prohibited` | 5 | 0 | 0 | 0 |
-| `high_risk` | 0 | 9 | 0 | 0 |
-| `limited_transparency` | 0 | 0 | 6 | 0 |
-| `minimal` | 0 | 0 | 0 | 4 |
+| `prohibited` | 6 | 0 | 0 | 0 |
+| `high_risk` | 0 | 11 | 0 | 0 |
+| `limited_transparency` | 0 | 0 | 8 | 0 |
+| `minimal` | 0 | 0 | 0 | 7 |
 
 ## Case-Level Results
 
@@ -63,3 +63,11 @@
 | `CASE-22` | GPAI, IT & Governance | `prohibited` | `prohibited` | PASS | 0.25 | PASS |
 | `CASE-23` | GPAI, IT & Governance | `minimal` | `minimal` | PASS | 1.00 | PASS |
 | `CASE-24` | GPAI, IT & Governance | `minimal` | `minimal` | PASS | 1.00 | PASS |
+| `CASE-25` | Steuerberatung & Kanzlei | `minimal` | `minimal` | PASS | 1.00 | PASS |
+| `CASE-26` | Steuerberatung & Kanzlei | `limited_transparency` | `limited_transparency` | PASS | 1.00 | PASS |
+| `CASE-27` | Controlling & Unternehmensplanung | `minimal` | `minimal` | PASS | 1.00 | PASS |
+| `CASE-28` | Controlling & Unternehmensplanung | `high_risk` | `high_risk` | PASS | 1.00 | PASS |
+| `CASE-29` | HR & KMU-Betrieb | `minimal` | `minimal` | PASS | 1.00 | PASS |
+| `CASE-30` | HR & KMU-Betrieb | `limited_transparency` | `limited_transparency` | PASS | 1.00 | PASS |
+| `CASE-31` | GPAI, IT & Governance | `prohibited` | `prohibited` | PASS | 0.25 | PASS |
+| `CASE-32` | GPAI, IT & Governance | `high_risk` | `high_risk` | PASS | 1.00 | PASS |

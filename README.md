@@ -8,17 +8,17 @@
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
-> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`docs/WORKING_PAPER.md`](docs/WORKING_PAPER.md) · **Dataset (24 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`PDF`](docs/AIActEU_Working_Paper_v1.0.pdf) / [`MD`](docs/WORKING_PAPER.md) · **Dataset (32 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
 
 ## Research Artifacts
 
 | Artifact | Path / Link | Description |
 |---|---|---|
-| **Working Paper v1.0** | [`docs/WORKING_PAPER.md`](docs/WORKING_PAPER.md) | Full academic framing (EN/DE), EU AI Act background, metrics, baseline findings, and OpenAI evaluation agenda |
-| **Benchmark Dataset (v1.0.0)** | [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) | 24 anonymized SME, controlling & tax-advisory cases across 4 sectors and 4 risk tiers |
-| **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8438**, 4×4 confusion matrix |
-| **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 24 cases, confusion matrix, and 5 prompting strategies |
-| **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, and optional live OpenAI API adapter |
+| **Working Paper v1.0 (PDF & MD)** | [`AIActEU_Working_Paper_v1.0.pdf`](docs/AIActEU_Working_Paper_v1.0.pdf) · [`WORKING_PAPER.md`](docs/WORKING_PAPER.md) | Publication-ready academic paper (EN/DE), EU AI Act background, metrics, baseline findings, and OpenAI evaluation agenda |
+| **Benchmark Dataset (v1.0.0)** | [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) | 32 anonymized SME, controlling & tax-advisory cases across 4 sectors, 4 risk tiers & Art. 6(3) derogation edge cases |
+| **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8594**, 4×4 confusion matrix |
+| **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 32 cases, confusion matrix, and 5 prompting strategies |
+| **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, `--unstructured` prose-only mode & optional OpenAI API adapter |
 
 ---
 
@@ -103,11 +103,11 @@ aiact-check --run-sme-eval --output sme-eval-report.json
 aiact-check --run-benchmark --output docs/results/baseline_eval_v1.json --markdown-out docs/results/BASELINE_EVAL_REPORT.md
 ```
 
-Run the 24-case benchmark live against an OpenAI model (requires `OPENAI_API_KEY`):
+Run the 32-case benchmark live against an OpenAI model in prose-only mode (`--unstructured`, requires `OPENAI_API_KEY`):
 
 ```bash
 export OPENAI_API_KEY="sk-..."
-python -m aiact.cli --run-benchmark --adapter openai --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md
+python -m aiact.cli --run-benchmark --adapter openai --unstructured --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md
 ```
 
 Use the Python API directly:

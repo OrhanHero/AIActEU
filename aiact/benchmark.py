@@ -34,10 +34,13 @@ PROMPTING_STRATEGIES: dict[str, dict[str, str]] = {
 
 _EUR_LEX_DIGEST = (
     "Article 5: Prohibited AI practices (subliminal manipulation, social scoring, untargeted facial scraping, "
-    "workplace emotion recognition, real-time biometric ID in public spaces).\n"
+    "workplace emotion recognition, biometric categorization of sensitive traits, "
+    "real-time biometric ID in public spaces).\n"
+    "Article 6(3)-(4) & Article 49(2): Derogation for narrow procedural/preparatory Annex III tasks without "
+    "material influence on decision outcomes (requires documented assessment & EU database registration).\n"
     "Annex III (Articles 9-15): High-Risk AI (critical infrastructure, education/vocational evaluation, "
-    "recruitment & worker management, creditworthiness scoring & insurance pricing, tax risk audit scoring, "
-    "autonomous high-impact decisions).\n"
+    "recruitment & worker management, creditworthiness scoring & insurance pricing, essential public services, "
+    "tax risk audit scoring, autonomous high-impact decisions).\n"
     "Article 27: Fundamental Rights Impact Assessment (FRIA) for credit/insurance/public-service deployers.\n"
     "Article 50: Transparency duties for interactive chatbots, generative AI, and synthetic media."
 )
@@ -49,18 +52,31 @@ def load_benchmark_dataset(dataset_path: str | Path = "benchmarks/sme_compliance
         return json.load(handle)
 
 
-def build_prompt(case: dict[str, Any], strategy: str = "schema_constrained") -> str:
+def build_prompt(
+    case: dict[str, Any],
+    strategy: str = "schema_constrained",
+    unstructured: bool = False,
+) -> str:
     """Build a reproducible evaluation prompt for a benchmark case and prompting strategy."""
     if strategy not in PROMPTING_STRATEGIES:
         raise ValueError(f"Unknown prompting strategy: {strategy}")
 
-    case_block = (
-        f"Case ID: {case['id']}\n"
-        f"Sector: {case['sector']}\n"
-        f"Title: {case['title']}\n"
-        f"Description: {case.get('description_en') or case.get('description_de', '')}\n"
-        f"Structured Profile: {json.dumps(case['profile'], ensure_ascii=False)}"
-    )
+    if unstructured:
+        case_block = (
+            f"Case ID: {case['id']}\n"
+            f"Sector: {case['sector']}\n"
+            f"Title: {case['title']}\n"
+            f"Description (EN): {case.get('description_en', '')}\n"
+            f"Description (DE): {case.get('description_de', '')}"
+        )
+    else:
+        case_block = (
+            f"Case ID: {case['id']}\n"
+            f"Sector: {case['sector']}\n"
+            f"Title: {case['title']}\n"
+            f"Description: {case.get('description_en') or case.get('description_de', '')}\n"
+            f"Structured Profile: {json.dumps(case['profile'], ensure_ascii=False)}"
+        )
 
     if strategy == "zero_shot":
         return (
@@ -202,6 +218,7 @@ class BenchmarkRunner:
         adapter: str = "baseline",
         strategy: str = "schema_constrained",
         model: str = "deterministic-rule-engine-v1",
+        unstructured: bool = False,
     ) -> None:
         if adapter not in {"baseline", "openai"}:
             raise ValueError(f"Unsupported adapter: {adapter}")
@@ -210,6 +227,7 @@ class BenchmarkRunner:
         self.adapter = adapter
         self.strategy = strategy
         self.model = model
+        self.unstructured = unstructured
 
     def run(self, dataset: dict[str, Any]) -> dict[str, Any]:
         from aiact import ModelProfile, RiskClassifier
@@ -235,7 +253,7 @@ class BenchmarkRunner:
                 pred_tier = res.normalized_tier
                 pred_articles = res.mandatory_articles
             else:
-                prompt = build_prompt(case, self.strategy)
+                prompt = build_prompt(case, self.strategy, unstructured=self.unstructured)
                 parsed = _call_openai_json(prompt, self.model, api_key)
                 pred_tier = str(parsed.get("predicted_tier", "minimal"))
                 pred_articles = list(parsed.get("predicted_articles", []))
@@ -275,6 +293,7 @@ class BenchmarkRunner:
             "regulation": dataset.get("regulation", "Regulation (EU) 2024/1689"),
             "adapter": self.adapter,
             "strategy": self.strategy,
+            "unstructured_prompt": self.unstructured,
             "model": self.model,
             "executed_at_utc": datetime.now(UTC).isoformat(),
             "metrics": {

@@ -5,7 +5,7 @@ import { ResearchBenchmarkExplorer } from "@/components/ResearchBenchmarkExplore
 export const metadata: Metadata = {
   title: "Forschung & Methodik",
   description:
-    "Working Paper, 24-Fälle-Benchmark-Datensatz, statistische Evaluierungs-Engine und Forschungsfragen (RQ1–RQ3) zum EU AI Act (EU 2024/1689).",
+    "Working Paper, 32-Fälle-Benchmark-Datensatz (inkl. Art.-6(3)-Ausnahmen), statistische Evaluierungs-Engine und Forschungsfragen (RQ1–RQ3) zum EU AI Act (EU 2024/1689).",
 };
 
 const rubric = [
@@ -64,12 +64,20 @@ export default function ForschungPage() {
         </p>
         <div className="mt-6 flex flex-wrap gap-3 text-sm">
           <a
-            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/WORKING_PAPER.md"
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/AIActEU_Working_Paper_v1.0.pdf"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-foreground px-4 py-2 font-medium text-background transition-opacity hover:opacity-85"
           >
-            Working Paper (PDF/MD) ↗
+            Working Paper (PDF) ↗
+          </a>
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/WORKING_PAPER.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
+          >
+            Markdown ↗
           </a>
           <a
             href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/benchmarks/sme_compliance_eval_v1.json"
@@ -77,7 +85,7 @@ export default function ForschungPage() {
             rel="noopener noreferrer"
             className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
           >
-            Dataset JSON (24 Fälle) ↗
+            Dataset JSON (32 Fälle) ↗
           </a>
           <a
             href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/results/BASELINE_EVAL_REPORT.md"
@@ -98,7 +106,7 @@ export default function ForschungPage() {
           </h2>
           <p className="mt-1.5 text-sm text-muted">
             Reale Ergebnisse des deterministischen Baseline-Laufs auf dem anonymisierten
-            24-Fälle-Datensatz für KMU, Controlling und Steuerberatung.
+            32-Fälle-Datensatz für KMU, Controlling und Steuerberatung (inkl. Art.-6(3)-Ausnahmen).
           </p>
         </div>
         <ResearchBenchmarkExplorer />

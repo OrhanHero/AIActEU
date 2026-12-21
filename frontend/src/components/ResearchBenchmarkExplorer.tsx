@@ -124,7 +124,7 @@ export function ResearchBenchmarkExplorer() {
         className="flex flex-wrap gap-6 border-b border-border"
       >
         {[
-          { id: "cases" as const, label: `24 Referenzfälle (${filteredCases.length})` },
+          { id: "cases" as const, label: `${metrics.total_cases} Referenzfälle (${filteredCases.length})` },
           { id: "matrix" as const, label: "4×4-Konfusionsmatrix" },
           { id: "strategies" as const, label: "5 Prompting-Strategien" },
         ].map((tab) => {
@@ -259,7 +259,7 @@ export function ResearchBenchmarkExplorer() {
           <p className="text-sm leading-relaxed text-muted">
             Zeilen zeigen die erwartete Risikoklasse (Ground Truth), Spalten die Vorhersage des
             deterministischen Baseline-Modells (<code className="font-mono text-xs">{baselineReport.model}</code>).
-            Hinweis zum Jaccard-Wert <strong>0,8438</strong>: Bei den 5 verbotenen Fällen (Art. 5)
+            Hinweis zum Jaccard-Wert <strong>{metrics.mean_article_jaccard.toFixed(4).replace(".", ",")}</strong>: Bei den 6 verbotenen Fällen (Art. 5)
             gibt die abwärtskompatible Rule-Engine konservativ zusätzlich Art. 9, 10 und 14 aus
             (Einzel-Jaccard 0,25) – ein bewusst dokumentierter Befund gegen reine Containment-Metriken.
           </p>
@@ -323,7 +323,7 @@ export function ResearchBenchmarkExplorer() {
               Live gegen OpenAI-Modelle reproduzieren (optional mit <code className="font-mono">OPENAI_API_KEY</code>):
             </p>
             <pre className="overflow-x-auto font-mono text-xs leading-relaxed text-muted">
-              {`python -m aiact.cli --run-benchmark --adapter openai --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md`}
+              {`python -m aiact.cli --run-benchmark --adapter openai --unstructured --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md`}
             </pre>
           </div>
         </div>

@@ -37,7 +37,12 @@ def main() -> None:
     parser.add_argument(
         "--run-benchmark",
         action="store_true",
-        help="Run statistical 24-case SME compliance benchmark (Precision/Recall/Macro-F1 & Confusion Matrix)",
+        help="Run statistical 32-case SME compliance benchmark (Precision/Recall/Macro-F1 & Confusion Matrix)",
+    )
+    parser.add_argument(
+        "--unstructured",
+        action="store_true",
+        help="Omit structured profile booleans from prompts (prose-only LLM evaluation)",
     )
     parser.add_argument(
         "--dataset",
@@ -123,7 +128,12 @@ def main() -> None:
     elif args.run_benchmark:
         dataset = load_benchmark_dataset(args.dataset)
         model_label = "deterministic-rule-engine-v1" if args.adapter == "baseline" else args.model
-        runner = BenchmarkRunner(adapter=args.adapter, strategy=args.strategy, model=model_label)
+        runner = BenchmarkRunner(
+            adapter=args.adapter,
+            strategy=args.strategy,
+            model=model_label,
+            unstructured=args.unstructured,
+        )
         report = runner.run(dataset)
         if args.markdown_out:
             md_path = Path(args.markdown_out)

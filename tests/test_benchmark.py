@@ -1,4 +1,4 @@
-"""Unit tests for the 24-case EU AI Act statistical benchmark & prompting engine."""
+"""Unit tests for the 32-case EU AI Act statistical benchmark & prompting engine."""
 
 from aiact import (
     PROMPTING_STRATEGIES,
@@ -15,9 +15,9 @@ from aiact import (
 def test_benchmark_dataset_integrity() -> None:
     dataset = load_benchmark_dataset()
     cases = dataset["cases"]
-    assert len(cases) == 24
+    assert len(cases) == 32
     ids = {c["id"] for c in cases}
-    assert len(ids) == 24
+    assert len(ids) == 32
     expected_labels = {"prohibited", "high_risk", "limited_transparency", "minimal"}
     assert {c["expected_tier"] for c in cases} == expected_labels
 
@@ -27,17 +27,19 @@ def test_baseline_benchmark_run_and_confusion_matrix() -> None:
     report = BenchmarkRunner(adapter="baseline").run(dataset)
     metrics = report["metrics"]
 
-    assert metrics["total_cases"] == 24
+    assert metrics["total_cases"] == 32
     assert metrics["accuracy"] == 1.0
     assert metrics["macro_f1"] == 1.0
     assert metrics["article_containment_rate"] == 1.0
+    assert report["unstructured_prompt"] is False
 
     row_sums = sum(sum(row.values()) for row in metrics["confusion_matrix"].values())
-    assert row_sums == 24
+    assert row_sums == 32
 
     md = render_markdown_report(report)
     assert "## Confusion Matrix" in md
     assert "CASE-01" in md
+    assert "CASE-32" in md
 
 
 def test_prohibited_practices_and_fria_taxonomy() -> None:
@@ -67,6 +69,35 @@ def test_prohibited_practices_and_fria_taxonomy() -> None:
     assert "Article 27" in credit_res.mandatory_articles
 
 
+def test_art6_3_derogation_reduces_high_risk_with_documentation_duties() -> None:
+    classifier = RiskClassifier()
+
+    minimal_exc = classifier.evaluate(
+        ModelProfile(
+            domain="recruitment_and_hr",
+            autonomous_decision_making=False,
+            annex_iii_derogation_art6_3=True,
+        )
+    )
+    assert minimal_exc.normalized_tier == "minimal"
+    assert minimal_exc.art6_3_exception_applied is True
+    assert "Article 6(3)" in minimal_exc.mandatory_articles
+    assert "Article 6(4)" in minimal_exc.mandatory_articles
+    assert "Article 49(2)" in minimal_exc.mandatory_articles
+
+    genai_exc = classifier.evaluate(
+        ModelProfile(
+            domain="creditworthiness_scoring",
+            autonomous_decision_making=False,
+            annex_iii_derogation_art6_3=True,
+            generative_ai=True,
+        )
+    )
+    assert genai_exc.normalized_tier == "limited_transparency"
+    assert genai_exc.art6_3_exception_applied is True
+    assert "Article 50" in genai_exc.mandatory_articles
+
+
 def test_prompt_builders_cover_all_five_strategies() -> None:
     dataset = load_benchmark_dataset()
     sample_case = dataset["cases"][0]
@@ -75,6 +106,17 @@ def test_prompt_builders_cover_all_five_strategies() -> None:
         prompt = build_prompt(sample_case, strategy)
         assert sample_case["id"] in prompt
         assert "JSON" in prompt
+        assert "Structured Profile:" in prompt
+
+
+def test_unstructured_prompt_omits_profile_flags() -> None:
+    dataset = load_benchmark_dataset()
+    sample_case = dataset["cases"][24]
+    unstructured_prompt = build_prompt(sample_case, "rag_grounded", unstructured=True)
+    assert "Structured Profile:" not in unstructured_prompt
+    assert "annex_iii_derogation_art6_3" not in unstructured_prompt
+    assert "Description (EN):" in unstructured_prompt
+    assert "Description (DE):" in unstructured_prompt
 
 
 def test_metrics_computation_imperfect_predictions() -> None:

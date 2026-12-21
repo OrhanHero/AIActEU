@@ -29,6 +29,7 @@ class ModelProfile:
     prohibited_practice: str | None = None
     generative_ai: bool = False
     public_authority_or_credit_deployer: bool = False
+    annex_iii_derogation_art6_3: bool = False
 
 
 @dataclass
@@ -37,6 +38,7 @@ class AssessmentResult:
     mandatory_articles: list[str] = field(default_factory=list)
     normalized_tier: str = "minimal"
     fria_required: bool = False
+    art6_3_exception_applied: bool = False
 
 
 PROHIBITED_PRACTICES = frozenset(
@@ -84,6 +86,24 @@ class RiskClassifier:
                 normalized_tier="prohibited",
                 fria_required=False,
             )
+
+        if profile.domain in HIGH_RISK_DOMAINS and not profile.autonomous_decision_making:
+            if profile.annex_iii_derogation_art6_3:
+                if profile.generative_ai:
+                    return AssessmentResult(
+                        risk_tier="Limited Risk / Art. 6(3) Exception (Title III/IV)",
+                        mandatory_articles=["Article 6(3)", "Article 6(4)", "Article 49(2)", "Article 50"],
+                        normalized_tier="limited_transparency",
+                        fria_required=False,
+                        art6_3_exception_applied=True,
+                    )
+                return AssessmentResult(
+                    risk_tier="Minimal / Art. 6(3) Exception (Title III)",
+                    mandatory_articles=["Article 6(3)", "Article 6(4)", "Article 49(2)"],
+                    normalized_tier="minimal",
+                    fria_required=False,
+                    art6_3_exception_applied=True,
+                )
 
         if profile.domain in HIGH_RISK_DOMAINS or profile.autonomous_decision_making:
             articles = [
