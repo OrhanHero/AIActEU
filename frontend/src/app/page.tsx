@@ -141,13 +141,23 @@ export default function Home() {
 
       {/* 4. Three Calm Platform Entry Cards */}
       <section className="border-t border-border py-14 sm:py-16" aria-label="Werkzeuge und Register">
-        <div className="mb-8">
-          <h2 className="text-2xl font-semibold tracking-tight text-foreground">
-            Compliance &amp; Research Werkzeuge
-          </h2>
-          <p className="mt-1 text-sm text-muted">
-            Strukturierte Übersichten für Entwickler, Unternehmen und Kanzleien.
-          </p>
+        <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+              Compliance &amp; Research Werkzeuge
+            </h2>
+            <p className="mt-1 text-sm text-muted">
+              Strukturierte Übersichten und Evaluierungs-Frameworks für Entwickler, KMU und Kanzleien.
+            </p>
+          </div>
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/RESEARCH_METHODOLOGY.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-foreground hover:text-cyan"
+          >
+            Research Methodology (GitHub) ↗
+          </a>
         </div>
 
         <div className="grid gap-6 md:grid-cols-3">

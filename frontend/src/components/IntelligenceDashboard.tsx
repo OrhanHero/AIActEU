@@ -1,27 +1,32 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { Article } from "@/lib/articles";
 import { ArticleCard } from "./ArticleCard";
 
-type StreamId = "all" | "policy" | "models" | "safety" | "research";
+type StreamId = "all" | "policy" | "technisch" | "business" | "breaking";
 
 const streams: { id: StreamId; label: string; slugs?: string[] }[] = [
   { id: "all", label: "Alle" },
-  { id: "policy", label: "Regulierung", slugs: ["policy", "breaking-news"] },
-  { id: "models", label: "Modelle", slugs: ["models", "multimodal", "coding"] },
-  { id: "safety", label: "Sicherheit", slugs: ["safety", "security"] },
-  { id: "research", label: "Forschung", slugs: ["research", "hardware", "open-source"] },
+  { id: "policy", label: "Regulierung & Policy", slugs: ["policy", "safety"] },
+  { id: "technisch", label: "Modelle & Technik", slugs: ["technisch", "tools", "research", "hardware"] },
+  { id: "business", label: "Wirtschaft & KMU", slugs: ["business", "applications"] },
+  { id: "breaking", label: "Aktuelle Meldungen", slugs: ["breaking-news"] },
 ];
 
 export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
   const [activeStream, setActiveStream] = useState<StreamId>("all");
 
+  const sortedArticles = useMemo(
+    () => [...articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt)),
+    [articles]
+  );
+
   const currentStream = streams.find((s) => s.id === activeStream) ?? streams[0];
   const filtered = currentStream.slugs
-    ? articles.filter((a) => currentStream.slugs!.includes(a.categorySlug))
-    : articles;
+    ? sortedArticles.filter((a) => currentStream.slugs!.includes(a.categorySlug))
+    : sortedArticles;
 
   const visible = filtered.slice(0, 6);
 
@@ -33,7 +38,7 @@ export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
             Aktuelle Beiträge
           </h2>
           <p className="mt-1.5 text-sm text-muted">
-            Kuratierte Entwicklungen aus Primärquellen, Forschung und europäischer Regulierung.
+            Kuratierte Entwicklungen aus Primärquellen, Forschung, KMU-Praxis und europäischer Regulierung.
           </p>
         </div>
         <Link href="/kategorien" className="text-sm font-medium text-foreground hover:text-cyan">

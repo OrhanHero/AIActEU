@@ -12,15 +12,17 @@ export function ArticleCard({ article }: { article: Article }) {
   return (
     <article className="group flex flex-col justify-between border-t border-border pt-5">
       <div className="flex flex-col gap-2.5">
-        <div className="flex items-center gap-2.5 text-xs text-muted">
-          <span className="font-medium text-foreground">{category ? category.title : "Analyse"}</span>
+        <div className="flex items-center gap-2 text-xs text-muted">
+          <span className="truncate font-medium text-foreground">
+            {category ? category.title : "Analyse"}
+          </span>
           <span aria-hidden>·</span>
-          <time dateTime={article.publishedAt} className="tabular-nums">
+          <time dateTime={article.publishedAt} className="shrink-0 tabular-nums">
             {formatDate(article.publishedAt)}
           </time>
         </div>
 
-        <h3 className="text-[19px] font-semibold leading-snug tracking-tight text-foreground transition-colors group-hover:text-cyan">
+        <h3 className="text-[18px] font-semibold leading-snug tracking-tight text-foreground transition-colors group-hover:text-cyan line-clamp-3">
           <a href={article.sourceUrl} target="_blank" rel="noopener noreferrer">
             {article.title}
           </a>
@@ -29,16 +31,16 @@ export function ArticleCard({ article }: { article: Article }) {
         <p className="text-sm leading-relaxed text-muted line-clamp-2">{article.summary}</p>
       </div>
 
-      <div className="mt-4 flex items-center justify-between text-xs text-muted">
-        <span>{article.humanReviewed ? "Redaktionell geprüft" : "Primärquelle"}</span>
+      <div className="mt-4 flex items-center justify-between gap-3 text-xs text-muted">
+        <span className="shrink-0">{article.humanReviewed ? "Geprüft" : "Primärquelle"}</span>
         <a
           href={article.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 font-medium text-foreground transition-colors hover:text-cyan"
+          className="inline-flex min-w-0 items-center gap-1 font-medium text-foreground transition-colors hover:text-cyan"
         >
-          <span>{article.sourceName}</span>
-          <span aria-hidden>↗</span>
+          <span className="truncate">{article.sourceName}</span>
+          <span className="shrink-0" aria-hidden>↗</span>
         </a>
       </div>
     </article>
