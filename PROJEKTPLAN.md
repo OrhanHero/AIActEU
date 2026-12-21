@@ -1,7 +1,7 @@
 # 📋 AIActEU KI News Webseite – Vollständiger Projektplan
 
-**Datum:** 21.12.2026 (Aktualisiert · Inhalts-Update & Akademische Forschungs-Dokumentation)  
-**Status:** Live-Betrieb, European AI Intelligence Architektur & Open-Source-Forschungsreferenz (Stand 21.12.2026: 214 ingestierte Artikel aus 24 verifizierten Quellen; Lead Story zu Anthropics Sicherheitsdrosselung bei Claude, US-Chip-Exportkontrollen, Gemini Helium, GPT-Live-1.2, OpenAIs Human-Oversight-Studie und Meta Muse Glimmer 1.5; akademische Projektdarstellung in [`README.md`](./README.md), [`CITATION.cff`](./CITATION.cff) und [`docs/RESEARCH_METHODOLOGY.md`](./docs/RESEARCH_METHODOLOGY.md) vollständig auf GitHub veröffentlicht)  
+**Datum:** 21.12.2026 (Aktualisiert · 100 % Verifizierte Quellen & Research-Editorial Redesign)  
+**Status:** Live-Betrieb, ruhiges Hell-Design (OpenAI/Anthropic-Stil) & Open-Source-Forschungsreferenz (Stand 21.12.2026: **27/27 aktive, verifizierte Primärquellen (100 %)** inkl. MIT Technology Review AI, Google AI Blog & Microsoft Azure Blog, **244 ingestierte Artikel**; alle 5 Startseiten-Filter-Tabs vollständig befüllt, Assets-first-Deployment gegen CDN-404-Caching, akademische Dokumentation in [`README.md`](./README.md), [`CITATION.cff`](./CITATION.cff) und [`docs/RESEARCH_METHODOLOGY.md`](./docs/RESEARCH_METHODOLOGY.md) auf GitHub veröffentlicht)  
 **Forschungskontext:** Orhan Kahraman (B.A. Betriebswirtschaftslehre – Steuerberatung, 5. Semester, IU Internationale Hochschule, `orhan.kahraman@iu-study.org`) · Forschungsgebiet: BWL (Steuerberatung), Unternehmensplanung & Controlling, Digitale Geschäftsmodelle, EU AI Act & Regulierung  
 **Zielgruppe:** Entwickler, KI-Forscher, Policy-Maker, Tech-Interessierte (DE/EN)
 
