@@ -1,0 +1,32 @@
+{
+  "title": "AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Kahraman, Orhan",
+      "affiliation": "IU International University of Applied Sciences",
+      "orcid": "0009-0004-6323-3562"
+    }
+  ],
+  "keywords": [
+    "EU AI Act",
+    "Regulation (EU) 2024/1689",
+    "SME Compliance",
+    "Tax Advisory",
+    "LLM Evaluation",
+    "Prompt Engineering",
+    "Agentic Workflows",
+    "Benchmarking",
+    "AI Governance"
+  ],
+  "description": "AIActEU is an open-source applied research framework and regulatory intelligence platform for operationalizing and evaluating compliance under the European Union Artificial Intelligence Act (Regulation (EU) 2024/1689). Release v1.0.1 includes a 32-case anonymized bilingual (DE/EN) SME, controlling, and tax-advisory benchmark dataset across four sectors and four risk tiers (including Art. 6(3) derogation edge cases), a statistical evaluation engine supporting five prompting strategies and an optional --unstructured prose-only OpenAI API adapter, deterministic baseline evaluation results (100.00% Accuracy, Macro-F1 1.0000, Mean Article Jaccard 0.8594), and Working Paper v1.0.",
+  "related_identifiers": [
+    {
+      "identifier": "https://aiacteu.de/forschung",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
