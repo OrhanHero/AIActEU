@@ -58,7 +58,7 @@ export default function Home() {
               European AI Governance · Intelligence
             </span>
             <span className="text-border">/</span>
-            <span className="text-muted">Ausgabe: 14. Dezember 2026</span>
+            <span className="text-muted">Ausgabe: 21. Dezember 2026</span>
           </div>
 
           <h1 className="font-serif-heading text-3xl font-bold leading-[1.08] tracking-tight text-foreground sm:text-5xl">

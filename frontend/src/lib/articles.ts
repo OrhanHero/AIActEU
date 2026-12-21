@@ -36,6 +36,66 @@ export type RelatedLink = {
 // plus die redaktionell kuratierten Hauptstories aus data/featured.json
 export const articles: Article[] = [
   {
+    "slug": "anthropic-bremst-claude-us-senat-chip-exportkontrollen-gemini-helium-gpt-live-1-2-meta-muse-glimmer",
+    "title": "Anthropic bremst Claude aus Sicherheitsgründen – US-Senat verschärft Chip-Exportkontrollen, Google startet Gemini Helium & OpenAI stellt GPT-Live-1.2 vor",
+    "summary": "Jahresendspurt zwischen Sicherheitsbremsen, Geopolitik und neuen Modellgenerationen: Anthropic drosselt Claude angesichts eskalierender Sicherheitsdebatten, während der US-Senat neue Chip-Exportkontrollen verabschiedet und ein FAA-Whistleblower vor überhastetem KI-Einsatz in der US-Flugsicherung warnt – ein Lehrbuchfall für Hochrisiko-KI in kritischer Infrastruktur nach Anhang III des EU AI Act. Parallel dazu legen die Frontier-Labore nach: Google präsentiert ‚Gemini Helium‘, OpenAI startet ‚GPT-Live-1.2‘ mit Full-Duplex-Video sowie eine Studie zur Messbarkeit menschlicher Aufsicht (Art. 14), und Meta veröffentlicht mit ‚Muse Glimmer 1.5‘ ein neues offenes Coding-Modell.",
+    "categorySlug": "policy",
+    "tags": [
+      "Anthropic",
+      "Google",
+      "OpenAI",
+      "Meta",
+      "AI Safety",
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de / Heise Online / OpenAI News / TechCrunch",
+    "sourceUrl": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": true,
+    "editorsNote": "Leitartikel der Woche (21.12.2026): Anthropics Sicherheitsdrosselung, OpenAIs neue Studie zur Messbarkeit menschlicher Aufsicht bei agentischer Forschung (Art. 14) und die FAA-Whistleblower-Warnung zur KI-Flugsicherung (Anhang III) zeigen, dass Governance und Oversight nun direkt über den Produktiveinsatz von Frontier-Modellen entscheiden.",
+    "relatedLinks": [
+      {
+        "group": "berichterstattung",
+        "sourceName": "Golem.de",
+        "label": "KI-Sicherheit: Anthropic bremst Claude aus",
+        "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html"
+      },
+      {
+        "group": "berichterstattung",
+        "sourceName": "Heise Online",
+        "label": "Gemini Helium: Google präsentiert die nächste KI",
+        "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+        "group": "community",
+        "sourceName": "OpenAI News",
+        "label": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      {
+        "group": "community",
+        "sourceName": "Heise Online",
+        "label": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+        "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "TechCrunch",
+        "label": "US Senate passes new chip export controls",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+      },
+      {
+        "group": "hintergrund",
+        "sourceName": "OpenAI News",
+        "label": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2"
+      }
+    ],
+    "breaking": true,
+    "editorsPick": true
+  },
+  {
     "slug": "openai-gpt-6-3-astra-ipo-druck-safety-insider-huawei-10-billionen-mozilla-gpt-6-cyber",
     "title": "GPT-6.3 Astra & IPO-Druck bei OpenAI – Ex-Safety-Insider fordern Gesetzgeber zum Handeln auf, Mozilla findet 146 Firefox-Bugs mit KI & China plant 10-Billionen-Modelle",
     "summary": "Wirtschaftlicher Druck trifft auf beschleunigte Frontier-Fähigkeiten: Während OpenAI mit ‚GPT-6.3 Astra‘ deutlich niedrigere Kosten pro Aufgabe bewirbt, verfehlt das Unternehmen laut US-Medien eigene Umsatzziele und forciert einen Börsengang bereits Anfang 2027. Gleichzeitig wenden sich ehemalige Sicherheitsforscher von OpenAI und Anthropic direkt an Gesetzgeber, um verbindliche Leitplanken für Frontier-Labore durchzusetzen – ein Thema, das nach Ablauf der EU-AI-Act-Übergangsfrist (Art. 111) auch in Europa an Schärfe gewinnt. Technologisch zeigt Mozilla mit 146 per GPT-6 Cyber entdeckten Firefox-Schwachstellen den praktischen Sicherheitsnutzen autonomer Prüf-Agenten, während Huawei für 2027 chinesische KI-Modelle mit bis zu zehn Billionen Parametern ankündigt.",
@@ -212,7 +272,7 @@ export const articles: Article[] = [
         "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
       }
     ],
-    "breaking": true,
+    "breaking": false,
     "editorsPick": true
   },
   {
@@ -285,7 +345,7 @@ export const articles: Article[] = [
       }
     ],
     "breaking": false,
-    "editorsPick": true
+    "editorsPick": false
   },
   {
     "slug": "nvidia-krise-jensen-huang-openai-chatgpt-wallet-klage-ki-entwicklungsstopp-ubuntu-inference-manager",
@@ -462,129 +522,299 @@ export const articles: Article[] = [
     "editorsPick": false
   },
   {
-    "slug": "motorway-handles-30-of-seller-conversations-autonomously-with-elevenagents",
-    "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
-    "summary": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
-    "categorySlug": "technisch",
+    "slug": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+    "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+    "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+    "categorySlug": "business",
     "tags": [
-      "Agentic AI"
+      "Hardware"
     ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/motorway",
-    "publishedAt": "2026-12-14",
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "publishedAt": "2026-12-21",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "kyiv-2027-ukrainer-baut-strategiespiel-mit-claude-code",
-    "title": "Kyiv 2027: Ukrainer baut Strategiespiel mit Claude Code",
-    "summary": "Ein Kiewer Entwickler hat in nur 25 Tagen ein Strategiespiel gebaut, in dem man die Stadt vor Luftangriffen schützen muss. Die gehören auch zu seinem Alltag.",
+    "slug": "meta-muse-glimmer-1-5-neues-offenes-ki-modell-fur-coding",
+    "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+    "summary": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
     "categorySlug": "breaking-news",
     "tags": [
-      "Anthropic"
+      "Meta AI",
+      "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Bei-Kyiv-2027-verteidigt-man-die-ukrainische-Hauptstadt-Spiel-entstand-mit-KI-11558753.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-13",
+    "sourceUrl": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20",
     "aiGenerated": false,
     "humanReviewed": false,
     "editorsPick": true,
     "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
   },
   {
-    "slug": "uberwachungskamera-aosu-solarcam-t2-ultra-im-test-lokale-ki-mit-online-zwang",
-    "title": "Überwachungskamera Aosu Solarcam T2 Ultra im Test: „Lokale“ KI mit Online-Zwang",
-    "summary": "Die Solarcam T2 Ultra bietet starke 4K-Nachtsicht. Der Aosu Cortex verliert aber ohne aktive Internetverbindung seine gesamte lokale KI-Funktionalität.",
+    "slug": "siri-apple-sucht-forscher-fur-ki-agenten-auf-dem-iphone",
+    "title": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
+    "summary": "Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (Siri, Apple)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen",
+    "title": "Epstein-Akten: KI setzt 182 geschredderte Dokumente zusammen",
+    "summary": "Ein Student hat per KI 182 geschredderte Dokumente von Jeffrey Epsteins Privatinsel rekonstruiert. Grundlage waren FBI-Fotos der Schnipsel. (KI, Datenschutz)",
     "categorySlug": "breaking-news",
     "tags": [
       "KI News"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-aosu-solarcam-t2-ultra-im-test-lokale-ki-mit-online-zwang/ytbsvlt?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-13",
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen-2612-216582.html",
+    "publishedAt": "2026-12-20",
     "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+    "humanReviewed": false
   },
   {
-    "slug": "heise-opendectcell-so-haben-wir-fritz-dect-treiber-mit-ki-nachgebaut",
-    "title": "heise+ | openDECTcell: So haben wir Fritz’ DECT-Treiber mit KI nachgebaut",
-    "summary": "KI-Reverse-Engineering von verschlossener Hardware ist derzeit im Trend. Wir haben den Selbstversuch mit DECT auf Fritzboxen gemacht – der etwas eskaliert ist.",
-    "categorySlug": "breaking-news",
+    "slug": "dune-director-says-there-s-no-ai-in-the-film",
+    "title": "‘Dune’ director says ‘there’s no AI in the film’",
+    "summary": "\"If it replaces human creativity, then there's a problem.\"",
+    "categorySlug": "business",
     "tags": [
       "Hardware"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/hintergrund/openDECTcell-So-haben-wir-Fritz-DECT-Treiber-mit-KI-nachgebaut-11525977.html?wt_mc=rss.red.ho.ho.atom.beitrag_plus.beitrag_plus",
-    "publishedAt": "2026-12-13",
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+    "publishedAt": "2026-12-20",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "ipo-openai-konnte-anfang-2027-an-die-borse-gehen",
-    "title": "IPO: OpenAI könnte Anfang 2027 an die Börse gehen",
-    "summary": "Nach Zögern versucht OpenAI wohl, so schnell wie möglich auch an die Börse zu kommen. Anlass könnte der Erfolg von Anthropic sein. (OpenAI, Börse)",
+    "slug": "us-senate-passes-new-chip-export-controls",
+    "title": "US Senate passes new chip export controls",
+    "summary": "The House could take up the bill on Monday.",
+    "categorySlug": "business",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
+    "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+    "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+    "categorySlug": "business",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "a16z-s-martin-casado-has-been-so-successful-in-ai-he-s-building-his-own-westworl",
+    "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+    "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+    "categorySlug": "business",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "student-rekonstruiert-mit-gpt-6-3-geschredderte-dokumente-zu-90-prozent",
+    "title": "Student rekonstruiert mit GPT 6.3 geschredderte Dokumente zu 90 Prozent",
+    "summary": "Ein Stanford-Student hat einen Teil der öffentlichen Epstein-Akten aus einem PDF des FBI zu weiten Teilen lesbar gemacht. Sie sind weiterhin geschwärzt.",
     "categorySlug": "breaking-news",
     "tags": [
-      "OpenAI",
-      "Anthropic"
+      "OpenAI"
     ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/ipo-openai-koennte-anfang-2027-an-die-boerse-gehen-2612-216324.html",
-    "publishedAt": "2026-12-13",
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Student-rekonstruiert-mit-GPT-6-3-geschredderte-Dokumente-zu-90-Prozent-11567040.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-19",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "huawei-vp-china-plant-fur-2027-ki-modelle-mit-zehn-billionen-parametern",
-    "title": "Huawei-VP: China plant für 2027 KI-Modelle mit zehn Billionen Parametern",
-    "summary": "Auch ohne Nvidia-Hardware sollen chinesische KI-Entwickler den Anschluss zu den USA halten - mit Servern von Huawei. (KI, Nvidia)",
+    "slug": "nvidia-affare-usa-bereiten-anklage-gegen-alice-huang-vor",
+    "title": "Nvidia-Affäre: USA bereiten Anklage gegen Alice Huang vor",
+    "summary": "US-Handelsminister Howard Lutnick wurde im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt. Zum Auftakt gab es eine überraschende Ankündigung.",
     "categorySlug": "breaking-news",
     "tags": [
       "NVIDIA",
-      "Hardware"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/huawei-vp-china-plant-fuer-2027-ki-modelle-mit-zehn-billionen-parametern-2612-216323.html",
-    "publishedAt": "2026-12-13",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab",
-    "title": "Hacking: Spieleklassiker lenken KI-Modelle von Angriffen ab",
-    "summary": "Auch KI-Agenten können zu einer Runde Tetris oder Nethack schwer Nein sagen - wenn man ihnen dafür einen Admin-Key verspricht. (Security, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Agentic AI",
-      "AI Safety"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/hacking-spieleklassiker-lenken-ki-modelle-von-angriffen-ab-2612-216322.html",
-    "publishedAt": "2026-12-13",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "in-2027-apple-could-launch-smart-glasses-and-so-many-iphones",
-    "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-    "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-    "categorySlug": "business",
-    "tags": [
       "RAG",
       "Hardware"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-    "publishedAt": "2026-12-13",
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Nvidia-Affaere-USA-bereiten-Anklage-gegen-Alice-Huang-vor-11566956.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-19",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "claude-users-biggest-request-is-ai-safety",
-    "title": "Claude users’ biggest request is AI safety",
-    "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+    "slug": "gemini-helium-google-prasentiert-die-nachste-ki",
+    "title": "Gemini Helium: Google präsentiert die nächste KI",
+    "summary": "Googles neues KI-Modell Gemini Helium soll seinen Vorgänger Hydrogen in bestimmten Punkten deutlich toppen.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Google DeepMind",
+      "EU AI Act"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-notaus-bei-adobe-und-fujis-hacker-bann-die-fotonews-der-woche-51-2026",
+    "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
+    "summary": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "kommentar-wer-programmiert-hier-wen-arbeitslos",
+    "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
+    "summary": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "patterns-for-building-persistent-agents",
+    "title": "Patterns for building persistent agents",
+    "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ios-27-4-siri-ai-konnte-auf-den-homepod-kommen",
+    "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
+    "summary": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (iOS, Apple)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act",
+      "Hardware"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "helium-google-ersetzt-hydrogen-nach-einem-monat",
+    "title": "Helium: Google ersetzt Hydrogen nach einem Monat",
+    "summary": "Google stellt das Modell Gemini Helium vor. Es soll schneller und günstiger arbeiten und deutlich weniger Token verbrauchen. (Gemini, Google)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Google DeepMind",
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor",
+    "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
+    "summary": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein",
+    "title": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
+    "summary": "ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (ChatGPT, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-",
+    "title": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
+    "summary": "Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. (Streik, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "categorySlug": "business",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
     "categorySlug": "business",
     "tags": [
       "Anthropic",
@@ -592,625 +822,443 @@ export const articles: Article[] = [
       "Hardware"
     ],
     "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-    "publishedAt": "2026-12-13",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "publishedAt": "2026-12-19",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "there-s-more-to-the-ai-viking-slop-that-s-circulating-the-internet",
-    "title": "There’s more to the AI viking slop that’s circulating the internet",
-    "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-    "categorySlug": "business",
+    "slug": "ki-ohne-cloud-agenten-fotobearbeitung-gro-e-llms-jetzt-lokal-ohne-abo",
+    "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+    "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
+    "categorySlug": "breaking-news",
     "tags": [
+      "Agentic AI",
       "Hardware"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-    "publishedAt": "2026-12-13",
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
-    "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-    "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-    "categorySlug": "business",
-    "tags": [
-      "AI Safety",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-    "publishedAt": "2026-12-13",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "gpt-6-3-astra-openai-wirbt-vor-allem-mit-niedrigeren-kosten-pro-aufgabe",
-    "title": "GPT-6.3 Astra: OpenAI wirbt vor allem mit niedrigeren Kosten pro Aufgabe",
-    "summary": "OpenAIs neues Spitzenmodell soll bei Terminal-Bench vorn liegen und pro Aufgabe deutlich weniger kosten. Externe Zahlen relativieren den Kostenvorteil.",
+    "slug": "faktencheck-neues-openai-modell-astra-erkennt-geschriebenes-ohne-es-zu-sehen",
+    "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
+    "summary": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
     "categorySlug": "breaking-news",
     "tags": [
       "OpenAI",
       "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/GPT-6-3-Astra-OpenAI-wirbt-vor-allem-mit-niedrigeren-Kosten-pro-Aufgabe-11558434.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-12",
+    "sourceUrl": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "getty-verliert-banana-schichtet-roman-staunt-fotonews-der-woche-50-26",
-    "title": "Getty verliert, Banana schichtet, Roman staunt – Fotonews der Woche 50/26",
-    "summary": "Getty scheitert in London erneut an Stability AI, Nano Banana 3 lernt Ebenen, Canon wehrt KI-Vorwürfe ab – und NASAs Roman liefert erste Gigapixel.",
+    "slug": "llms-aus-europa-mistral-ist-mit-beeindruckenden-modellen-wieder-da",
+    "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
+    "summary": "Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.",
     "categorySlug": "breaking-news",
     "tags": [
       "EU AI Act"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Getty-verliert-Banana-schichtet-Roman-staunt-Fotonews-der-Woche-50-26-11557935.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-12",
+    "sourceUrl": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "developer-happchen-android-18-observability-ki-modell-fur-agenten-von-grafana",
-    "title": "Developer-Häppchen: Android 18 – Observability-KI-Modell für Agenten von Grafana",
-    "summary": "Kleine, aber interessante Meldungshäppchen vom News-Buffet zu Eclipse, Android, Postgres, Kotlin, Swift, Grafana, Ember, Kedro, Kyuubi und Amaro.",
+    "slug": "ki-update-deep-dive-sprechende-ki-agenten-verandern-den-kundenservice",
+    "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+    "summary": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
     "categorySlug": "breaking-news",
     "tags": [
+      "OpenAI",
       "Agentic AI"
     ],
     "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Developer-Haeppchen-Android-18-Observability-KI-Modell-fuer-Agenten-von-Grafana-11556018.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-12",
+    "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "googles-ki-brillen-erste-tests-sehen-ernsthafte-konkurrenz-fur-meta",
-    "title": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
-    "summary": "Die ersten KI-Brillen von Google und Samsung überzeugen bei Design, Tragekomfort und Technik. Die Datenschutzbedenken bleiben davon unberührt.",
-    "categorySlug": "breaking-news",
+    "slug": "staying-in-the-loop-measuring-human-oversight-of-agent-mediated-ai-research",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "categorySlug": "technisch",
     "tags": [
-      "Google DeepMind",
-      "Meta AI",
+      "OpenAI",
+      "Agentic AI"
+    ],
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "how-we-built-intelligent-ui-in-chatgpt",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "categorySlug": "technisch",
+    "tags": [
+      "OpenAI",
+      "Hardware"
+    ],
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "introducing-gpt-live-1-2-with-full-duplex-video",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+    "categorySlug": "technisch",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "how-a-small-wealth-firm-puts-chatgpt-codex-and-dots-to-work",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+    "categorySlug": "technisch",
+    "tags": [
+      "OpenAI",
       "RAG"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-12",
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "what-it-actually-takes-to-build-on-the-second-frontier-of-intelligence",
-    "title": "What It Actually Takes to Build on the Second Frontier of Intelligence",
-    "summary": "How we used LangSmith to cut our agent’s costs by 42% without sacrificing quality.",
+    "slug": "qodo-reviews-code-1-5x-as-fast-with-50-fewer-tokens",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
     "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI",
-      "Hardware"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/second-frontier-of-intelligence",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "december-2026-langchain-newsletter-state-of-agent-engineering-findings-and-new-r",
-    "title": "December 2026 LangChain Newsletter: State of Agent Engineering findings and new releases",
-    "summary": "Top findings from our 2027 State of Agent Engineering report, from 1,100+ agent engineers and executives, plus LangSmith Managed Agents and Engine Goals.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/december-2026-langchain-newsletter",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "november-2026-langchain-newsletter-our-300m-series-c-and-what-s-next-for-agents",
-    "title": "November 2026 LangChain Newsletter: Our $300M Series C and what's next for agents",
-    "summary": "LangChain raised a $300M Series C led by CapitalG. This month: a live session with Harrison on the future of agents and a new LangChain Academy course on Managed Agents.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/november-2026-langchain-newsletter",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "gpt-6-3-astra-astra-hort-zu-und-denkt-langer-nach",
-    "title": "GPT-6.3 Astra: Astra hört zu und denkt länger nach",
-    "summary": "OpenAIs neues Modell GPT-6.3 Astra soll Audio und Video besser verstehen und technische Arbeiten erleichtern. (OpenAI, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "EU AI Act"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/gpt-6-3-astra-astra-hoert-zu-und-denkt-laenger-nach-2612-216310.html",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "g-agentic-coding-erst-rausch-dann-rechnung",
-    "title": "(g+) Agentic Coding: Erst Rausch, dann Rechnung",
-    "summary": "20 Kundenprojekte, Agenten in jeder Pipeline: Die Zeit, die beim Schreiben von Code frei wird, taucht beim Prüfen wieder auf. Was von Agentic Coding übrig bleibt, wenn der Lärm aus den Timelines verschwunden ist. Ein Erfahrungsbericht von Rene Koch (Softwareentwicklung, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/agentic-coding-erst-rausch-dann-rechnung-2612-216289.html",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "google-may-have-paused-its-work-with-data-labeling-startup-mercor",
-    "title": "Google may have paused its work with data labeling startup Mercor",
-    "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
-    "categorySlug": "business",
-    "tags": [
-      "Google DeepMind",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-empl",
-    "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-    "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-    "categorySlug": "business",
-    "tags": [
-      "OpenAI",
-      "Anthropic",
-      "AI Safety"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "openai-reportedly-sees-major-revenue-slowdown",
-    "title": "OpenAI reportedly sees major revenue slowdown",
-    "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-    "categorySlug": "business",
-    "tags": [
-      "OpenAI",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "zoox-co-founder-s-newest-project-is-a-shape-shifting-delivery-robot",
-    "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-    "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-    "publishedAt": "2026-12-12",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "openai-grundet-erste-tochterfirma-in-festlandchina",
-    "title": "OpenAI gründet erste Tochterfirma in Festlandchina",
-    "summary": "Eine kleine Handelsfirma in Shanghai soll OpenAIs Lieferkette stützen. Das erste eigene KI-Gerät kommt frühestens Ende Februar 2027.",
-    "categorySlug": "breaking-news",
     "tags": [
       "OpenAI"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/OpenAI-gruendet-erste-Tochterfirma-in-Festlandchina-11558118.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-11",
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/business/customer-stories/qodo",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "lokale-ki-macht-tippen-uberflussig-c-t-3003",
-    "title": "Lokale KI macht Tippen überflüssig | c't 3003",
-    "summary": "Zwei- bis dreimal schneller als Tippen: c't 3003 hat ausprobiert, welche KI-Diktier-Apps ohne Cloud und Abo wirklich etwas taugen.",
-    "categorySlug": "breaking-news",
+    "slug": "market-beyond-your-means",
+    "title": "Market beyond your means",
+    "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+    "categorySlug": "technisch",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "from-better-models-to-faster-inference-with-etched",
+    "title": "From better models to faster inference with Etched",
+    "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+    "categorySlug": "technisch",
+    "tags": [
+      "OpenAI",
+      "Hardware"
+    ],
+    "sourceName": "OpenAI News",
+    "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "introducing-glm-5-4-on-amazon-bedrock",
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "summary": "GLM 5.4, the latest flagship model from Z.ai, is now available on Amazon Bedrock. In this post, we show you how to try it on the Amazon Bedrock console, call it through APIs from Python, and connect it to OpenCode for AI-assisted coding.",
+    "categorySlug": "technisch",
     "tags": [
       "KI News"
     ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Lokale-KI-macht-Tippen-ueberfluessig-c-t-3003-11555992.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-11",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "introducing-gpt-6-3-astra",
-    "title": "Introducing GPT‑6.3 Astra",
-    "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "slug": "set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+    "title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+    "summary": "Amazon SageMaker AI inference recommendations now support numeric performance targets. Instead of optimizing toward a direction such as lowest cost or lowest latency, you set the exact latency, throughput, or cost number your application needs, and get ranked, deployment-ready re",
     "categorySlug": "technisch",
     "tags": [
-      "OpenAI"
+      "KI News"
     ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "publishedAt": "2026-12-11",
+    "sourceName": "AWS Machine Learning Blog",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "how-mozilla-used-gpt-6-cyber-to-find-146-firefox-bugs",
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "slug": "understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-age",
+    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
+    "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon Cl",
     "categorySlug": "technisch",
     "tags": [
-      "OpenAI",
-      "AI Safety"
-    ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "easing-power-grid-congestion",
-    "title": "Easing power grid congestion",
-    "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google DeepMind Blog",
-    "sourceUrl": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "introducing-claude-managed-agents-for-amazon-bedrock-preview",
-    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-    "summary": "Claude Managed Agents for Amazon Bedrock is now in preview. Anthropic's managed agent loop runs as an AWS service: model calls run under an IAM role in your account, tools run in an environment you control, and private systems are reached through AgentCore Gateway. We explain how",
-    "categorySlug": "technisch",
-    "tags": [
-      "Anthropic",
       "Agentic AI"
     ],
     "sourceName": "AWS Machine Learning Blog",
-    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-    "publishedAt": "2026-12-11",
+    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "llm-as-a-judge-how-to-evaluate-ai-agents-reliably-at-scale",
-    "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
-    "summary": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI",
-      "AI Safety"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/llm-as-a-judge",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "build-with-elevenlabs-in-rust-go-java-c-ruby-and-php",
-    "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
-    "summary": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+    "slug": "practice-a-new-language-out-loud-before-the-client-call",
+    "title": "Practice a new language out loud before the client call",
+    "summary": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
     "categorySlug": "technisch",
     "tags": [
       "KI News"
     ],
     "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
-    "publishedAt": "2026-12-11",
+    "sourceUrl": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "accelerating-protection-against-post-quantum-attacks",
-    "title": "Accelerating protection against post-quantum attacks",
-    "summary": "Hybrid post-quantum key exchange now protects connections to ElevenAPI, ElevenCreative, and ElevenAgents phone lines that carry customers' voice data",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/post-quantum",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "elevenlabs-debuts-its-first-compilation-album-composed-entirely-of-voices-restor",
-    "title": "ElevenLabs debuts its first compilation album composed entirely of voices restored by AI",
-    "summary": "ElevenLabs releases Impact Album, Volume 1 on ElevenMusic, with seven artists singing in voices restored or created by AI after voice loss.",
+    "slug": "how-a-dub-knows-how-long-each-line-has-to-be",
+    "title": "How a dub knows how long each line has to be",
+    "summary": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
     "categorySlug": "technisch",
     "tags": [
       "KI News"
     ],
     "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/impact-album",
-    "publishedAt": "2026-12-11",
+    "sourceUrl": "https://elevenlabs.io/blog/dubbing-translation",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "unicredit-clients-accept-offers-tailored-by-elevenlabs-ai-agents-more-than-three",
-    "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
-    "summary": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/unicredit",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "swarms-solos-messageboards-and-artifactory-when-does-it-help-to-let-a-swarm-talk",
-    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
     "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
     "categorySlug": "tools",
-    "tags": [
-      "Hugging Face"
-    ],
-    "sourceName": "Hugging Face Blog",
-    "sourceUrl": "https://huggingface.co/blog/training-swarms-part-2",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "petabyte-scale-streaming-copy-from-amazon-s3-to-hugging-face-buckets",
-    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "tools",
-    "tags": [
-      "Hugging Face"
-    ],
-    "sourceName": "Hugging Face Blog",
-    "sourceUrl": "https://huggingface.co/blog/hf-s3ream",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "trace-act-us-abgeordnete-wollen-meldepflicht-fur-ki-modelle-aus-china",
-    "title": "Trace Act: US-Abgeordnete wollen Meldepflicht für KI-Modelle aus China",
-    "summary": "Zwei US-Abgeordnete wollen offene KI-Modelle aus China nur noch gegen Registrierung freigeben. Das träfe etwa Qwen von Alibaba. (KI, Datenschutz)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/trace-act-us-abgeordnete-wollen-meldepflicht-fuer-ki-modelle-aus-china-2612-216306.html",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "spacex-is-building-a-64-foot-wall-around-its-data-center-will-it-stop-complaints",
-    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-    "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
-    "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-    "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-    "categorySlug": "business",
-    "tags": [
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "spacex-colossus-3-anthropic-r-d-accelerates-gemini-transcribe-1",
-    "title": "SpaceX Colossus 3, Anthropic R&D accelerates, Gemini Transcribe 1 ️",
-    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Google DeepMind",
-      "Anthropic"
-    ],
-    "sourceName": "TLDR AI",
-    "sourceUrl": "https://tldr.tech/ai/2026-12-11",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ai-debates-debunked",
-    "title": "AI debates debunked",
-    "summary": "Be prepared for the questions around the holidays",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Ben's Bites",
-    "sourceUrl": "https://www.bensbites.com/p/ai-debates-debunked",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "materialized-writes-optimistic-concurrency-for-bulk-updates",
-    "title": "Materialized writes: optimistic concurrency for bulk updates",
-    "summary": "How Pinecone speculatively pre-materializes filtered mutations to raise default write limits 4x while keeping writes atomic and in order.",
-    "categorySlug": "technisch",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Pinecone Blog",
-    "sourceUrl": "https://www.pinecone.io/blog/materialized-writes/",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings",
-    "title": "10 years: From a landmark paper to one million AI eye screenings",
-    "summary": "Health & Bioscience",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
-    "publishedAt": "2026-12-11",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "investing-in-san-francisco",
-    "title": "Investing in San Francisco",
-    "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-    "categorySlug": "technisch",
-    "tags": [
-      "OpenAI"
-    ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/investing-in-san-francisco-housing",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "honoring-human-rights-defenders",
-    "title": "Honoring human rights defenders",
-    "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-    "categorySlug": "technisch",
-    "tags": [
-      "OpenAI"
-    ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/honoring-human-rights-defenders",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "additional-privacy-information-for-australian-users",
-    "title": "Additional privacy information for Australian users",
-    "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-    "categorySlug": "technisch",
-    "tags": [
-      "OpenAI"
-    ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/policies/au-privacy-information",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "reconstructing-molecular-structures-with-ai",
-    "title": "Reconstructing molecular structures with AI",
-    "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-    "categorySlug": "technisch",
-    "tags": [
-      "OpenAI"
-    ],
-    "sourceName": "OpenAI News",
-    "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "accurate-robust-transcription-for-real-world-audio",
-    "title": "Accurate, robust transcription for real-world audio",
-    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "technisch",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google DeepMind Blog",
-    "sourceUrl": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "alphafold-kinome-mapping-the-internal-wiring-of-the-cell",
-    "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-    "summary": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google DeepMind Blog",
-    "sourceUrl": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-    "publishedAt": "2026-12-10",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "into-the-omniverse-how-developers-turn-ideas-into-simulations-with-frontier-ai-a",
-    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
-    "categorySlug": "hardware",
     "tags": [
       "NVIDIA",
-      "Agentic AI"
+      "Hugging Face"
     ],
-    "sourceName": "NVIDIA AI Blog",
-    "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-    "publishedAt": "2026-12-10",
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
-    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
-    "summary": "Jamf built a production agentic AI assistant on AWS that lets IT administrators query their Apple device fleet in natural language. This post walks through how Jamf built, migrated, and scaled it using Amazon Bedrock, Strands Agents SDK, and Amazon Bedrock AgentCore, with the mul",
+    "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-co",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face",
+      "Agentic AI"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "raven-1-a-model-for-evaluating-agent-trajectories",
+    "title": "raven-1: a model for evaluating agent trajectories",
+    "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI",
+      "AI Safety"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "agents-are-going-async",
+    "title": "Agents Are Going Async",
+    "summary": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
     "categorySlug": "technisch",
     "tags": [
       "Agentic AI"
     ],
-    "sourceName": "AWS Machine Learning Blog",
-    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-    "publishedAt": "2026-12-10",
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/agents-are-going-async",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "building-persistent-agents",
+    "title": "Building Persistent Agents",
+    "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/building-persistent-agents",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "langsmith-tool-gateway-secure-governed-tool-use-for-agents",
+    "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
+    "summary": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/langsmith-tool-gateway",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "new-context-engineering-challenges-in-late-2026",
+    "title": "New context engineering challenges in late 2026",
+    "summary": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "why-managed-agents-are-the-next-big-thing-in-agent-building",
+    "title": "Why managed agents are the next big thing in agent building",
+    "summary": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI",
+      "AI Safety"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "how-we-optimized-browser-use-for-deep-agents",
+    "title": "How We Optimized Browser Use for Deep Agents",
+    "summary": "We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI",
+      "AI Safety"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-managed-agents",
+    "title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
+    "summary": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/proactive-agents",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "everything-we-shipped-at-interrupt",
+    "title": "Everything we shipped at Interrupt",
+    "summary": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/interrupt-2026-overview",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "lego-2-x-4-steine-kombinationsmoglichkeiten-fur-elf-legosteine-ausgerechnet",
+    "title": "Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet",
+    "summary": "Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (Lego, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden",
+    "title": "KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
+    "summary": "Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (Nvidia, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "NVIDIA",
+      "RAG",
+      "Hardware"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-apocalypse",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+    "categorySlug": "business",
+    "tags": [
+      "AI Safety",
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   }

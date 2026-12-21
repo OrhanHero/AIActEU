@@ -1,6 +1,64 @@
 {
-  "_comment": "Redaktionell kuratierte Hauptstories. Diese Eintraege werden von scripts/update-frontend-articles.mjs an den Anfang von frontend/src/lib/articles.ts gestellt. Der erste Eintrag ist die 'Hauptstory der Woche' in der Hero-Sektion der Startseite. Stand: 14. Dezember 2026.",
+  "_comment": "Redaktionell kuratierte Hauptstories. Diese Eintraege werden von scripts/update-frontend-articles.mjs an den Anfang von frontend/src/lib/articles.ts gestellt. Der erste Eintrag ist die 'Hauptstory der Woche' in der Hero-Sektion der Startseite. Stand: 21. Dezember 2026.",
   "featured": [
+    {
+      "slug": "anthropic-bremst-claude-us-senat-chip-exportkontrollen-gemini-helium-gpt-live-1-2-meta-muse-glimmer",
+      "title": "Anthropic bremst Claude aus Sicherheitsgründen – US-Senat verschärft Chip-Exportkontrollen, Google startet Gemini Helium & OpenAI stellt GPT-Live-1.2 vor",
+      "summary": "Jahresendspurt zwischen Sicherheitsbremsen, Geopolitik und neuen Modellgenerationen: Anthropic drosselt Claude angesichts eskalierender Sicherheitsdebatten, während der US-Senat neue Chip-Exportkontrollen verabschiedet und ein FAA-Whistleblower vor überhastetem KI-Einsatz in der US-Flugsicherung warnt – ein Lehrbuchfall für Hochrisiko-KI in kritischer Infrastruktur nach Anhang III des EU AI Act. Parallel dazu legen die Frontier-Labore nach: Google präsentiert ‚Gemini Helium‘, OpenAI startet ‚GPT-Live-1.2‘ mit Full-Duplex-Video sowie eine Studie zur Messbarkeit menschlicher Aufsicht (Art. 14), und Meta veröffentlicht mit ‚Muse Glimmer 1.5‘ ein neues offenes Coding-Modell.",
+      "categorySlug": "policy",
+      "tags": [
+        "Anthropic",
+        "Google",
+        "OpenAI",
+        "Meta",
+        "AI Safety",
+        "EU AI Act"
+      ],
+      "sourceName": "Golem.de / Heise Online / OpenAI News / TechCrunch",
+      "sourceUrl": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html",
+      "publishedAt": "2026-12-21",
+      "aiGenerated": false,
+      "humanReviewed": true,
+      "editorsNote": "Leitartikel der Woche (21.12.2026): Anthropics Sicherheitsdrosselung, OpenAIs neue Studie zur Messbarkeit menschlicher Aufsicht bei agentischer Forschung (Art. 14) und die FAA-Whistleblower-Warnung zur KI-Flugsicherung (Anhang III) zeigen, dass Governance und Oversight nun direkt über den Produktiveinsatz von Frontier-Modellen entscheiden.",
+      "relatedLinks": [
+        {
+          "group": "berichterstattung",
+          "sourceName": "Golem.de",
+          "label": "KI-Sicherheit: Anthropic bremst Claude aus",
+          "url": "https://www.golem.de/news/ki-sicherheit-anthropic-bremst-claude-aus-2612-216575.html"
+        },
+        {
+          "group": "berichterstattung",
+          "sourceName": "Heise Online",
+          "label": "Gemini Helium: Google präsentiert die nächste KI",
+          "url": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        },
+        {
+          "group": "community",
+          "sourceName": "OpenAI News",
+          "label": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
+        },
+        {
+          "group": "community",
+          "sourceName": "Heise Online",
+          "label": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+          "url": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "TechCrunch",
+          "label": "US Senate passes new chip export controls",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+        },
+        {
+          "group": "hintergrund",
+          "sourceName": "OpenAI News",
+          "label": "Introducing GPT-Live-1.2 with full-duplex video",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2"
+        }
+      ]
+    },
     {
       "slug": "openai-gpt-6-3-astra-ipo-druck-safety-insider-huawei-10-billionen-mozilla-gpt-6-cyber",
       "title": "GPT-6.3 Astra & IPO-Druck bei OpenAI – Ex-Safety-Insider fordern Gesetzgeber zum Handeln auf, Mozilla findet 146 Firefox-Bugs mit KI & China plant 10-Billionen-Modelle",
