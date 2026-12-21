@@ -36,6 +36,63 @@ const rubric = [
   },
 ];
 
+const benchmarkComparison = [
+  {
+    name: "COMPL-AI (Guldimann et al., 2024)",
+    target: "Foundation-Modelle (GPAI-Eigenschaften)",
+    domain: "Generische Benchmarks (EN)",
+    art63: "Nein",
+    sme: "Nein",
+    url: "https://arxiv.org/abs/2410.07959",
+    highlight: false,
+  },
+  {
+    name: "AIReg-Bench (Marino et al., 2025)",
+    target: "Prüfung auf Compliance-Verstöße",
+    domain: "Tech-Dokus (EN, generisch)",
+    art63: "Kein expliziter Fokus",
+    sme: "Nein",
+    url: "https://arxiv.org/abs/2510.01474",
+    highlight: false,
+  },
+  {
+    name: "Galli et al. (2025)",
+    target: "Norm-Extraktion (LLM + Knowledge Graph)",
+    domain: "EU-AI-Act-Text (EN)",
+    art63: "Nein",
+    sme: "Nein",
+    url: "https://doi.org/10.1016/j.clsr.2025.106230",
+    highlight: false,
+  },
+  {
+    name: "EUROCOMPLY (Ameur et al., 2026)",
+    target: "Zero-Touch Agentic Auditing",
+    domain: "Enterprise / Telekom (EN)",
+    art63: "Nein",
+    sme: "Nein",
+    url: "https://doi.org/10.1109/mcom.001.2500366",
+    highlight: false,
+  },
+  {
+    name: "Finck (2026)",
+    target: "Rechtsdogmatisches EU-Reasoning",
+    domain: "Rechtsdogmatik (EN)",
+    art63: "Teilweise (juristisch)",
+    sme: "Nein",
+    url: "https://arxiv.org/abs/2606.18158",
+    highlight: false,
+  },
+  {
+    name: "AIActEU (dieses Projekt)",
+    target: "Use-Case-Klassifikation & 5 Prompt-/Verifier-Strategien",
+    domain: "KMU, Controlling & Steuerberatung (DE/EN)",
+    art63: "Ja (5 Art.-6(3)-Grenzfälle + Jaccard)",
+    sme: "Ja (Cloud & lokal / DSGVO)",
+    url: "https://doi.org/10.5281/zenodo.25471316",
+    highlight: true,
+  },
+];
+
 const literatureGroups = [
   {
     category: "Normen, Gesetze & Standards",
@@ -147,6 +204,46 @@ const literatureGroups = [
         venue: "Journal of Legal Analysis, 16(1), 64–93",
         label: "10.1093/jla/laae003",
         url: "https://doi.org/10.1093/jla/laae003",
+      },
+    ],
+  },
+  {
+    category: "Automatisierte EU-AI-Act-Benchmarks & Compliance-Systeme (2024–2026)",
+    items: [
+      {
+        cite: "Guldimann et al. (2024)",
+        title: "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act",
+        venue: "arXiv:2410.07959",
+        label: "arXiv:2410.07959",
+        url: "https://arxiv.org/abs/2410.07959",
+      },
+      {
+        cite: "Marino et al. (2025)",
+        title: "AIReg-Bench: Benchmarking Language Models That Assess AI Regulation Compliance",
+        venue: "arXiv:2510.01474",
+        label: "arXiv:2510.01474",
+        url: "https://arxiv.org/abs/2510.01474",
+      },
+      {
+        cite: "Galli, Dal Pont, Sartor & Contissa (2025)",
+        title: "Approaching the AI Act... with AI: LLMs and knowledge graphs to extract and analyse obligations",
+        venue: "Computer Law & Security Review, 60, 106230",
+        label: "10.1016/j.clsr.2025.106230",
+        url: "https://doi.org/10.1016/j.clsr.2025.106230",
+      },
+      {
+        cite: "Ameur, Brik & Ksentini (2026)",
+        title: "EUROCOMPLY: Enabling Zero-Touch AI Compliance Auditing via LLM-Based Agentic AI",
+        venue: "IEEE Communications Magazine, 64(7), 82–88",
+        label: "10.1109/mcom.001.2500366",
+        url: "https://doi.org/10.1109/mcom.001.2500366",
+      },
+      {
+        cite: "Finck (2026)",
+        title: "The Measurement Gap in the Automation of EU Law: Benchmarking Doctrinal Legal Reasoning under the EU AI Act",
+        venue: "arXiv:2606.18158",
+        label: "arXiv:2606.18158",
+        url: "https://arxiv.org/abs/2606.18158",
       },
     ],
   },
@@ -407,6 +504,58 @@ export default function ForschungPage() {
         </div>
       </section>
 
+      {/* Abgrenzung & Forschungslücke */}
+      <section className="border-b border-border py-12">
+        <h2 className="text-xl font-semibold tracking-tight text-foreground">
+          Abgrenzung &amp; Forschungslücke (Stand der Forschung 2024–2026)
+        </h2>
+        <p className="mt-2 max-w-3xl text-sm leading-relaxed text-muted">
+          Bestehende EU-AI-Act-Benchmarks adressieren Foundation-Modelle, generisch-englische
+          Technikdokumentationen oder Telekom-Infrastrukturen.{" "}
+          <strong className="text-foreground">AIActEU</strong> schließt gezielt drei offene Lücken:
+          (1) zweisprachige KMU-, Controlling- und Steuerberatungsfälle (DE/EN),
+          (2) Überklassifikations- und Zitationspräzision (Art.-6(3)-Grenzfälle + Artikel-Jaccard)
+          sowie (3) Wirtschaftlichkeits- und DSGVO-/§-57-StBerG-Vergleich zwischen Cloud-APIs und
+          lokalen Open-Weights-Modellen.
+        </p>
+        <div className="mt-6 overflow-x-auto rounded-lg border border-border bg-surface">
+          <table className="w-full min-w-[680px] border-collapse text-left text-xs">
+            <thead>
+              <tr className="border-b border-border text-muted">
+                <th className="px-4 py-3 font-medium">Framework / Studie</th>
+                <th className="px-4 py-3 font-medium">Evaluationsziel</th>
+                <th className="px-4 py-3 font-medium">Domäne &amp; Sprache</th>
+                <th className="px-4 py-3 font-medium">Art. 6(3) &amp; Jaccard</th>
+                <th className="px-4 py-3 font-medium">KMU / Lokal</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-border">
+              {benchmarkComparison.map((row) => (
+                <tr
+                  key={row.name}
+                  className={row.highlight ? "bg-surface-hover/60 font-medium text-foreground" : "text-muted"}
+                >
+                  <td className="px-4 py-3">
+                    <a
+                      href={row.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`hover:underline ${row.highlight ? "font-semibold text-foreground" : "text-foreground"}`}
+                    >
+                      {row.name} ↗
+                    </a>
+                  </td>
+                  <td className="px-4 py-3">{row.target}</td>
+                  <td className="px-4 py-3">{row.domain}</td>
+                  <td className="px-4 py-3">{row.art63}</td>
+                  <td className="px-4 py-3">{row.sme}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
       {/* Evaluierungs-Rubrik */}
       <section className="border-b border-border py-12">
         <h2 className="text-xl font-semibold tracking-tight text-foreground">
@@ -439,7 +588,7 @@ export default function ForschungPage() {
         <div className="flex flex-wrap items-baseline justify-between gap-3">
           <div>
             <h2 className="text-xl font-semibold tracking-tight text-foreground">
-              Literatur &amp; Stand der Forschung (30 geprüfte Referenzen)
+              Literatur &amp; Stand der Forschung (35 geprüfte Referenzen)
             </h2>
             <p className="mt-1 text-sm text-muted">
               Verifiziert über OpenAlex, Crossref, arXiv, EUR-Lex sowie WISO/IU-Fachdatenbanken (inkl. DACH-Steuerberatung, Controlling &amp; KI-Governance).

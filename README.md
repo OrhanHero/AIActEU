@@ -20,7 +20,7 @@ An open-source **applied research prototype, compliance engine, and regulatory i
 | **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8594**, 4×4 confusion matrix |
 | **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 32 cases, confusion matrix, and 5 prompting strategies |
 | **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, `--unstructured` prose-only mode & optional OpenAI API adapter |
-| **Verified Bibliography (30 Entries)** | [`docs/references.bib`](docs/references.bib) | International & German (DACH) peer-reviewed literature across EU AI Act governance, tax advisory, controlling, Legal-NLP & RAG/agentic prompting |
+| **Verified Bibliography (35 Entries)** | [`docs/references.bib`](docs/references.bib) | International & German (DACH) peer-reviewed literature across EU AI Act governance, automated compliance benchmarks (2024–2026), tax advisory, controlling, Legal-NLP & RAG/agentic prompting |
 
 ---
 
@@ -52,6 +52,25 @@ An open-source **applied research prototype, compliance engine, and regulatory i
 * **Wissensintensive Prozesse in KMU & Kanzleien**: Untersuchung KI-gestützter Analyse-, Compliance- und Planungsprozesse in Unternehmen sowie Steuer- und Unternehmensberatungen unter Wahrung menschlicher Aufsicht (Art. 14).
 * **Regulatorische & betriebswirtschaftliche Systematisierung**: Strukturierte Aufbereitung von Risikoklassen, Anbieter- und Betreiberpflichten (Art. 5, 9–15, 26–27, 50, 51–55, 111) sowie Dokumentationsanforderungen für KMU.
 * **Methodische Evaluierung von LLMs & agentischen Workflows**: Systematische Bewertung von Prompting-Strategien, Sprachmodellen und agentischen Pipelines hinsichtlich Nachvollziehbarkeit, Präzision, Quellenintegrität und Rechtskonformität.
+
+---
+
+## Positioning & Research Gap (vs. Existing EU AI Act Benchmarks)
+
+Recent research (2024–2026) has introduced notable automated EU AI Act benchmarks and compliance systems. **AIActEU** complements these efforts by targeting a distinct **SME, controlling, and tax-advisory research gap**:
+
+| Framework / Paper | Evaluation Target | Domain & Language | Art. 6(3) & Jaccard Precision | SME Economics / Local Deployment |
+|---|---|---|---|---|
+| **COMPL-AI** (Guldimann et al., 2024 · [`arXiv:2410.07959`](https://arxiv.org/abs/2410.07959)) | Foundation models (GPAI properties) | Generic benchmarks (EN) | No | No |
+| **AIReg-Bench** (Marino et al., 2025 · [`arXiv:2510.01474`](https://arxiv.org/abs/2510.01474)) | Compliance violation detection | Tech docs (EN, generic) | No explicit focus | No |
+| **Galli et al.** (2025 · [`10.1016/j.clsr.2025.106230`](https://doi.org/10.1016/j.clsr.2025.106230)) | Norm extraction (LLM + KG) | EU AI Act text (EN) | No | No |
+| **EUROCOMPLY** (Ameur et al., 2026 · [`10.1109/mcom.001.2500366`](https://doi.org/10.1109/mcom.001.2500366)) | Zero-touch agentic auditing | Enterprise / Telecom (EN) | No | No |
+| **Finck** (2026 · [`arXiv:2606.18158`](https://arxiv.org/abs/2606.18158)) | Doctrinal EU legal reasoning | Legal doctrine (EN) | Partial (legal focus) | No |
+| **AIActEU (this repo)** | **Use-case classification & 5 prompting/verifier strategies** | **SME, Controlling & Tax Advisory (DE/EN)** | **Yes (5 Art. 6(3) edge cases + Article Jaccard)** | **Yes (Cloud API & local Open-Weights / GDPR)** |
+
+* **Domain gap (DACH SMEs & Tax Advisory):** First open, bilingual (DE/EN) EU AI Act benchmark grounded in recurring business-planning, controlling, HR/SME, and tax-advisory workflows.
+* **Over-classification gap (Art. 6(3) & Jaccard):** Explicitly tests preparatory/procedural Art. 6(3) derogation boundaries and scores set-level article Jaccard similarity alongside Macro-F1 so over-citation is penalized instead of hidden by recall-only metrics.
+* **Deployment & confidentiality gap:** Designed to evaluate both cloud frontier models and GDPR- / § 57 StBerG-compliant local open-weight models in `--unstructured` prose-only mode.
 
 ---
 

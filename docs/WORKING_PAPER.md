@@ -48,12 +48,31 @@ From a business-administration perspective (*Steuerberatung*, *Controlling*, *Un
 
 ### 2.1 Related Work & Literature Context
 
-The research design of **AIActEU** builds on three converging strands of peer-reviewed literature and international governance standards (full BibTeX archive in [`docs/references.bib`](references.bib)):
+The research design of **AIActEU** builds on five converging strands of peer-reviewed literature and international governance standards (full BibTeX archive in [`docs/references.bib`](references.bib)):
 
 * **EU AI Act Governance, Risk Classification & AI Documentation**: Early legal analyses by Veale & Zuiderveen Borgesius (2021) identified core structural ambiguities in the AI Act's horizontal risk-tier architecture, while Mökander et al. (2022) distinguish internal, external, and continuous auditing requiring predefined, verifiable baselines for conformity assessments and post-market monitoring. Laux et al. (2024) critically distinguish institutional trustworthiness from statutory risk acceptability, highlighting empirical support for human-in-the-loop oversight and impartial intermediaries. Novelli et al. (2024) propose scenario-based risk-assessment models for GPAIs and LLMs moving beyond static Annex III checklists. Addressing foundation models specifically, Hacker et al. (2023) analyze regulatory allocation across value chains for large generative AI systems. On the engineering side, documentation standards pioneered by Mitchell et al. (2019) (*Model Cards*) and Gebru et al. (2021) (*Datasheets for Datasets*) inform AIActEU's AI-SBOM artifact model, complemented by the governance pattern catalogue of Lu et al. (2024) and institutional standards NIST AI RMF 1.0 / AI 600-1 (NIST, 2023, 2024) and ISO/IEC 42001 (2023). AIActEU addresses the practical **operationalization gap for SMEs and tax/management advisory practices** lacking dedicated legal engineering teams.
 * **Legal NLP Benchmarking & Hallucination Risk**: Guha et al. (2023) demonstrate with *LegalBench* that legal reasoning performance across LLMs varies sharply by task type (issue-spotting, rule-application, interpretation) rather than correlating linearly with general benchmarks. Complementary empirical work by Dahl et al. (2024) (*Large Legal Fictions*) quantifies pervasive legal hallucinations and fabricated statutory citations in general-purpose LLMs. These findings directly motivate **AIActEU's dual metric design** — combining risk-tier Macro-F1 with set-level article Jaccard similarity and containment — rather than relying on recall-only scoring that masks over-citation or hallucinated articles.
 * **Prompting Strategies, RAG Grounding & Agentic Self-Verification**: To ground LLM outputs in authoritative primary law and mitigate unverified claims, Lewis et al. (2020) introduced *Retrieval-Augmented Generation (RAG)*, which motivates AIActEU's `rag_grounded` statutory digest strategy. Stepwise reasoning and tool-augmented workflows established by Wei et al. (2022) (*Chain-of-Thought*), Yao et al. (2023) (*ReAct*), Shinn et al. (2023) (*Reflexion*), and Madaan et al. (2023) (*Self-Refine*) directly underpin the `agentic_verifier` two-pass strategy designed to catch false-positive *high-risk* over-classifications on `minimal` control cases and Article 6(3) derogation edge cases.
+* **Automated EU AI Act Benchmarking & Compliance Systems (2024–2026)**: A rapidly emerging wave of research operationalizes Regulation (EU) 2024/1689 via LLM tooling. Guldimann et al. (2024) (*COMPL-AI*) evaluate foundation models themselves as GPAI artifacts across technical robustness, fairness, and privacy pillars. Marino et al. (2025) (*AIReg-Bench*) release 120 English technical documentation excerpts to test compliance violation detection. Galli et al. (2025) combine LLMs with knowledge graphs to extract statutory obligations directly from the AI Act text, Ameur et al. (2026) (*EUROCOMPLY*) propose zero-touch agentic compliance auditing for IT/telecom infrastructures, and Finck (2026) analyzes doctrinal legal reasoning gaps when automating EU law.
 * **German Tax Advisory, Controlling & Agentic AI Governance (DACH Literature)**: Directly bridging to business-administration and tax-advisory practice in Germany, Mellinghoff & Böhner (2025) examine EU AI Act obligations, liability, and qualification requirements for tax advisory firms, while Bräutigam & Kirchhoff (2025) assess generative language models in German tax law. Leitner & Frenkenberger (2025) report empirical adoption patterns and governance challenges of ChatGPT in finance and accounting, and Römermann & Gothmann (2025) analyze structural business-model transformation in tax practices. In corporate steering and controlling, Bissantz et al. (2026), Ulbrich (2026), and Ellmann (2026) examine AI integration, human-in-the-loop decision tensions, and domain-specific governance frameworks. Complementing this, Santelmann (2026) develops a risk-based governance perspective emphasizing traceability and transparency for autonomous AI agents, while Herting et al. (2026) and Coester (2025) analyze algorithmic evaluation of Art. 13 transparency criteria and holistic trustworthiness.
+
+### 2.2 Positioning & Research Gap
+
+While recent benchmarks confirm strong international interest in automated EU AI Act assessment, none directly addresses the intersection of **German-speaking SMEs, controlling, and tax-advisory practices**, **Art. 6(3) over-classification precision**, and **cost-aware local vs. cloud deployment**:
+
+| Work / Framework | Evaluation Target | Domain & Language | Art. 6(3) & Jaccard Precision | SME Economics / Local Deployment |
+|---|---|---|---|---|
+| **COMPL-AI** (Guldimann et al., 2024) | Foundation models (GPAI properties) | Generic benchmarks (EN) | No | No |
+| **AIReg-Bench** (Marino et al., 2025) | Compliance violation detection | Tech docs (EN, generic) | No explicit focus | No |
+| **Galli et al.** (2025) | Norm extraction via LLM + KG | EU AI Act text (EN) | No | No |
+| **EUROCOMPLY** (Ameur et al., 2026) | Zero-touch agentic auditing | Enterprise / Telecom (EN) | No | No |
+| **Finck** (2026) | Doctrinal EU legal reasoning | Legal doctrine (EN) | Partial (legal focus) | No |
+| **AIActEU (this work)** | **Use-case classification & 5 prompting/verifier strategies** | **SME, Controlling & Tax Advisory (DE/EN)** | **Yes (5 Art. 6(3) edge cases + Article Jaccard)** | **Yes (Cloud API & local Open-Weights / DSGVO)** |
+
+**Three Distinct Contributions of AIActEU**:
+1. **Domain & Business-Administration Gap (DACH SMEs & Tax Advisory)**: First open, bilingual (DE/EN) EU AI Act benchmark grounded in concrete tax-advisory, controlling, HR/SME, and GPAI governance workflows rather than abstract legal texts or generic tech specs.
+2. **Over-Classification & Citation-Precision Gap (Art. 6(3) & Jaccard)**: For SMEs, falsely classifying a minimal/preparatory tool as high-risk imposes disproportionate compliance costs. AIActEU explicitly tests **Art. 6(3) derogation boundaries** and pairs Macro-F1 with **set-level article Jaccard similarity** to penalize over-citation and hallucinated articles.
+3. **Economic & Confidentiality Deployment Gap (Cloud vs. On-Premise)**: Evaluates five structured prompting and agentic self-verification strategies in prose-only (`--unstructured`) mode, supporting reproducible comparison between cloud frontier models and GDPR- / § 57 StBerG-compliant local open-weight models.
 
 ---
 
@@ -150,7 +169,7 @@ python -m aiact.cli --run-benchmark \
 
 ## 8. References
 
-A complete machine-readable BibTeX bibliography of all 30 verified entries is provided in [`docs/references.bib`](references.bib).
+A complete machine-readable BibTeX bibliography of all 35 verified entries is provided in [`docs/references.bib`](references.bib).
 
 ### Primary Regulation, Frameworks & Standards
 1. European Parliament & Council (2024). *Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)*. Official Journal of the European Union. [EUR-Lex CELEX:32024R1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj).
@@ -171,6 +190,13 @@ A complete machine-readable BibTeX bibliography of all 30 verified entries is pr
 ### Legal NLP Benchmarking & Hallucination Risk
 13. Guha, N., Nyarko, J., Ho, D. E., Ré, C., Chilton, A., et al. (2023). *LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models*. Advances in Neural Information Processing Systems (NeurIPS 2023), 36, 44123–44279. [doi:10.52202/075280-1915](https://doi.org/10.52202/075280-1915).
 14. Dahl, M., Magesh, V., Suzgun, M., & Ho, D. E. (2024). *Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models*. Journal of Legal Analysis, 16(1), 64–93. [doi:10.1093/jla/laae003](https://doi.org/10.1093/jla/laae003).
+
+### Automated EU AI Act Benchmarking & Compliance Systems (2024–2026)
+1. Guldimann, P., Spiridonov, A., Staab, R., Jovanović, N. M., Vero, M., Vechev, V., et al. (2024). *COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act*. [arXiv:2410.07959](https://arxiv.org/abs/2410.07959).
+2. Marino, B., Hunter, R., Schnabl, C., Jamali, Z., Kalpakos, M. E., Kashyap, M., et al. (2025). *AIReg-Bench: Benchmarking Language Models That Assess AI Regulation Compliance*. [arXiv:2510.01474](https://arxiv.org/abs/2510.01474).
+3. Galli, F., Dal Pont, T. R., Sartor, G., & Contissa, G. (2025). *Approaching the AI Act... with AI: LLMs and knowledge graphs to extract and analyse obligations*. Computer Law & Security Review, 60, 106230. [doi:10.1016/j.clsr.2025.106230](https://doi.org/10.1016/j.clsr.2025.106230).
+4. Ameur, M., Brik, B., & Ksentini, A. (2026). *EUROCOMPLY: Enabling Zero-Touch AI Compliance Auditing via LLM-Based Agentic AI*. IEEE Communications Magazine, 64(7), 82–88. [doi:10.1109/mcom.001.2500366](https://doi.org/10.1109/mcom.001.2500366).
+5. Finck, M. (2026). *The Measurement Gap in the Automation of EU Law: Benchmarking Doctrinal Legal Reasoning under the EU AI Act*. [arXiv:2606.18158](https://arxiv.org/abs/2606.18158).
 
 ### Prompting Strategies, RAG & Agentic Self-Verification
 15. Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. Advances in Neural Information Processing Systems (NeurIPS 2020), 33, 9459–9474. [arXiv:2005.11401](https://arxiv.org/abs/2005.11401).
