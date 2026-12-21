@@ -7,7 +7,17 @@
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
-> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Page**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md) · **Citation Metadata**: [`CITATION.cff`](CITATION.cff) · **Governance**: [`COMPLIANCE.md`](COMPLIANCE.md) · [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md)
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`docs/WORKING_PAPER.md`](docs/WORKING_PAPER.md) · **Dataset (24 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
+
+## Research Artifacts
+
+| Artifact | Path / Link | Description |
+|---|---|---|
+| **Working Paper v1.0** | [`docs/WORKING_PAPER.md`](docs/WORKING_PAPER.md) | Full academic framing (EN/DE), EU AI Act background, metrics, baseline findings, and OpenAI evaluation agenda |
+| **Benchmark Dataset (v1.0.0)** | [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) | 24 anonymized SME, controlling & tax-advisory cases across 4 sectors and 4 risk tiers |
+| **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8438**, 4×4 confusion matrix |
+| **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 24 cases, confusion matrix, and 5 prompting strategies |
+| **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, and optional live OpenAI API adapter |
 
 ---
 
@@ -89,6 +99,14 @@ aiact-check --output report.json
 aiact-check --evaluate-gpai --output gpai-report.json
 aiact-check --generate-sbom --output sbom.json
 aiact-check --run-sme-eval --output sme-eval-report.json
+aiact-check --run-benchmark --output docs/results/baseline_eval_v1.json --markdown-out docs/results/BASELINE_EVAL_REPORT.md
+```
+
+Run the 24-case benchmark live against an OpenAI model (requires `OPENAI_API_KEY`):
+
+```bash
+export OPENAI_API_KEY="sk-..."
+python -m aiact.cli --run-benchmark --adapter openai --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md
 ```
 
 Use the Python API directly:

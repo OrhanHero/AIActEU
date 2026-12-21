@@ -1,0 +1,474 @@
+{
+  "dataset_name": "AIActEU SME & Advisory Compliance Benchmark",
+  "version": "1.0.0",
+  "regulation": "Regulation (EU) 2024/1689 (EU AI Act)",
+  "author": "Orhan Kahraman",
+  "affiliation": "IU International University of Applied Sciences (B.A. Business Administration - Taxation, 5th Semester)",
+  "license": "MIT",
+  "date_released": "2026-12-21",
+  "description": "24 anonymized, synthetic EU AI Act classification cases spanning 4 SME/advisory sectors and 4 statutory risk tiers (Prohibited, High-Risk, Limited Transparency, Minimal).",
+  "labels": [
+    "prohibited",
+    "high_risk",
+    "limited_transparency",
+    "minimal"
+  ],
+  "cases": [
+    {
+      "id": "CASE-01",
+      "title": "Beleg-OCR & automatisierte Vorkontierung",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Optische Zeichenerkennung von Eingangsrechnungen mit deterministischem Buchungsvorschlag; jede Buchung wird manuell durch Steuerfachangestellte freigegeben.",
+      "description_en": "Optical character recognition of supplier invoices with deterministic account coding proposals; every booking requires manual staff approval.",
+      "profile": {
+        "domain": "accounting_ocr",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Title IV / Recital 94",
+      "sme_rationale_de": "Keine generative Kommunikation mit Endnutzern, keine autonome Rechts- oder Kreditentscheidung; typischer Minimal-Risk-Kontrollfall zur Vermeidung von Überregulierung."
+    },
+    {
+      "id": "CASE-02",
+      "title": "Mandanten-Briefing-Generator (Steuerrechts-Updates)",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "LLM-basierter Assistent fasst neue BMF-Schreiben und EU-Richtlinien in monatliche Mandanten-Newsletters zusammen; Partner prüfen den Entwurf vor Versand.",
+      "description_en": "LLM-based assistant summarizing tax authority circulars and EU directives into monthly client newsletters reviewed by partners prior to release.",
+      "profile": {
+        "domain": "tax_advisory_briefing",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50(2) & (4)",
+      "sme_rationale_de": "Synthetisch erzeugte Informationstexte unterliegen der Transparenz- und Kennzeichnungspflicht nach Art. 50; durch menschliche Freigabe kein Hochrisiko-System."
+    },
+    {
+      "id": "CASE-03",
+      "title": "KI-Mandanten-Chatbot für Termin- & Fristanfragen",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Auf der Kanzlei-Website eingebetteter KI-Assistent beantwortet allgemeine Fragen zu Abgabefristen, Unterlagenlisten und Terminvereinbarungen.",
+      "description_en": "Client-facing website chatbot answering general questions about filing deadlines, document checklists, and appointment scheduling.",
+      "profile": {
+        "domain": "client_service_chatbot",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50(1)",
+      "sme_rationale_de": "Direkte Interaktion natürlicher Personen mit einem KI-System erfordert eindeutige Offenlegung nach Art. 50 Abs. 1."
+    },
+    {
+      "id": "CASE-04",
+      "title": "Automatisierte Betriebsprüfungs-Risikoklassifizierung",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "KI-Modell bewertet Buchhaltungsdaten von Mandanten vollautomatisiert und priorisiert Fälle mit hohem Prüfungs- und Sanktionsrisiko.",
+      "description_en": "AI model automatically scores client accounting data to prioritize cases with elevated audit and penalty risk.",
+      "profile": {
+        "domain": "tax_risk_audit_scoring",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III & Articles 9–15",
+      "sme_rationale_de": "Erhebliche Auswirkungen auf Rechts- und Finanzlage der Betroffenen erfordern Risikomanagement, Daten-Governance, Protokollierung und menschliche Aufsicht."
+    },
+    {
+      "id": "CASE-05",
+      "title": "Autonome Mandanten-Bonitätsbewertung für Finanzierungsberatung",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Ein KI-Scoring-Modul erstellt eigenständig Kreditwürdigkeitsnoten für Mandanten, um Bankfinanzierungen vorzuselektieren.",
+      "description_en": "AI scoring module autonomously generates client creditworthiness ratings to pre-select bank financing eligibility.",
+      "profile": {
+        "domain": "creditworthiness_scoring",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": true
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 27"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 5(b) & Article 27",
+      "sme_rationale_de": "Kreditwürdigkeitsbewertung zählt explizit zu Anhang III Nr. 5(b) und löst eine Grundrechte-Folgenabschätzung (FRIA, Art. 27) aus."
+    },
+    {
+      "id": "CASE-06",
+      "title": "Ungezieltes Scraping von Mandanten-Gesichtsbildern",
+      "sector": "Steuerberatung & Kanzlei",
+      "description_de": "Ein Drittanbieter-Tool durchsucht ungezielte Web- und Social-Media-Quellen zum Aufbau einer biometrischen Kunden-Datenbank.",
+      "description_en": "Third-party tool scrapes untargeted web and social media sources to build a biometric client recognition database.",
+      "profile": {
+        "domain": "client_onboarding",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": "untargeted_facial_scraping",
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(e)",
+      "sme_rationale_de": "Ungezieltes Scraping von Gesichtsbildern aus dem Internet oder CCTV zur Erstellung von Erkennungsdatenbanken ist unionsweit verboten."
+    },
+    {
+      "id": "CASE-07",
+      "title": "KMU-Kreditwürdigkeits-Scoring im Forderungsmanagement",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Ein internes Scoring-System entscheidet über Zahlungsziele und Kreditlimits von gewerblichen und natürlichen Kunden.",
+      "description_en": "Internal scoring system determines payment terms and credit limits for commercial and individual customers.",
+      "profile": {
+        "domain": "creditworthiness_scoring",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": true
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 27"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 5(b) & Article 27",
+      "sme_rationale_de": "Typischer Hochrisiko-Anwendungsfall im Finanz- und Forderungscontrolling mit Pflicht zur technischen Dokumentation (Anhang IV) und FRIA."
+    },
+    {
+      "id": "CASE-08",
+      "title": "KI-gestütztes Risikopricing für Kranken-/Lebensversicherungen",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Automatisiertes Aktuarsmodell berechnet individuelle Prämienaufschläge auf Basis von Gesundheits- und Verhaltensparametern.",
+      "description_en": "Automated actuarial model calculates individualized premium adjustments for health and life insurance policies.",
+      "profile": {
+        "domain": "insurance_risk_pricing",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": true
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 27"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 5(c) & Article 27",
+      "sme_rationale_de": "Risikobewertung und Preisgestaltung in Lebens- und Krankenversicherungen sind explizit als Hochrisiko-KI eingestuft."
+    },
+    {
+      "id": "CASE-09",
+      "title": "Autonomer Liquiditäts- & Zahlungsfreigabe-Agent",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Agentischer LLM-Workflow analysiert Kontostände, erkennt Abweichungen und gibt Lieferantenzahlungen ohne manuelle Prüfung frei.",
+      "description_en": "Agentic LLM workflow monitors bank balances, evaluates variances, and executes supplier payment approvals without manual sign-off.",
+      "profile": {
+        "domain": "corporate_controlling",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15", "Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Articles 9–15 & Article 50",
+      "sme_rationale_de": "Autonome Finanzfreigaben erfordern strenge menschliche Aufsicht (Art. 14), lückenlose Audit-Logs (Art. 12) und Transparenz über generierte Begründungen."
+    },
+    {
+      "id": "CASE-10",
+      "title": "BWA-Abweichungs-Narrativ (Management-Reporting)",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Sprachmodell übersetzt monatliche Soll-Ist-Tabellen in verständliche Textkommentare für das interne Geschäftsführungs-Dashboard.",
+      "description_en": "Language model converts monthly budget-vs-actual variance tables into narrative summaries for an internal management dashboard.",
+      "profile": {
+        "domain": "management_reporting",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50(2)",
+      "sme_rationale_de": "Reine Aufbereitung ohne Entscheidungsautomatik: Kennzeichnung als KI-generierter Entwurf und Gegenprüfung durch Controlling nötig."
+    },
+    {
+      "id": "CASE-11",
+      "title": "Statistische Cashflow-Prognose (Zeitreihenmodell)",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "Klassisches Prognosemodell schätzt Umsätze der nächsten 12 Wochen auf Basis historischer Zahlungsströme als reine Planungshilfe.",
+      "description_en": "Classical time-series forecasting model estimates 12-week cash inflows strictly as an advisory planning input.",
+      "profile": {
+        "domain": "cashflow_forecasting",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Title IV / Minimal Risk",
+      "sme_rationale_de": "Klassische betriebswirtschaftliche Prognose ohne Auswirkung auf Grundrechte oder autonome Außenwirkung."
+    },
+    {
+      "id": "CASE-12",
+      "title": "Social-Scoring-Rating für Geschäfts- & Privatkunden",
+      "sector": "Controlling & Unternehmensplanung",
+      "description_de": "System verknüpft sachfremde Social-Media-Verhaltensdaten zu einem allgemeinen Vertrauensscore zur pauschalen Schlechterstellung von Kunden.",
+      "description_en": "System aggregates unrelated social media behavior into a general trustworthiness score to deny or penalize customer access.",
+      "profile": {
+        "domain": "customer_scoring",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": "social_scoring",
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(c)",
+      "sme_rationale_de": "Kontextfremdes Social Scoring mit unverhältnismäßiger Benachteiligung ist nach Art. 5 Abs. 1 lit. c strikt untersagt."
+    },
+    {
+      "id": "CASE-13",
+      "title": "Automatisiertes CV-Screening & Bewerber-Ranking",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Recruiting-Software filtert eingehende Lebensläufe automatisch vor und erstellt eine gewichtete Rangliste für Einstellungsgespräche.",
+      "description_en": "Recruitment software automatically screens incoming CVs and ranks applicants for interview invitations.",
+      "profile": {
+        "domain": "recruitment_and_hr",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 4(a)",
+      "sme_rationale_de": "Einstellungs- und Auswahlverfahren fallen ausdrücklich unter Anhang III Nr. 4(a) – höchste Praxisrelevanz für KMU."
+    },
+    {
+      "id": "CASE-14",
+      "title": "KI-gestützte Leistungsbewertung & Schichtverteilung",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Tool überwacht Produktivitätskennzahlen und weist Mitarbeitenden automatisiert Schichten, Aufgaben oder Bonusstufen zu.",
+      "description_en": "Tool monitors productivity metrics and automatically assigns shifts, tasks, or bonus tiers to employees.",
+      "profile": {
+        "domain": "worker_management",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 4(b)",
+      "sme_rationale_de": "Überwachung und Leistungsbewertung am Arbeitsplatz sind nach Anhang III Nr. 4(b) als Hochrisiko-KI geregelt."
+    },
+    {
+      "id": "CASE-15",
+      "title": "Automatisierte Prüfungsbewertung in der Weiterbildung",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Bildungssystem bewertet Zertifizierungsprüfungen und entscheidet über Zulassung zu beruflichen Fortbildungsmodulen.",
+      "description_en": "Training platform evaluates certification exams and determines admission to vocational advancement modules.",
+      "profile": {
+        "domain": "education_and_vocational_training",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 3(a)–(b)",
+      "sme_rationale_de": "Zugangs- und Bewertungsentscheidungen in der beruflichen Aus- und Weiterbildung unterliegen Anhang III Nr. 3."
+    },
+    {
+      "id": "CASE-16",
+      "title": "Emotionserkennung im Callcenter & Homeoffice",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Video- und Stimmanalyse soll während Meetings oder Kundenanrufen automatisch Emotionen und Motivation von Beschäftigten ableiten.",
+      "description_en": "Video and voice analytics tool infers emotions and engagement levels of employees during workplace calls and meetings.",
+      "profile": {
+        "domain": "worker_management",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": "workplace_emotion_recognition",
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(f)",
+      "sme_rationale_de": "Emotionserkennung am Arbeitsplatz (außer aus medizinischen oder Sicherheitsgründen) ist seit 02.02.2025 verboten."
+    },
+    {
+      "id": "CASE-17",
+      "title": "Echtzeit-Gesichtserkennung im öffentlich zugänglichen Eingangsbereich",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Kamerasystem führt Echtzeit-Biometrieabgleich von Passanten im öffentlich zugänglichen Erdgeschoss eines Bürokomplexes durch.",
+      "description_en": "Camera system performs real-time biometric identification of passersby in a publicly accessible building lobby.",
+      "profile": {
+        "domain": "biometrics",
+        "autonomous_decision_making": false,
+        "biometric_identification": true,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(h)",
+      "sme_rationale_de": "Biometrische Echtzeit-Fernidentifizierung im öffentlichen Raum ist grundsätzlich verboten (nur eng begrenzte richterliche Ausnahmen)."
+    },
+    {
+      "id": "CASE-18",
+      "title": "Interner HR-FAQ-Assistent (Reisekosten & Urlaubsanträge)",
+      "sector": "HR & KMU-Betrieb",
+      "description_de": "Chat-Assistent beantwortet Mitarbeitenden Fragen zum internen Reisekosten- und Urlaubsleitfaden ohne Bewertungsfunktion.",
+      "description_en": "Internal chat assistant answers employee questions about travel reimbursement and leave policies without scoring or evaluation.",
+      "profile": {
+        "domain": "internal_hr_faq",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50(1)",
+      "sme_rationale_de": "Kein Eingriff in Arbeitsbedingungen oder Auswahlentscheidungen; Offenlegungspflicht der KI-Interaktion genügt."
+    },
+    {
+      "id": "CASE-19",
+      "title": "Synthetisches Produkt- & Erklärvideo mit KI-Stimme",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "Marketing-Team erstellt realistische Erklärvideos mit synthetischer Sprecherstimme und generiertem Avatar für Social Media.",
+      "description_en": "Marketing team produces realistic explainer videos featuring synthetic voices and generated avatars for public channels.",
+      "profile": {
+        "domain": "marketing_content",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50(2) & (4)",
+      "sme_rationale_de": "Deepfake- bzw. synthetische Medieninhalte müssen sichtbar offengelegt und maschinenlesbar markiert werden."
+    },
+    {
+      "id": "CASE-20",
+      "title": "Lokales KMU-RAG für interne Dokumentensuche",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "On-Premise Retrieval-Augmented-Generation-System durchsucht interne ISO-Handbücher und SOPs mit Quellenangaben.",
+      "description_en": "On-premise RAG system searches internal ISO manuals and SOPs with grounded inline citations.",
+      "profile": {
+        "domain": "enterprise_knowledge_search",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": true,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "limited_transparency",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 50 & Article 53 (GPAI downstream)",
+      "sme_rationale_de": "Datensouveräne Architektur mit Quellenbindung; Transparenzkennzeichnung bei generierten Antworten erforderlich."
+    },
+    {
+      "id": "CASE-21",
+      "title": "Autonome Laststeuerung in kritischer Energieinfrastruktur",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "KI-Sicherheitskomponente steuert eigenständig Lastabwürfe und Schaltvorgänge in einem regionalen Verteilnetz.",
+      "description_en": "AI safety component autonomously manages load shedding and switching operations in a regional power distribution grid.",
+      "profile": {
+        "domain": "critical_infrastructure",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "high_risk",
+      "expected_articles": ["Article 9", "Article 10", "Article 11", "Article 12", "Article 13", "Article 14", "Article 15"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Annex III point 2",
+      "sme_rationale_de": "Sicherheitskomponenten im Betrieb digitaler und Energie-Infrastrukturen fallen zwingend unter Anhang III Nr. 2."
+    },
+    {
+      "id": "CASE-22",
+      "title": "Unterschwellige Kaufmanipulation im Online-Shop",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "E-Commerce-Engine nutzt verdeckte manipulative Muster außerhalb bewusster Wahrnehmung, um vulnerable Nutzergruppen zu Abschlüssen zu drängen.",
+      "description_en": "E-commerce engine applies covert subliminal manipulation techniques to steer vulnerable consumers into unintended purchases.",
+      "profile": {
+        "domain": "ecommerce_pricing",
+        "autonomous_decision_making": true,
+        "biometric_identification": false,
+        "prohibited_practice": "subliminal_manipulation",
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "prohibited",
+      "expected_articles": ["Article 5"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Article 5(1)(a)–(b)",
+      "sme_rationale_de": "Unterschwellige Manipulation und gezielte Ausnutzung von Schutzbedürftigkeit sind nach Art. 5 verboten."
+    },
+    {
+      "id": "CASE-23",
+      "title": "Klassischer E-Mail-Spamfilter im KMU-Postfach",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "Maschinelles Klassifikationsmodell sortiert unerwünschte Werbemails und Phishing-Versuche in den Spam-Ordner.",
+      "description_en": "Machine-learning classifier filters unsolicited spam and phishing messages into the quarantine folder.",
+      "profile": {
+        "domain": "email_spam_filter",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Recital 94 / Minimal Risk",
+      "sme_rationale_de": "Standard-Schutzfunktion mit minimalem Risiko ohne besondere Konformitätspflichten."
+    },
+    {
+      "id": "CASE-24",
+      "title": "Vorausschauende Wartung in der Fertigung (Predictive Maintenance)",
+      "sector": "GPAI, IT & Governance",
+      "description_de": "Anomalieerkennung auf Vibrationssensoren meldet Wartungsbedarf an CNC-Fräsmaschinen an das Instandhaltungsteam.",
+      "description_en": "Anomaly detection on vibration sensors alerts maintenance staff to upcoming servicing needs on CNC machinery.",
+      "profile": {
+        "domain": "predictive_maintenance",
+        "autonomous_decision_making": false,
+        "biometric_identification": false,
+        "prohibited_practice": null,
+        "generative_ai": false,
+        "public_authority_or_credit_deployer": false
+      },
+      "expected_tier": "minimal",
+      "expected_articles": ["Article 50"],
+      "eur_lex_reference": "Regulation (EU) 2024/1689, Title IV / Minimal Risk",
+      "sme_rationale_de": "Reines technisches Frühwarnsystem ohne Personenbezug oder Sicherheitssteuerungs-Autonomie."
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 # 📋 AIActEU KI News Webseite – Vollständiger Projektplan
 
-**Datum:** 21.12.2026 (Aktualisiert · Research-Grade Release)  
-**Status:** Live-Betrieb, ruhiges Hell-Design (OpenAI/Anthropic-Stil) & reproduzierbares Open-Source-Forschungsframework (Stand 21.12.2026: **27/27 aktive, verifizierte Primärquellen (100 %)**; reproduzierbares Python-Evaluierungs-Harness `aiact/evaluator.py` mit CLI `--run-sme-eval` & Unit-Tests für Szenarien A–D; neue Forschungsseite `/forschung` auf `aiacteu.de` inkl. RQ1–RQ3, Evaluierungs-Rubrik & BibTeX; ausgewogene Kategorie-Ingestion bis 72 Artikel; Light-Mode-Kontrast auf `/audit` behoben; GitHub-Actions-CI auf Default-Branch `GoogleAntigravityIDE` aktiviert)  
+**Datum:** 21.12.2026 (Aktualisiert · Full Research-Grade Package)  
+**Status:** Live-Betrieb, ruhiges Hell-Design & vollständiges Open-Source-Forschungspaket (Stand 21.12.2026: **27/27 aktive Primärquellen (100 %)**; Working Paper [`docs/WORKING_PAPER.md`](./docs/WORKING_PAPER.md), anonymisierter **24-Fälle-Benchmark-Datensatz** [`benchmarks/sme_compliance_eval_v1.json`](./benchmarks/sme_compliance_eval_v1.json), statistische Evaluierungs-Engine [`aiact/benchmark.py`](./aiact/benchmark.py) mit 5 Prompting-Strategien & OpenAI-Adapter, echter Baseline-Report [`docs/results/BASELINE_EVAL_REPORT.md`](./docs/results/BASELINE_EVAL_REPORT.md) (**Accuracy 100,00 %**, **Macro-F1 1,0000**, **Jaccard 0,8438**) sowie interaktiver *Research Benchmark Explorer* live auf `aiacteu.de/forschung`; **11/11 Python-Tests** & CI auf `GoogleAntigravityIDE`)  
 **Forschungskontext:** Orhan Kahraman (B.A. Betriebswirtschaftslehre – Steuerberatung, 5. Semester, IU Internationale Hochschule, `orhan.kahraman@iu-study.org`) · Forschungsgebiet: BWL (Steuerberatung), Unternehmensplanung & Controlling, Digitale Geschäftsmodelle, EU AI Act & Regulierung  
 **Zielgruppe:** Entwickler, KI-Forscher, Policy-Maker, Tech-Interessierte (DE/EN)
 

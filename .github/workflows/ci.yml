@@ -43,3 +43,8 @@ jobs:
         run: |
           python -m aiact.cli --run-sme-eval --output sme-eval-report.json
           cat sme-eval-report.json
+
+      - name: Run 24-Case Statistical Benchmark (Baseline)
+        run: |
+          python -m aiact.cli --run-benchmark --output benchmark-ci.json
+          cat benchmark-ci.json

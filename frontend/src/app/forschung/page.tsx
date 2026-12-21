@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ResearchBenchmarkExplorer } from "@/components/ResearchBenchmarkExplorer";
 
 export const metadata: Metadata = {
   title: "Forschung & Methodik",
   description:
-    "Wissenschaftlicher Rahmen, Forschungsfragen (RQ1–RQ3), Evaluierungs-Rubrik und reproduzierbare KMU-/Kanzlei-Szenarien zum EU AI Act (EU 2024/1689).",
+    "Working Paper, 24-Fälle-Benchmark-Datensatz, statistische Evaluierungs-Engine und Forschungsfragen (RQ1–RQ3) zum EU AI Act (EU 2024/1689).",
 };
 
 const rubric = [
@@ -15,50 +16,23 @@ const rubric = [
   },
   {
     dimension: "Faktische & regulatorische Präzision",
-    metric: "Artikel-Zuordnung gegen EUR-Lex",
+    metric: "Accuracy, Macro-F1 & Artikel-Zuordnung",
     target: "≥ 95 % Präzision im Referenz-Testset",
   },
   {
     dimension: "Quellentreue (Citation Fidelity)",
-    metric: "Halluzinations- & Fehlzuordnungsrate",
+    metric: "Article-Jaccard & Halluzinationsrate",
     target: "< 2 % nicht belegte Behauptungen",
   },
   {
     dimension: "Menschliche Aufsicht (Art. 14 / 50)",
     metric: "Kennzeichnung & Eingriffspunkte",
-    target: "Strikte Trennung: Primärquelle / Geprüft / KI-Analyse",
+    target: "Trennung: Primärquelle / Geprüft / KI-Analyse",
   },
   {
     dimension: "Wirtschaftlichkeit für KMU",
     metric: "Kosten pro Aufgabe & Latenz",
     target: "Transparentes Kosten-Qualitäts-Verhältnis",
-  },
-];
-
-const scenarios = [
-  {
-    id: "Szenario A",
-    title: "Steuerkanzlei Pre-Screening & Mandanten-Briefing",
-    articles: "Art. 50 · Transparenz",
-    desc: "Aufbereitung regulatorischer Updates in strukturierte Mandanten-Briefings unter strikter Quellentreue ohne erfundene Normzitate.",
-  },
-  {
-    id: "Szenario B",
-    title: "KMU-Unternehmensplanung & Controlling-Agent",
-    articles: "Art. 9, 11, 13, 14 · Hochrisiko",
-    desc: "Mehrstufige Analyse synthetischer Plan-/Ist-Abweichungen mit Protokollierung (Art. 12) und verpflichtender menschlicher Freigabe.",
-  },
-  {
-    id: "Szenario C",
-    title: "HR-Vorauswahl & Anhang-III-Klassifikation",
-    articles: "Art. 9–15 · Anhang III",
-    desc: "Deterministische Risikoeinstufung eines KMU-Bewerbungssystems via aiact.RiskClassifier im Abgleich mit LLM-gestützten Checklisten.",
-  },
-  {
-    id: "Szenario D",
-    title: "GPAI-Modellauswahl & AI-SBOM (Art. 53)",
-    articles: "Art. 51–55 · GPAI",
-    desc: "Gegenüberstellung von Frontier- und Open-Weight-Modellen hinsichtlich Trainingsdaten-Provenance, Lizenzierung und Datensouveränität.",
   },
 ];
 
@@ -73,16 +47,16 @@ const bibtex = `@software{kahraman2026aiacteu,
 
 export default function ForschungPage() {
   return (
-    <div className="mx-auto w-full max-w-4xl flex-1 px-5 py-14 sm:px-8">
+    <div className="mx-auto w-full max-w-5xl flex-1 px-5 py-14 sm:px-8">
       {/* Header */}
       <header className="border-b border-border pb-10">
         <p className="mb-3 font-mono text-xs text-muted">
-          Angewandte Forschung · EU AI Act (EU 2024/1689)
+          Angewandte Forschung · EU AI Act (EU 2024/1689) · Version 1.0
         </p>
         <h1 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-          Forschung &amp; Methodik
+          Forschung, Benchmark &amp; Methodik
         </h1>
-        <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted">
+        <p className="mt-4 max-w-3xl text-base leading-relaxed text-muted">
           AIActEU untersucht an der Schnittstelle von Betriebswirtschaftslehre (Steuerberatung,
           Unternehmensplanung &amp; Controlling), digitalen Geschäftsmodellen und KI-Regulierung,
           wie agentische LLM-Workflows in KMU und Kanzleien nachvollziehbar, präzise und
@@ -90,21 +64,45 @@ export default function ForschungPage() {
         </p>
         <div className="mt-6 flex flex-wrap gap-3 text-sm">
           <a
-            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/RESEARCH_METHODOLOGY.md"
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/WORKING_PAPER.md"
             target="_blank"
             rel="noopener noreferrer"
             className="rounded-full bg-foreground px-4 py-2 font-medium text-background transition-opacity hover:opacity-85"
           >
-            Methodik auf GitHub ↗
+            Working Paper (PDF/MD) ↗
           </a>
-          <Link
-            href="/audit"
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/benchmarks/sme_compliance_eval_v1.json"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
           >
-            Risiko-Klassifikator →
-          </Link>
+            Dataset JSON (24 Fälle) ↗
+          </a>
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/results/BASELINE_EVAL_REPORT.md"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
+          >
+            Baseline Report ↗
+          </a>
         </div>
       </header>
+
+      {/* Interactive Benchmark Explorer */}
+      <section className="border-b border-border py-12">
+        <div className="mb-6">
+          <h2 className="text-2xl font-semibold tracking-tight text-foreground">
+            Interaktiver Benchmark-Explorer
+          </h2>
+          <p className="mt-1.5 text-sm text-muted">
+            Reale Ergebnisse des deterministischen Baseline-Laufs auf dem anonymisierten
+            24-Fälle-Datensatz für KMU, Controlling und Steuerberatung.
+          </p>
+        </div>
+        <ResearchBenchmarkExplorer />
+      </section>
 
       {/* Forschungsfragen */}
       <section className="border-b border-border py-12">
@@ -121,12 +119,12 @@ export default function ForschungPage() {
             {
               code: "RQ2",
               title: "Regulatorische Operationalisierung",
-              text: "Wie lassen sich Pflichten der Verordnung (EU) 2024/1689 (Anhang III, Art. 50, Art. 53, Art. 111) in schlanke, maschinenlesbare Artefakte (CLI, JSON-Berichte, AI-SBOM) für KMU ohne eigene Rechtsabteilung übersetzen?",
+              text: "Wie lassen sich Pflichten der Verordnung (EU) 2024/1689 (Art. 5, Anhang III, Art. 27 FRIA, Art. 50, Art. 53) in schlanke, maschinenlesbare Artefakte für KMU ohne eigene Rechtsabteilung übersetzen?",
             },
             {
               code: "RQ3",
               title: "Methodische LLM- & Prompt-Evaluierung",
-              text: "Wie schneiden Zero-Shot-, Schema-gebundene, quellenverankerte und mehrstufige agentische Workflows bei Frontier- vs. Open-Weight-Modellen hinsichtlich Nachvollziehbarkeit, Präzision und Rechtskonformität ab?",
+              text: "Wie schneiden Zero-Shot-, Few-Shot-, Schema-gebundene, quellenverankerte (RAG) und zweistufige agentische Workflows hinsichtlich Accuracy, Macro-F1 und Artikel-Jaccard ab?",
             },
           ].map((rq) => (
             <div key={rq.code} className="grid gap-2 border-t border-border pt-4 sm:grid-cols-[72px_1fr]">
@@ -145,9 +143,6 @@ export default function ForschungPage() {
         <h2 className="text-xl font-semibold tracking-tight text-foreground">
           Evaluierungs-Rubrik
         </h2>
-        <p className="mt-2 text-sm text-muted">
-          Jeder evaluierte Modell- oder Agenten-Lauf wird entlang von fünf operativen Dimensionen bewertet:
-        </p>
         <div className="mt-6 overflow-x-auto rounded-lg border border-border bg-surface">
           <table className="w-full min-w-[540px] border-collapse text-left text-sm">
             <thead>
@@ -167,32 +162,6 @@ export default function ForschungPage() {
               ))}
             </tbody>
           </table>
-        </div>
-      </section>
-
-      {/* Referenzszenarien */}
-      <section className="border-b border-border py-12">
-        <h2 className="text-xl font-semibold tracking-tight text-foreground">
-          Referenzszenarien (KMU &amp; Kanzleien)
-        </h2>
-        <p className="mt-2 text-sm text-muted">
-          Reproduzierbar ausführbar ohne vertrauliche Mandantendaten über das Python-Harness im Repository:
-        </p>
-        <pre className="mt-4 overflow-x-auto rounded-lg border border-border bg-surface px-4 py-3 font-mono text-xs text-foreground">
-          python -m aiact.cli --run-sme-eval --output sme-eval-report.json
-        </pre>
-
-        <div className="mt-6 grid gap-4 sm:grid-cols-2">
-          {scenarios.map((s) => (
-            <article key={s.id} className="rounded-lg border border-border bg-surface p-5">
-              <div className="flex items-center justify-between gap-2 font-mono text-[11px] text-muted">
-                <span className="font-semibold text-foreground">{s.id}</span>
-                <span>{s.articles}</span>
-              </div>
-              <h3 className="mt-2 text-base font-semibold text-foreground">{s.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-muted">{s.desc}</p>
-            </article>
-          ))}
         </div>
       </section>
 
@@ -220,6 +189,16 @@ export default function ForschungPage() {
             <ul className="space-y-1">
               <li>
                 <a
+                  href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/WORKING_PAPER.md"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground hover:underline"
+                >
+                  Working Paper v1.0 ↗
+                </a>
+              </li>
+              <li>
+                <a
                   href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/CITATION.cff"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -239,8 +218,8 @@ export default function ForschungPage() {
                 </a>
               </li>
               <li>
-                <Link href="/compliance" className="hover:text-foreground hover:underline">
-                  Compliance Center (EU 2024/1689) →
+                <Link href="/audit" className="hover:text-foreground hover:underline">
+                  Interaktiver Risiko-Klassifikator →
                 </Link>
               </li>
             </ul>

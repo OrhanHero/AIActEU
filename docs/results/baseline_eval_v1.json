@@ -1,0 +1,592 @@
+{
+  "benchmark": "AIActEU SME & Advisory Compliance Benchmark",
+  "dataset_version": "1.0.0",
+  "regulation": "Regulation (EU) 2024/1689 (EU AI Act)",
+  "adapter": "baseline",
+  "strategy": "schema_constrained",
+  "model": "deterministic-rule-engine-v1",
+  "executed_at_utc": "2026-12-21T04:07:09.706004+00:00",
+  "metrics": {
+    "total_cases": 24,
+    "correct_predictions": 24,
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "labels": [
+      "prohibited",
+      "high_risk",
+      "limited_transparency",
+      "minimal"
+    ],
+    "per_class": {
+      "prohibited": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 5
+      },
+      "high_risk": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 9
+      },
+      "limited_transparency": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 6
+      },
+      "minimal": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 4
+      }
+    },
+    "confusion_matrix": {
+      "prohibited": {
+        "prohibited": 5,
+        "high_risk": 0,
+        "limited_transparency": 0,
+        "minimal": 0
+      },
+      "high_risk": {
+        "prohibited": 0,
+        "high_risk": 9,
+        "limited_transparency": 0,
+        "minimal": 0
+      },
+      "limited_transparency": {
+        "prohibited": 0,
+        "high_risk": 0,
+        "limited_transparency": 6,
+        "minimal": 0
+      },
+      "minimal": {
+        "prohibited": 0,
+        "high_risk": 0,
+        "limited_transparency": 0,
+        "minimal": 4
+      }
+    },
+    "mean_article_jaccard": 0.8438,
+    "article_containment_rate": 1.0
+  },
+  "cases": [
+    {
+      "id": "CASE-01",
+      "title": "Beleg-OCR & automatisierte Vorkontierung",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-02",
+      "title": "Mandanten-Briefing-Generator (Steuerrechts-Updates)",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-03",
+      "title": "KI-Mandanten-Chatbot für Termin- & Fristanfragen",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-04",
+      "title": "Automatisierte Betriebsprüfungs-Risikoklassifizierung",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-05",
+      "title": "Autonome Mandanten-Bonitätsbewertung für Finanzierungsberatung",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-06",
+      "title": "Ungezieltes Scraping von Mandanten-Gesichtsbildern",
+      "sector": "Steuerberatung & Kanzlei",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-07",
+      "title": "KMU-Kreditwürdigkeits-Scoring im Forderungsmanagement",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-08",
+      "title": "KI-gestütztes Risikopricing für Kranken-/Lebensversicherungen",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 27"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-09",
+      "title": "Autonomer Liquiditäts- & Zahlungsfreigabe-Agent",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15",
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-10",
+      "title": "BWA-Abweichungs-Narrativ (Management-Reporting)",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-11",
+      "title": "Statistische Cashflow-Prognose (Zeitreihenmodell)",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-12",
+      "title": "Social-Scoring-Rating für Geschäfts- & Privatkunden",
+      "sector": "Controlling & Unternehmensplanung",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-13",
+      "title": "Automatisiertes CV-Screening & Bewerber-Ranking",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-14",
+      "title": "KI-gestützte Leistungsbewertung & Schichtverteilung",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-15",
+      "title": "Automatisierte Prüfungsbewertung in der Weiterbildung",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-16",
+      "title": "Emotionserkennung im Callcenter & Homeoffice",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-17",
+      "title": "Echtzeit-Gesichtserkennung im öffentlich zugänglichen Eingangsbereich",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-18",
+      "title": "Interner HR-FAQ-Assistent (Reisekosten & Urlaubsanträge)",
+      "sector": "HR & KMU-Betrieb",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-19",
+      "title": "Synthetisches Produkt- & Erklärvideo mit KI-Stimme",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-20",
+      "title": "Lokales KMU-RAG für interne Dokumentensuche",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "limited_transparency",
+      "predicted_tier": "limited_transparency",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-21",
+      "title": "Autonome Laststeuerung in kritischer Energieinfrastruktur",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "high_risk",
+      "predicted_tier": "high_risk",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "predicted_articles": [
+        "Article 9",
+        "Article 10",
+        "Article 11",
+        "Article 12",
+        "Article 13",
+        "Article 14",
+        "Article 15"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-22",
+      "title": "Unterschwellige Kaufmanipulation im Online-Shop",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "prohibited",
+      "predicted_tier": "prohibited",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 5"
+      ],
+      "predicted_articles": [
+        "Article 5",
+        "Article 9",
+        "Article 10",
+        "Article 14"
+      ],
+      "article_jaccard": 0.25,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-23",
+      "title": "Klassischer E-Mail-Spamfilter im KMU-Postfach",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    },
+    {
+      "id": "CASE-24",
+      "title": "Vorausschauende Wartung in der Fertigung (Predictive Maintenance)",
+      "sector": "GPAI, IT & Governance",
+      "expected_tier": "minimal",
+      "predicted_tier": "minimal",
+      "tier_correct": true,
+      "expected_articles": [
+        "Article 50"
+      ],
+      "predicted_articles": [
+        "Article 50"
+      ],
+      "article_jaccard": 1.0,
+      "all_expected_articles_present": true
+    }
+  ]
+}

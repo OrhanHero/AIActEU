@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 
 from aiact import (
+    PROMPTING_STRATEGIES,
+    BenchmarkRunner,
     DatasetComponent,
     GPAIEvaluator,
     GPAISpec,
@@ -12,6 +14,8 @@ from aiact import (
     RiskClassifier,
     SBOMGenerator,
     SMEEvaluationHarness,
+    load_benchmark_dataset,
+    render_markdown_report,
 )
 
 
@@ -29,6 +33,37 @@ def main() -> None:
         "--run-sme-eval",
         action="store_true",
         help="Run reproducible SME & advisory EU AI Act evaluation suite (Scenarios A-D)",
+    )
+    parser.add_argument(
+        "--run-benchmark",
+        action="store_true",
+        help="Run statistical 24-case SME compliance benchmark (Precision/Recall/Macro-F1 & Confusion Matrix)",
+    )
+    parser.add_argument(
+        "--dataset",
+        default="benchmarks/sme_compliance_eval_v1.json",
+        help="Path to benchmark dataset JSON",
+    )
+    parser.add_argument(
+        "--adapter",
+        choices=["baseline", "openai"],
+        default="baseline",
+        help="Evaluation adapter: deterministic baseline or live OpenAI API (requires OPENAI_API_KEY)",
+    )
+    parser.add_argument(
+        "--strategy",
+        choices=list(PROMPTING_STRATEGIES.keys()),
+        default="schema_constrained",
+        help="Prompting strategy used with --adapter openai",
+    )
+    parser.add_argument(
+        "--model",
+        default="gpt-4o-mini",
+        help="Model identifier used with --adapter openai",
+    )
+    parser.add_argument(
+        "--markdown-out",
+        help="Optional path to write a Markdown evaluation report when using --run-benchmark",
     )
     args = parser.parse_args()
 
@@ -85,6 +120,16 @@ def main() -> None:
     elif args.run_sme_eval:
         report = SMEEvaluationHarness().run().to_dict()
 
+    elif args.run_benchmark:
+        dataset = load_benchmark_dataset(args.dataset)
+        model_label = "deterministic-rule-engine-v1" if args.adapter == "baseline" else args.model
+        runner = BenchmarkRunner(adapter=args.adapter, strategy=args.strategy, model=model_label)
+        report = runner.run(dataset)
+        if args.markdown_out:
+            md_path = Path(args.markdown_out)
+            md_path.parent.mkdir(parents=True, exist_ok=True)
+            md_path.write_text(render_markdown_report(report), encoding="utf-8")
+
     else:
         domain = config_data.get("domain", "general")
         classifier = RiskClassifier()
@@ -92,16 +137,19 @@ def main() -> None:
         report = {
             "framework": "Regulation (EU) 2024/1689",
             "risk_tier": res.risk_tier,
+            "normalized_tier": res.normalized_tier,
             "mandatory_articles": res.mandatory_articles,
+            "fria_required": res.fria_required,
         }
 
     if args.output:
-        with Path(args.output).open("w", encoding="utf-8") as f:
-            json.dump(report, f, indent=2)
+        out_path = Path(args.output)
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        with out_path.open("w", encoding="utf-8") as f:
+            json.dump(report, f, indent=2, ensure_ascii=False)
     else:
-        print(json.dumps(report, indent=2))
+        print(json.dumps(report, indent=2, ensure_ascii=False))
 
 
 if __name__ == "__main__":
     main()
-
