@@ -4,7 +4,7 @@
 - **Regulation**: Regulation (EU) 2024/1689 (EU AI Act)
 - **Adapter / Model**: `baseline` / `deterministic-rule-engine-v1`
 - **Strategy**: `schema_constrained`
-- **Executed (UTC)**: `2026-12-21T04:19:40.744165+00:00`
+- **Executed (UTC)**: `2026-12-21T06:22:31.056979+00:00`
 
 ## Summary Metrics
 

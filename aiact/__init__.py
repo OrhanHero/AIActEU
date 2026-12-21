@@ -3,12 +3,17 @@
 from dataclasses import dataclass, field
 
 from aiact.benchmark import (
+    EU_AI_ACT_STATUTORY_CHUNKS,
     PROMPTING_STRATEGIES,
     BenchmarkRunner,
     build_prompt,
+    build_verifier_prompt,
+    compare_benchmark_reports,
     compute_classification_metrics,
     load_benchmark_dataset,
+    render_comparison_markdown,
     render_markdown_report,
+    retrieve_statutory_chunks,
 )
 from aiact.evaluator import (
     BenchmarkSuiteReport,
@@ -148,6 +153,7 @@ __all__ = [
     "BenchmarkRunner",
     "BenchmarkSuiteReport",
     "DatasetComponent",
+    "EU_AI_ACT_STATUTORY_CHUNKS",
     "EvaluationScenario",
     "GPAIAuditResult",
     "GPAIEvaluator",
@@ -160,8 +166,12 @@ __all__ = [
     "ScenarioEvaluationResult",
     "SMEEvaluationHarness",
     "build_prompt",
+    "build_verifier_prompt",
+    "compare_benchmark_reports",
     "compute_classification_metrics",
     "default_sme_scenarios",
     "load_benchmark_dataset",
+    "render_comparison_markdown",
     "render_markdown_report",
+    "retrieve_statutory_chunks",
 ]

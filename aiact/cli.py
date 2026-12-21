@@ -14,9 +14,31 @@ from aiact import (
     RiskClassifier,
     SBOMGenerator,
     SMEEvaluationHarness,
+    compare_benchmark_reports,
     load_benchmark_dataset,
+    render_comparison_markdown,
     render_markdown_report,
 )
+
+
+def _as_bool(value: object) -> bool:
+    if isinstance(value, str):
+        return value.strip().lower() in {"1", "true", "yes", "y", "ja"}
+    return bool(value)
+
+
+def profile_from_config(config_data: dict) -> ModelProfile:
+    """Build a ModelProfile from a config dict, honouring every supported classification field."""
+    prohibited = config_data.get("prohibited_practice")
+    return ModelProfile(
+        domain=str(config_data.get("domain", "general")),
+        autonomous_decision_making=_as_bool(config_data.get("autonomous_decision_making", False)),
+        biometric_identification=_as_bool(config_data.get("biometric_identification", False)),
+        prohibited_practice=str(prohibited) if prohibited else None,
+        generative_ai=_as_bool(config_data.get("generative_ai", False)),
+        public_authority_or_credit_deployer=_as_bool(config_data.get("public_authority_or_credit_deployer", False)),
+        annex_iii_derogation_art6_3=_as_bool(config_data.get("annex_iii_derogation_art6_3", False)),
+    )
 
 
 def main() -> None:
@@ -51,24 +73,45 @@ def main() -> None:
     )
     parser.add_argument(
         "--adapter",
-        choices=["baseline", "openai"],
+        choices=["baseline", "openai", "openai_compatible"],
         default="baseline",
-        help="Evaluation adapter: deterministic baseline or live OpenAI API (requires OPENAI_API_KEY)",
+        help=(
+            "Evaluation adapter: deterministic baseline, live OpenAI API (requires OPENAI_API_KEY) or any "
+            "OpenAI-compatible endpoint such as Ollama, LM Studio or vLLM (optional LLM_API_KEY)"
+        ),
+    )
+    parser.add_argument(
+        "--base-url",
+        default=None,
+        help=(
+            "Base URL of the chat-completions API (default: https://api.openai.com/v1 for openai, "
+            "http://localhost:11434/v1 for openai_compatible)"
+        ),
+    )
+    parser.add_argument("--timeout", type=int, default=60, help="HTTP timeout per model call in seconds")
+    parser.add_argument(
+        "--max-retries", type=int, default=2, help="Retries with exponential backoff on HTTP 429/5xx errors"
+    )
+    parser.add_argument(
+        "--compare",
+        nargs="+",
+        metavar="REPORT_JSON",
+        help="Compare two or more benchmark JSON reports (summary table + pairwise McNemar tests)",
     )
     parser.add_argument(
         "--strategy",
         choices=list(PROMPTING_STRATEGIES.keys()),
         default="schema_constrained",
-        help="Prompting strategy used with --adapter openai",
+        help="Prompting strategy used with live adapters (openai / openai_compatible)",
     )
     parser.add_argument(
         "--model",
         default="gpt-4o-mini",
-        help="Model identifier used with --adapter openai",
+        help="Model identifier used with live adapters (e.g. gpt-4o-mini or qwen2.5:14b)",
     )
     parser.add_argument(
         "--markdown-out",
-        help="Optional path to write a Markdown evaluation report when using --run-benchmark",
+        help="Optional path to write a Markdown report when using --run-benchmark or --compare",
     )
     args = parser.parse_args()
 
@@ -82,7 +125,20 @@ def main() -> None:
             except (json.JSONDecodeError, OSError):
                 config_data = {}
 
-    if args.generate_sbom:
+    if args.compare:
+        if len(args.compare) < 2:
+            parser.error("--compare requires at least two report files")
+        loaded = []
+        for report_path in args.compare:
+            with Path(report_path).open("r", encoding="utf-8") as handle:
+                loaded.append(json.load(handle))
+        report = compare_benchmark_reports(loaded)
+        if args.markdown_out:
+            md_path = Path(args.markdown_out)
+            md_path.parent.mkdir(parents=True, exist_ok=True)
+            md_path.write_text(render_comparison_markdown(report), encoding="utf-8")
+
+    elif args.generate_sbom:
         model_name = config_data.get("name", "Custom-AI-Model")
         datasets_raw = config_data.get("datasets", [])
         datasets = [
@@ -133,6 +189,9 @@ def main() -> None:
             strategy=args.strategy,
             model=model_label,
             unstructured=args.unstructured,
+            base_url=args.base_url,
+            timeout=args.timeout,
+            max_retries=args.max_retries,
         )
         report = runner.run(dataset)
         if args.markdown_out:
@@ -141,15 +200,14 @@ def main() -> None:
             md_path.write_text(render_markdown_report(report), encoding="utf-8")
 
     else:
-        domain = config_data.get("domain", "general")
-        classifier = RiskClassifier()
-        res = classifier.evaluate(ModelProfile(domain=domain))
+        res = RiskClassifier().evaluate(profile_from_config(config_data))
         report = {
             "framework": "Regulation (EU) 2024/1689",
             "risk_tier": res.risk_tier,
             "normalized_tier": res.normalized_tier,
             "mandatory_articles": res.mandatory_articles,
             "fria_required": res.fria_required,
+            "art6_3_exception_applied": res.art6_3_exception_applied,
         }
 
     if args.output:

@@ -6,7 +6,7 @@
   "strategy": "schema_constrained",
   "unstructured_prompt": false,
   "model": "deterministic-rule-engine-v1",
-  "executed_at_utc": "2026-12-21T04:19:40.744165+00:00",
+  "executed_at_utc": "2026-12-21T06:22:31.056979+00:00",
   "metrics": {
     "total_cases": 32,
     "correct_predictions": 32,
@@ -71,7 +71,12 @@
       }
     },
     "mean_article_jaccard": 0.8594,
-    "article_containment_rate": 1.0
+    "article_containment_rate": 1.0,
+    "mean_latency_ms": 0.0,
+    "total_prompt_tokens": 0,
+    "total_completion_tokens": 0,
+    "total_tokens": 0,
+    "verifier_revision_rate": 0.0
   },
   "cases": [
     {
@@ -88,7 +93,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.01,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-02",
@@ -104,7 +114,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.01,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-03",
@@ -120,7 +135,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-04",
@@ -148,7 +168,12 @@
         "Article 15"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-05",
@@ -178,7 +203,12 @@
         "Article 27"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-06",
@@ -197,7 +227,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-07",
@@ -227,7 +262,12 @@
         "Article 27"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-08",
@@ -257,7 +297,12 @@
         "Article 27"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-09",
@@ -287,7 +332,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-10",
@@ -303,7 +353,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-11",
@@ -319,7 +374,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-12",
@@ -338,7 +398,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-13",
@@ -366,7 +431,12 @@
         "Article 15"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-14",
@@ -394,7 +464,12 @@
         "Article 15"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-15",
@@ -422,7 +497,12 @@
         "Article 15"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-16",
@@ -441,7 +521,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-17",
@@ -460,7 +545,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-18",
@@ -476,7 +566,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-19",
@@ -492,7 +587,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-20",
@@ -508,7 +608,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-21",
@@ -536,7 +641,12 @@
         "Article 15"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-22",
@@ -555,7 +665,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-23",
@@ -571,7 +686,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-24",
@@ -587,7 +707,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-25",
@@ -607,7 +732,12 @@
         "Article 49(2)"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-26",
@@ -629,7 +759,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-27",
@@ -649,7 +784,12 @@
         "Article 49(2)"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-28",
@@ -681,7 +821,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-29",
@@ -701,7 +846,12 @@
         "Article 49(2)"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-30",
@@ -723,7 +873,12 @@
         "Article 50"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-31",
@@ -742,7 +897,12 @@
         "Article 14"
       ],
       "article_jaccard": 0.25,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     },
     {
       "id": "CASE-32",
@@ -772,7 +932,12 @@
         "Article 27"
       ],
       "article_jaccard": 1.0,
-      "all_expected_articles_present": true
+      "all_expected_articles_present": true,
+      "latency_ms": 0.0,
+      "prompt_tokens": 0,
+      "completion_tokens": 0,
+      "total_tokens": 0,
+      "passes": 1
     }
   ]
 }
