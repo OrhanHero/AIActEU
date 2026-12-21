@@ -5,6 +5,7 @@ type: software
 authors:
   - family-names: "Kahraman"
     given-names: "Orhan"
+    orcid: "https://orcid.org/0009-0004-6323-3562"
     affiliation: "IU International University of Applied Sciences (B.A. Business Administration - Taxation, 5th Semester)"
     email: "orhan.kahraman@iu-study.org"
 repository-code: "https://github.com/OrhanHero/AIActEU"

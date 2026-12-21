@@ -4,6 +4,7 @@
 [![CI Pipeline](https://github.com/OrhanHero/AIActEU/actions/workflows/ci.yml/badge.svg)](https://github.com/OrhanHero/AIActEU/actions/workflows/ci.yml)
 [![EU AI Act](https://img.shields.io/badge/Regulation-EU%202024%2F1689-1d4ed8.svg)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 [![Live Platform](https://img.shields.io/badge/Platform-aiacteu.de-0ea5e9.svg)](https://aiacteu.de)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6323--3562-A6CE39.svg)](https://orcid.org/0009-0004-6323-3562)
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
@@ -163,6 +164,7 @@ npm run build
 ## Academic Context & Author
 
 * **Author & Maintainer**: Orhan Kahraman
+* **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562)
 * **Role**: Undergraduate Student (B.A. Business Administration – Specialization: Taxation / *Steuerberatung*, 5th Semester) & Open-Source Developer
 * **Academic Affiliation**: IU International University of Applied Sciences (*IU Internationale Hochschule*)
 * **Research Field**: Business Administration (Taxation / *Steuerberatung*), Corporate Planning & Controlling (*Unternehmensplanung & Controlling*), Digital Business Models (*Digitale Geschäftsmodelle*), and EU AI Act & AI Regulation

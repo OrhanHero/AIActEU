@@ -54,6 +54,15 @@ export default function UeberUnsPage() {
           >
             GitHub-Repository
           </a>{" "}
+          sowie über{" "}
+          <a
+            href="https://orcid.org/0009-0004-6323-3562"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            ORCID (0009-0004-6323-3562)
+          </a>{" "}
           dokumentiert.
         </p>
       </section>

@@ -183,6 +183,16 @@ export default function ForschungPage() {
                 orhan.kahraman@iu-study.org
               </a>
             </p>
+            <p>
+              <a
+                href="https://orcid.org/0009-0004-6323-3562"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-xs font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+              >
+                ORCID: 0009-0004-6323-3562 ↗
+              </a>
+            </p>
           </div>
           <div className="space-y-2 text-sm text-muted">
             <p className="font-medium text-foreground">Offene Artefakte (MIT-Lizenz)</p>

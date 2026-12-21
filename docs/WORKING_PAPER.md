@@ -1,7 +1,7 @@
 # Operationalizing the EU AI Act (Regulation (EU) 2024/1689) in SMEs and Tax Advisory Practices: A Deterministic Baseline and Evaluation Framework for Agentic LLM Workflows
 
 **Working Paper · Version 1.0 · December 2026**  
-**Author**: Orhan Kahraman  
+**Author**: Orhan Kahraman · **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562)  
 **Affiliation**: B.A. Business Administration (Specialization: Taxation / *Steuerberatung*, 5th Semester), IU International University of Applied Sciences (*IU Internationale Hochschule*)  
 **Contact**: [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) · **Project**: [aiacteu.de](https://aiacteu.de) · **Repository**: [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU)  
 **License**: MIT License  
