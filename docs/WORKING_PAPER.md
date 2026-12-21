@@ -1,7 +1,7 @@
 # Operationalizing the EU AI Act (Regulation (EU) 2024/1689) in SMEs and Tax Advisory Practices: A Deterministic Baseline and Evaluation Framework for Agentic LLM Workflows
 
 **Working Paper · Version 1.0 · December 2026**  
-**Author**: Orhan Kahraman · **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562)  
+**Author**: Orhan Kahraman · **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562) · **DOI**: [10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316) (Concept DOI: [10.5281/zenodo.25471315](https://doi.org/10.5281/zenodo.25471315))  
 **Affiliation**: B.A. Business Administration (Specialization: Taxation / *Steuerberatung*, 5th Semester), IU International University of Applied Sciences (*IU Internationale Hochschule*)  
 **Contact**: [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) · **Project**: [aiacteu.de](https://aiacteu.de) · **Repository**: [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU)  
 **License**: MIT License  
@@ -135,7 +135,7 @@ python -m aiact.cli --run-benchmark \
 * **Not Legal Advice**: AIActEU is an applied research prototype and educational governance framework. Neither automated risk tiers nor source-trust badges constitute formal legal advice or statutory conformity declarations.
 * **Synthetic Cases**: All 32 benchmark records are synthetic abstractions; no personal, client, or confidential tax records are processed or stored.
 * **Structured Profile Upper Bound**: The deterministic baseline evaluates structured `ModelProfile` fields (100 % upper bound). Genuine legal-text interpretation must be benchmarked with `--unstructured`.
-* **Open Science & Archival**: Released under the **MIT License**, verified continuously on Python 3.11 & 3.12 via GitHub Actions (`.github/workflows/ci.yml`), tagged as Release **`v1.0.0`**, and linked to ORCID [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562) for Zenodo DOI archiving.
+* **Open Science & Archival**: Released under the **MIT License**, verified continuously on Python 3.11 & 3.12 via GitHub Actions (`.github/workflows/ci.yml`), archived on **Zenodo** with persistent DOI [10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316) (Concept DOI: [10.5281/zenodo.25471315](https://doi.org/10.5281/zenodo.25471315)), and linked to ORCID [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562).
 
 ---
 
@@ -145,4 +145,17 @@ python -m aiact.cli --run-benchmark \
 2. European Commission / EU AI Office (2025–2026). *General-Purpose AI Code of Practice & Transparency Labelling Guidelines*. [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
 3. National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. [NIST AI 100-1](https://doi.org/10.6028/NIST.AI.100-1).
 4. ISO/IEC (2023). *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*.
-5. Kahraman, O. (2026). *AIActEU: Applied Research Framework for EU AI Act Compliance, Regulatory Intelligence, and Agentic LLM Evaluation in SMEs and Advisory Practices* (Version 1.0.0). ORCID: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562). [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU).
+5. Kahraman, O. (2026). *AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance* (Version 1.0.1). Zenodo. [doi:10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316). ORCID: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562). [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU).
+
+```bibtex
+@software{kahraman2026aiacteu,
+  author    = {Kahraman, Orhan},
+  title     = {{AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance}},
+  year      = {2026},
+  version   = {1.0.1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25471316},
+  url       = {https://doi.org/10.5281/zenodo.25471316},
+  license   = {MIT}
+}
+```

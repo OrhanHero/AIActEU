@@ -38,10 +38,12 @@ const rubric = [
 
 const bibtex = `@software{kahraman2026aiacteu,
   author       = {Kahraman, Orhan},
-  title        = {{AIActEU: Applied Research Framework for EU AI Act Compliance, Regulatory Intelligence, and Agentic LLM Evaluation in SMEs and Advisory Practices}},
+  title        = {{AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance}},
   year         = {2026},
-  version      = {1.0.0},
-  url          = {https://github.com/OrhanHero/AIActEU},
+  version      = {1.0.1},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25471316},
+  url          = {https://doi.org/10.5281/zenodo.25471316},
   license      = {MIT}
 }`;
 
@@ -94,6 +96,14 @@ export default function ForschungPage() {
             className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
           >
             Baseline Report ↗
+          </a>
+          <a
+            href="https://doi.org/10.5281/zenodo.25471316"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-mono text-xs font-medium text-foreground transition-colors hover:bg-surface-hover flex items-center"
+          >
+            DOI: 10.5281/zenodo.25471316 ↗
           </a>
         </div>
       </header>
@@ -200,6 +210,28 @@ export default function ForschungPage() {
               >
                 ORCID: 0009-0004-6323-3562 ↗
               </a>
+            </p>
+            <p>
+              <a
+                href="https://doi.org/10.5281/zenodo.25471316"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-xs font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+              >
+                Zenodo DOI: 10.5281/zenodo.25471316 ↗
+              </a>
+              <span className="ml-2 font-mono text-[11px] text-muted">
+                (Alle Versionen:{" "}
+                <a
+                  href="https://doi.org/10.5281/zenodo.25471315"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline decoration-border underline-offset-2 hover:text-foreground"
+                >
+                  10.5281/zenodo.25471315
+                </a>
+                )
+              </span>
             </p>
           </div>
           <div className="space-y-2 text-sm text-muted">

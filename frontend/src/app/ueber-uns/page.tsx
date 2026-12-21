@@ -63,6 +63,15 @@ export default function UeberUnsPage() {
           >
             ORCID (0009-0004-6323-3562)
           </a>{" "}
+          und{" "}
+          <a
+            href="https://doi.org/10.5281/zenodo.25471316"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            Zenodo (DOI: 10.5281/zenodo.25471316)
+          </a>{" "}
           dokumentiert.
         </p>
       </section>

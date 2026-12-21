@@ -12,6 +12,7 @@ repository-code: "https://github.com/OrhanHero/AIActEU"
 url: "https://aiacteu.de"
 license: MIT
 version: "1.0.1"
+doi: "10.5281/zenodo.25471316"
 date-released: "2026-12-21"
 keywords:
   - EU AI Act

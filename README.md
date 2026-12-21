@@ -5,6 +5,7 @@
 [![EU AI Act](https://img.shields.io/badge/Regulation-EU%202024%2F1689-1d4ed8.svg)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 [![Live Platform](https://img.shields.io/badge/Platform-aiacteu.de-0ea5e9.svg)](https://aiacteu.de)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6323--3562-A6CE39.svg)](https://orcid.org/0009-0004-6323-3562)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25471316.svg)](https://doi.org/10.5281/zenodo.25471316)
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
@@ -179,13 +180,17 @@ If you reference this repository, its regulatory taxonomy, or its evaluation met
 ```bibtex
 @software{kahraman2026aiacteu,
   author       = {Kahraman, Orhan},
-  title        = {{AIActEU: Applied Research Framework for EU AI Act Compliance, Regulatory Intelligence, and Agentic LLM Evaluation in SMEs and Advisory Practices}},
+  title        = {{AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance}},
   year         = {2026},
-  version      = {1.0.0},
-  url          = {https://github.com/OrhanHero/AIActEU},
+  version      = {1.0.1},
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25471316},
+  url          = {https://doi.org/10.5281/zenodo.25471316},
   license      = {MIT}
 }
 ```
+
+> **Concept DOI (always resolves to the latest version):** [`10.5281/zenodo.25471315`](https://doi.org/10.5281/zenodo.25471315)
 
 ---
 
