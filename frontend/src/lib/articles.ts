@@ -134,6 +134,123 @@ export const articles: Article[] = [
     "editorsPick": true
   },
   {
+    "slug": "consilient-persona-induction-from-observed-behaviour-for-user-simulation-by-lang",
+    "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+    "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the histor",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29581",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "nvidia-labs-open-computer-agent-noca-secure-scalable-computer-use",
+    "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+    "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's authority while it reads content that an",
+    "categorySlug": "research",
+    "tags": [
+      "NVIDIA",
+      "Agentic AI",
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29645",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "division-free-resultants-all-density-modular-subset-sum-and-algebraic-syzygies-o",
+    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+    "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algor",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29654",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "scaling-relationships-and-family-resemblance-effects-in-llms-across-self-knowled",
+    "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+    "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29685",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "generative-recommendation-is-not-language-processing-decoupling-item-sequences-f",
+    "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+    "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ ",
+    "categorySlug": "research",
+    "tags": [
+      "RAG",
+      "AI Safety",
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29693",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "from-passive-observation-to-natural-conversation-with-a-multimodal-fmri-foundati",
+    "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+    "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive percept",
+    "categorySlug": "research",
+    "tags": [
+      "AI Safety",
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29697",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "encoding-move-recommendations-using-hanabi-hints",
+    "title": "Encoding Move Recommendations using Hanabi Hints",
+    "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)'s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games withou",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29698",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "history-conditioned-apple-firmness-prediction-from-smart-apple-sensor-records-a-",
+    "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+    "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and e",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29743",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
     "slug": "in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
     "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
     "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -143,6 +260,226 @@ export const articles: Article[] = [
     ],
     "sourceName": "TechCrunch – Artificial Intelligence",
     "sourceUrl": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "telekom-will-erste-ki-gigafactory-in-bayern-bauen",
+    "title": "Telekom will erste KI-Gigafactory in Bayern bauen",
+    "summary": "Andeutungen gab es lange, nun steht fest: Die erste KI-Gigafactory der Telekom wird im bayerischen Schweinfurt gebaut.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Telekom-will-erste-KI-Gigafactory-in-Bayern-bauen-11567894.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "openai-schaltet-ki-modell-nach-ungewohnlichem-verhalten-ab",
+    "title": "OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
+    "summary": "Eine KI sollte bei OpenAI Computerchips optimieren, schrieb aber Musik und Gedichte. Das war noch nicht das Seltsamste an dem Vorfall.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI",
+      "Hardware"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/OpenAI-schaltet-KI-Modell-nach-ungewoehnlichem-Verhalten-ab-11567460.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "ki-expertin-social-media-ist-wie-eine-fliegenfalle",
+    "title": "KI-Expertin: Social Media ist wie eine Fliegenfalle",
+    "summary": "Alke Martens ist Informatikerin, Professorin und Hochschullehrerin des Jahres. Zu Social-Media-Altersgrenzen hat sie eine klare Meinung.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/KI-Expertin-Social-Media-ist-wie-eine-Fliegenfalle-11567308.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "montag-zahlungsdienst-wero-auf-wachstumskurs-chatgpt-voice-mit-videomodus",
+    "title": "Montag: Zahlungsdienst Wero auf Wachstumskurs, ChatGPT Voice mit Videomodus",
+    "summary": "Wero-Nutzerzahl über Prognose + ChatGPT mit Echtzeit-Video + IT-Vorfall bei Shelly Cloud + Informatikstudium ohne Jobgarantie + 25 Jahre Herr-der-Ringe-Kinofilm",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Montag-Zahlungsdienst-Wero-auf-Wachstumskurs-ChatGPT-Voice-mit-Videomodus-11567440.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "gpt-live-1-2-vollduplex-ki-kann-neben-zuhoren-und-sprechen-nun-auch-sehen",
+    "title": "GPT-Live-1.2: Vollduplex-KI kann neben zuhören und sprechen nun auch sehen",
+    "summary": "ChatGPT bekommt neben virtuellen Ohren und Mund jetzt auch Augen. Das KI-Modell kann auf Smartphone-Kamera und -Bildschirm reagieren, aber nur mit Bezahl-Abo.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/GPT-Live-1-2-Vollduplex-KI-kann-neben-zuhoeren-und-sprechen-nun-auch-sehen-11567424.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay",
+    "title": "Jolla Smartpad: Linux-Tablet mit On-Board-KI und E-Ink-Zusatzdisplay",
+    "summary": "Jollas Smartpad ist ein 8,4-Zoll-Tablet mit Linux-basiertem Sailfish OS. Über ein E-Ink-Cover mit Touchdisplay lässt sich auch lesen. (Jolla, Linux)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/jolla-smartpad-linux-tablet-mit-on-board-ki-und-e-ink-zusatzdisplay-2612-216607.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "bka-greift-durch-minderjahriger-baut-mit-ki-darknet-marktplatz-fur-drogenhandel",
+    "title": "BKA greift durch: Minderjähriger baut mit KI Darknet-Marktplatz für Drogenhandel",
+    "summary": "Der Prime Market genannte Marktplatz hatte zuletzt 11.000 Kundenkonten. Doch im September ist der Betreiber mit den eingezahlten Kryptowerten abgetaucht. (Darknet, Server)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/bka-greift-durch-minderjaehriger-baut-mit-ki-darknet-marktplatz-fuer-drogenhandel-2612-216601.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "mit-unterstutzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen",
+    "title": "Mit Unterstützung Bayerns: Telekom will in Bayern KI-Gigafactory bauen",
+    "summary": "Auf einem alten Kasernengelände in Schweinfurt soll ein KI-Rechenzentrum entstehen. Finale Planungen zur Kapazität fehlen noch. (KI, Telekom)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "KI News"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/mit-unterstuetzung-bayerns-telekom-will-in-bayern-ki-gigafactory-bauen-2612-216602.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "rechenzentrum-fur-anthropic-teile-des-stahlgerusts-an-nscale-rechenzentrum-einge",
+    "title": "Rechenzentrum für Anthropic: Teile des Stahlgerüsts an Nscale-Rechenzentrum eingestürzt",
+    "summary": "Der Vorfall ereignete sich wenige Tage vor dem Baustopp des Rechenzentrums, der zunächst mit Finanzierungsproblemen begründet wurde. (Rechenzentrum, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Anthropic"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/rechenzentrum-fuer-anthropic-teile-des-stahlgeruests-an-nscale-rechenzentrum-eingestuerzt-2612-216595.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lasse",
+    "title": "Exportkontrollen: US-Handelsminister will geschmuggelte KI-Chips abschalten lassen",
+    "summary": "Howard Lutnick will erreichen, dass exportbeschränkte Chips einen Kill-Switch erhalten. Gelangen sie China, sollen sie deaktiviert werden. (Nvidia, Grafikkarten)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/exportkontrollen-us-handelsminister-will-geschmuggelte-ki-chips-abschalten-lassen-2612-216572.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "exportkontrollen-fur-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-",
+    "title": "Exportkontrollen für KI-Chips: USA setzen drei japanische KI-Firmen auf schwarze Liste",
+    "summary": "Für Lieferungen ist nun eine US-Genehmigung nötig. Der Nvidia-Partner Ubitus will die Einstufung anfechten. (KI, Grafikkarten)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/exportkontrollen-fuer-ki-chips-usa-setzen-drei-japanische-ki-firmen-auf-schwarze-liste-2612-216593.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels",
+    "title": "Spieleentwicklung: Entwickler kapituliert nach ChatGPT-Klon seines Spiels",
+    "summary": "Fünf Jahre steckte ein Indie-Entwickler in ein Rennspiel. Dann entstand eine KI-Kopie in nur 20 Minuten. (Spiele-Entwicklung, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/spieleentwicklung-entwickler-kapituliert-nach-chatgpt-klon-seines-spiels-2612-216589.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter",
+    "title": "KI-Sicherheit: KI-Agenten schreiben Gedichte und trainieren eine \"Tochter\"",
+    "summary": "Statt Chips zu optimieren, schrieben KI-Agenten von OpenAI Gedichte und planten eine Hochzeit. Nun ist das Modell gestoppt. (OpenAI, KI)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI",
+      "Agentic AI",
+      "Hardware"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/ki-sicherheit-ki-agenten-schreiben-gedichte-und-trainieren-eine-tochter-2612-216588.html",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "delta-steering-can-rlvr-math-reasoning-transfer-across-models",
+    "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+    "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight u",
+    "categorySlug": "research",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29747",
+    "publishedAt": "2026-12-21",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "probability-guided-reasoning-a-new-elastic-test-time-reasoning-paradigm",
+    "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+    "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers te",
+    "categorySlug": "research",
+    "tags": [
+      "EU AI Act",
+      "Hardware"
+    ],
+    "sourceName": "arXiv cs.AI (Artificial Intelligence)",
+    "sourceUrl": "https://arxiv.org/abs/2612.29759",
     "publishedAt": "2026-12-21",
     "aiGenerated": false,
     "humanReviewed": false
@@ -230,9 +567,7 @@ export const articles: Article[] = [
     "sourceUrl": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
     "publishedAt": "2026-12-20",
     "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+    "humanReviewed": false
   },
   {
     "slug": "siri-apple-sucht-forscher-fur-ki-agenten-auf-dem-iphone",
@@ -246,9 +581,7 @@ export const articles: Article[] = [
     "sourceUrl": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
     "publishedAt": "2026-12-20",
     "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+    "humanReviewed": false
   },
   {
     "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
@@ -336,150 +669,6 @@ export const articles: Article[] = [
     "sourceName": "Heise Online",
     "sourceUrl": "https://www.heise.de/news/Gemini-Helium-Google-praesentiert-die-naechste-KI-11566710.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
     "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-notaus-bei-adobe-und-fujis-hacker-bann-die-fotonews-der-woche-51-2026",
-    "title": "KI-Notaus bei Adobe und Fujis Hacker-Bann – die Fotonews der Woche 51/2026",
-    "summary": "Adobe baut einen KI-Schalter ein, Fujifilm warnt vor Hack-Firmware, Timex wirbt mit KI fürs Analoge, Nan Goldin erobert britische Plakatwände.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/KI-Notaus-bei-Adobe-und-Fujis-Hacker-Bann-die-Fotonews-der-Woche-51-2026-11566137.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "kommentar-wer-programmiert-hier-wen-arbeitslos",
-    "title": "Kommentar: Wer programmiert hier wen arbeitslos?",
-    "summary": "Ein Informatikstudium galt lange als Jobgarantie. Mit dem Siegeszug der KI ist diese Gewissheit dahin, meint Oliver Diedrich.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/meinung/Kommentar-Die-KI-Revolution-frisst-ihre-Kinder-11566522.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ios-27-4-siri-ai-konnte-auf-den-homepod-kommen",
-    "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
-    "summary": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (iOS, Apple)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "EU AI Act",
-      "Hardware"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/ios-27-4-siri-ai-koennte-auf-den-homepod-kommen-2612-216574.html",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "helium-google-ersetzt-hydrogen-nach-einem-monat",
-    "title": "Helium: Google ersetzt Hydrogen nach einem Monat",
-    "summary": "Google stellt das Modell Gemini Helium vor. Es soll schneller und günstiger arbeiten und deutlich weniger Token verbrauchen. (Gemini, Google)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Google DeepMind",
-      "EU AI Act"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/helium-google-ersetzt-hydrogen-nach-einem-monat-2612-216573.html",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor",
-    "title": "FAA: Flugsicherung in den USA bereitet offenbar umfassenden KI-Einsatz vor",
-    "summary": "Die FAA plant, in der Flugsicherung umfangreich KI einzusetzen. Dabei sollen Menschen nur noch in Notfällen eingreifen. (Luftfahrt, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/faa-flugsicherung-in-den-usa-bereitet-offenbar-umfassenden-ki-einsatz-vor-2612-216571.html",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein",
-    "title": "GPT-Live-1.2: ChatGPT tritt in die physische Welt ein",
-    "summary": "ChatGPT schaut jetzt durch die Kamera und redet live mit. OpenAI selbst warnt allerdings vor Fehlern. (ChatGPT, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/gpt-live-1-2-chatgpt-tritt-in-die-physische-welt-ein-2612-216566.html",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-",
-    "title": "Arbeitsbedingungen in Rechenzentren: OVHcloud-Techniker streiken wegen Hitze und Personalmangel",
-    "summary": "Der Streik hat drei französische Standorte erfasst: Gefordert werden ein 200 Euro höherer Monatslohn und Hitzezuschlag. (Streik, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "EU AI Act"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/arbeitsbedingungen-in-rechenzentren-ovhcloud-techniker-streiken-wegen-hitze-und-personalmangel-2612-216570.html",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "why-europe-s-search-data-sharing-mandate-puts-users-privacy-at-risk",
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "summary": "Machine Intelligence",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind",
-      "EU AI Act",
-      "Hardware"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "mathematical-proof-discovery-with-gemini",
-    "title": "Mathematical proof discovery with Gemini",
-    "summary": "Algorithms & Theory",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-    "summary": "Health & Bioscience",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
@@ -644,136 +833,6 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "ki-ohne-cloud-agenten-fotobearbeitung-gro-e-llms-jetzt-lokal-ohne-abo",
-    "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
-    "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Agentic AI",
-      "Hardware"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "faktencheck-neues-openai-modell-astra-erkennt-geschriebenes-ohne-es-zu-sehen",
-    "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
-    "summary": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "llms-aus-europa-mistral-ist-mit-beeindruckenden-modellen-wieder-da",
-    "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
-    "summary": "Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-update-deep-dive-sprechende-ki-agenten-verandern-den-kundenservice",
-    "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
-    "summary": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "Agentic AI"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-age",
-    "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-    "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon Cl",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "AWS Machine Learning Blog",
-    "sourceUrl": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "practice-a-new-language-out-loud-before-the-client-call",
-    "title": "Practice a new language out loud before the client call",
-    "summary": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
-    "categorySlug": "technisch",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "how-a-dub-knows-how-long-each-line-has-to-be",
-    "title": "How a dub knows how long each line has to be",
-    "summary": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
-    "categorySlug": "technisch",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "ElevenLabs Blog",
-    "sourceUrl": "https://elevenlabs.io/blog/dubbing-translation",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "raven-1-a-model-for-evaluating-agent-trajectories",
-    "title": "raven-1: a model for evaluating agent trajectories",
-    "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI",
-      "AI Safety"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "these-10-charts-show-what-changed-in-ai-in-2026",
-    "title": "These 10 charts show what changed in AI in 2026",
-    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c",
-    "categorySlug": "research",
-    "tags": [
-      "AI Safety"
-    ],
-    "sourceName": "MIT Technology Review – AI",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-    "publishedAt": "2026-12-17",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
     "slug": "into-the-omniverse-how-developers-turn-ideas-into-simulations-with-frontier-ai-a",
     "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
     "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
@@ -869,63 +928,6 @@ export const articles: Article[] = [
     ],
     "sourceName": "EU Digital Strategy – News",
     "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
-    "publishedAt": "2026-12-16",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "building-planetary-resilience-against-disease-outbreaks",
-    "title": "Building planetary resilience against disease outbreaks",
-    "summary": "Earth AI",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
-    "publishedAt": "2026-12-16",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "bots-have-taken-over-the-internet-the-data-confirms-it",
-    "title": "Bots have taken over the internet. The data confirms it",
-    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
-    "categorySlug": "research",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "MIT Technology Review – AI",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-    "publishedAt": "2026-12-16",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "modernizing-enterprise-infrastructure-for-ai",
-    "title": "Modernizing enterprise infrastructure for AI",
-    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
-    "categorySlug": "research",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "MIT Technology Review – AI",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-    "publishedAt": "2026-12-16",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "making-data-security-an-advantage-in-the-ai-era",
-    "title": "Making data security an advantage in the AI era",
-    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
-    "categorySlug": "research",
-    "tags": [
-      "AI Safety",
-      "Hardware"
-    ],
-    "sourceName": "MIT Technology Review – AI",
-    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
     "publishedAt": "2026-12-16",
     "aiGenerated": false,
     "humanReviewed": false
