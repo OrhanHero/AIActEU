@@ -1,9 +1,11 @@
-# OpenAI Codex for Open Source – Maintainer Grant Proposal
+# OpenAI Codex for Open Source – Maintainer Grant Proposal (Archive)
 
-**Project**: AIActEU ([https://github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU))  
-**Maintainer**: OrhanHero ([security@aiacteu.de](mailto:security@aiacteu.de))  
-**Target Grant**: 6 Months ChatGPT Pro (Codex Access) + OpenAI API Credits ($2,500 – $5,000)  
-**Date**: September 2026  
+**Project**: AIActEU ([https://github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU) · [https://aiacteu.de](https://aiacteu.de))  
+**Author & Maintainer**: Orhan Kahraman (`OrhanHero` · [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) / [info@aiacteu.de](mailto:info@aiacteu.de))  
+**Academic Context**: B.A. Business Administration (Taxation / *Steuerberatung*, 5th Semester), IU International University of Applied Sciences  
+**Related Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](./RESEARCH_METHODOLOGY.md)  
+**Target Grant (Initial Proposal)**: 6 Months ChatGPT Pro (Codex Access) + OpenAI API Credits ($2,500 – $5,000)  
+**Original Draft Date**: September 2026 *(Metadata updated December 2026)*  
 
 ---
 
@@ -14,7 +16,7 @@ The **European Union Artificial Intelligence Act (Regulation EU 2024/1689)** is 
 For small teams, open-source developers, and research labs, navigating these legal mandates without prohibitive legal expenses is a significant barrier to innovation.
 
 **AIActEU** addresses this challenge by providing:
-1. **An Open Regulatory Intelligence Hub**: Real-time European news ingestion, frontier model benchmarks (Artificial Analysis Intelligence Index v4.3), and training data provenance registers.
+1. **An Open Regulatory Intelligence Hub**: Real-time European news ingestion, frontier model benchmarks (Artificial Analysis Intelligence Index v5.0), and training data provenance registers.
 2. **A Developer-First Compliance Framework (`aiact`)**: Machine-readable heuristics, automated Software Bill of Materials (SBOM) generators, and continuous CI/CD audit tools to detect non-compliant AI pipelines before deployment.
 
 ---

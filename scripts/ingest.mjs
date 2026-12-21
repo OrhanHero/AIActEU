@@ -82,7 +82,14 @@ async function summarizeWithClaude(title, rawText) {
 }
 
 function rawTextOf(item) {
-  return item.contentSnippet || item.content || item.summary || "";
+  let raw = item.contentSnippet || item.content || item.summary || "";
+  // EU Digital Strategy (Drupal) RSS-Feeds stellen Titel, "Anonymous (not verified)"
+  // und Datum vor den eigentlichen Anrisstext. Diese Metadatenzeilen entfernen:
+  raw = raw
+    .replace(/^[^\n]+\nAnonymous \(not verified\)\n[A-Za-z]{3},\s*\d{2}\/\d{2}\/\d{4}\s*-\s*\d{2}:\d{2}\s*/i, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  return raw;
 }
 
 async function ingestItem(item, source) {

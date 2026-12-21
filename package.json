@@ -11,14 +11,22 @@
     "type": "git",
     "url": "git+https://github.com/OrhanHero/AIActEU.git"
   },
-  "keywords": [],
-  "author": "",
+  "keywords": [
+    "eu-ai-act",
+    "ai-governance",
+    "llm-evaluation",
+    "agentic-workflows",
+    "sme-compliance",
+    "applied-ai-research",
+    "regulatory-intelligence"
+  ],
+  "author": "Orhan Kahraman <orhan.kahraman@iu-study.org>",
   "license": "MIT",
   "type": "commonjs",
   "bugs": {
     "url": "https://github.com/OrhanHero/AIActEU/issues"
   },
-  "homepage": "https://github.com/OrhanHero/AIActEU#readme",
+  "homepage": "https://aiacteu.de",
   "devDependencies": {
     "@types/node": "^26.2.0"
   }

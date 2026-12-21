@@ -1,31 +1,18 @@
-import Image from "next/image";
-
 /**
- * EU-Kennzeichnung für KI-generierte Inhalte gemäß EU AI Act Art. 50,
- * angelehnt an die offiziellen EU-Icons:
- * https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content.
+ * EU-Kennzeichnung für KI-generierte / aggregierte Inhalte gemäß EU AI Act Art. 50 Abs. 2.
+ * Dezente, institutionelle Transparenz-Kennzeichnung im redaktionellen Stil.
  */
 export function AiGeneratedLabel({ className }: { className?: string }) {
   return (
     <span
-      className={`inline-flex items-center gap-1.5 rounded-lg border border-primary/30 bg-primary/5 px-2 py-0.5 backdrop-blur-md transition-colors hover:border-primary/60 ${className ?? ""}`}
-      title="EU AI Act Art. 50 Transparenzpflicht: KI-generierte Zusammenfassung"
+      className={`inline-flex items-center gap-1.5 rounded border border-primary/25 bg-primary/5 px-2 py-0.5 font-mono text-[10px] font-medium text-primary ${className ?? ""}`}
+      title="EU AI Act Art. 50 Transparenzpflicht: KI-unterstützte Inhaltsaufbereitung unter redaktioneller Aufsicht"
     >
-      <Image
-        src="/labels/ai-generated-black.png"
-        alt="EU-Kennzeichnung: KI-generierter Inhalt (AI GENERATED)"
-        width={315}
-        height={100}
-        className="ai-label-light h-5 w-auto object-contain"
-      />
-      <Image
-        src="/labels/ai-generated-white.png"
-        alt="EU-Kennzeichnung: KI-generierter Inhalt (AI GENERATED)"
-        width={315}
-        height={100}
-        className="ai-label-dark h-5 w-auto object-contain"
-      />
+      <svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" strokeWidth="1.5" className="shrink-0" aria-hidden>
+        <rect x="2" y="2" width="12" height="12" rx="2.5" />
+        <path d="M5 8h6M8 5v6" strokeLinecap="round" />
+      </svg>
+      <span>AI-ACT ART. 50</span>
     </span>
   );
 }
-

@@ -119,5 +119,5 @@ Das Repository ist vollständig öffentlich unter [`https://github.com/OrhanHero
    - Unit-Tests unter [`tests/test_compliance.py`](./tests/test_compliance.py).
 
 4. **Automatischer Sync-Pipeline-Mechanismus:**
-   - Das Post-Build-Skript [`frontend/scripts/clean-export.mjs`](./frontend/scripts/clean-export.mjs) spiegelt den bereinigten Produktions-Export (`out/`) nach jedem `npm run build` automatisch in das lokale Sync-Verzeichnis `C:\Users\Hero\Documents\AIActEU`.
+   - Das Post-Build-Skript [`frontend/scripts/clean-export.mjs`](./frontend/scripts/clean-export.mjs) spiegelt den bereinigten Produktions-Export (`out/`) nach jedem `npm run build` automatisch in das lokale Sync-Verzeichnis `D:\Documents\AIActEU`.
 

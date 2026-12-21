@@ -1,6 +1,5 @@
 import { getCategoryForArticle, type Article } from "@/lib/articles";
 import { ComplianceBadges } from "./ComplianceBadges";
-import { CategoryIcon } from "./CategoryIcon";
 
 function formatDate(iso: string) {
   return new Intl.DateTimeFormat("de-DE", { day: "2-digit", month: "2-digit", year: "numeric" }).format(
@@ -8,60 +7,66 @@ function formatDate(iso: string) {
   );
 }
 
+function getRelevantArticleRef(categorySlug: string): string | null {
+  if (categorySlug === "policy") return "Art. 50 / 51–55";
+  if (categorySlug === "safety" || categorySlug === "security") return "Art. 15 / 55";
+  if (categorySlug === "models") return "Art. 53";
+  return null;
+}
+
 export function ArticleCard({ article }: { article: Article }) {
   const category = getCategoryForArticle(article);
+  const articleRef = getRelevantArticleRef(article.categorySlug);
 
   return (
-    <article className="group relative flex flex-col justify-between overflow-hidden rounded-2xl border border-border/70 bg-surface/90 p-5 backdrop-blur-md transition-all duration-300 hover:-translate-y-1 hover:border-primary/50 hover:shadow-xl hover:shadow-primary/10">
-      <div className="flex flex-col gap-3">
-        <div className="flex items-center justify-between gap-2 text-xs">
-          {category && (
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-3 py-1 font-medium text-primary">
-              <CategoryIcon slug={category.slug} className="h-3.5 w-3.5" />
-              {category.title}
+    <article className="group flex flex-col justify-between rounded-sm border border-border bg-surface p-5 transition-colors hover:border-cyan/60">
+      <div className="flex flex-col gap-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-2 font-mono text-[11px]">
+          <div className="flex items-center gap-2">
+            <span className="font-semibold uppercase tracking-wider text-cyan">
+              {category ? category.title : "Briefing"}
             </span>
-          )}
-          <time dateTime={article.publishedAt} className="font-mono text-[11px] text-muted">
+            {articleRef && (
+              <span className="rounded-sm border border-border bg-background px-1.5 py-0.5 text-[10px] text-muted">
+                {articleRef}
+              </span>
+            )}
+          </div>
+          <time dateTime={article.publishedAt} className="tabular-nums text-muted">
             {formatDate(article.publishedAt)}
           </time>
         </div>
 
-        <h3 className="font-serif-heading text-lg font-bold leading-snug tracking-tight text-foreground transition-colors duration-200 group-hover:text-primary">
-          {article.title}
+        <h3 className="font-serif-heading text-[18px] font-bold leading-snug text-foreground transition-colors group-hover:text-cyan">
+          <a href={article.sourceUrl} target="_blank" rel="noopener noreferrer">
+            {article.title}
+          </a>
         </h3>
 
-        <p className="text-sm leading-relaxed text-muted line-clamp-3">{article.summary}</p>
+        <p className="text-[13.5px] leading-relaxed text-muted line-clamp-3">{article.summary}</p>
 
         {article.editorsNote && (
-          <div className="rounded-xl border border-accent/30 bg-accent/10 p-3 text-xs leading-relaxed text-foreground">
-            <span className="font-semibold text-accent">Redaktions-Tipp:</span> {article.editorsNote}
-          </div>
-        )}
-
-        <div className="flex flex-wrap gap-1.5 pt-1 text-xs">
-          {article.tags.map((tag) => (
-            <span
-              key={tag}
-              className="rounded-md border border-border/60 bg-background/60 px-2 py-0.5 font-mono text-[10px] text-muted transition-colors group-hover:border-primary/30"
-            >
-              #{tag}
+          <p className="mt-1 border-l-2 border-accent pl-2.5 text-xs leading-relaxed text-foreground/90">
+            <span className="font-mono text-[10px] font-semibold uppercase tracking-wider text-accent">
+              Relevanz:{" "}
             </span>
-          ))}
-        </div>
+            {article.editorsNote}
+          </p>
+        )}
       </div>
 
-      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-border/70 pt-3">
+      <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-border pt-3 text-[11px]">
         <ComplianceBadges article={article} />
         <a
           href={article.sourceUrl}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center gap-1 text-xs font-semibold text-primary transition-transform group-hover:translate-x-0.5 hover:underline"
+          className="inline-flex items-center gap-1 font-mono font-medium text-muted transition-colors hover:text-cyan"
         >
-          {article.sourceName} <span className="text-[10px]">↗</span>
+          <span>{article.sourceName}</span>
+          <span aria-hidden>↗</span>
         </a>
       </div>
     </article>
   );
 }
-

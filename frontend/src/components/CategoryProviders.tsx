@@ -8,8 +8,8 @@ export function CategoryProviders({ domainSlugs }: { domainSlugs: string[] }) {
   if (domainSlugs.length === 0) return null;
 
   return (
-    <section className="mt-12 border-t border-border pt-10">
-      <h2 className="mb-1 text-xl font-semibold tracking-tight text-foreground">
+    <section className="mt-12 border-t-2 border-foreground pt-8">
+      <h2 className="font-serif-heading mb-1 text-2xl font-bold tracking-tight text-foreground">
         Passende Anbieter aus dem Verzeichnis
       </h2>
       <p className="mb-6 text-sm text-muted">
@@ -30,8 +30,7 @@ export function CategoryProviders({ domainSlugs }: { domainSlugs: string[] }) {
           return (
             <div key={slug}>
               <div className="mb-3 flex items-center justify-between gap-3">
-                <h3 className="flex items-center gap-2 text-sm font-semibold text-foreground">
-                  <span aria-hidden>{domain.emoji}</span>
+                <h3 className="font-serif-heading text-base font-bold text-foreground">
                   {domain.title}
                 </h3>
                 {domainProviders.length > PREVIEW_COUNT && (

@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "AIActEU: Applied Research Framework for EU AI Act Compliance, Regulatory Intelligence, and Agentic LLM Evaluation in SMEs and Advisory Practices"
+message: "If you use this software, taxonomy, or methodology in your research or work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Kahraman"
+    given-names: "Orhan"
+    affiliation: "IU International University of Applied Sciences (B.A. Business Administration - Taxation, 5th Semester)"
+    email: "orhan.kahraman@iu-study.org"
+repository-code: "https://github.com/OrhanHero/AIActEU"
+url: "https://aiacteu.de"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - EU AI Act
+  - Regulation (EU) 2024/1689
+  - AI Governance
+  - LLM Evaluation
+  - Agentic Workflows
+  - SME Compliance
+  - Tax Advisory
+  - Business Planning
+abstract: >-
+  AIActEU is an open-source research prototype and compliance framework investigating
+  the operationalization of the European Union Artificial Intelligence Act (Regulation
+  EU 2024/1689) and the methodical evaluation of prompting strategies, large language
+  models, and agentic workflows in knowledge-intensive business planning, controlling,
+  and tax/management advisory processes for SMEs.

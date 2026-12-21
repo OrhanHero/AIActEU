@@ -144,16 +144,14 @@ export default function AuditPage() {
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
       {/* Header Banner */}
       <div className="mb-10 text-center">
-        <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1 text-xs font-semibold text-blue-400 backdrop-blur-md">
+        <div className="inline-flex items-center gap-2 rounded-full border border-blue-500/30 bg-blue-500/10 px-4 py-1 text-xs font-semibold text-blue-400">
           <span>🇪🇺 EU AI ACT (REGULATION EU 2024/1689)</span>
           <span>·</span>
           <span>DEVELOPER AUDIT ENGINE</span>
         </div>
-        <h1 className="mt-4 font-serif-heading text-3xl font-black tracking-tight text-foreground sm:text-5xl">
-          Interaktiver KI-Compliance Playground
+        <h1 className="mt-4 font-serif-heading text-3xl font-black tracking-tight text-foreground sm:text-5xl">Interaktiver KI-Compliance Playground
         </h1>
-        <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">
-          Prüfe dein KI-System oder Open-Weight-Modell in Echtzeit gegen die Kriterien des EU AI Act: 
+        <p className="mx-auto mt-4 max-w-3xl text-sm leading-relaxed text-muted sm:text-base">Prüfe dein KI-System oder Open-Weight-Modell in Echtzeit gegen die Kriterien des EU AI Act: 
           Ermittle den verbindlichen Risiko-Tier (Annex III), erstelle konforme Software Bill of Materials (SBOM) 
           und integriere Prüfschritte nahtlos in deine CI/CD-Pipelines.
         </p>
@@ -161,7 +159,7 @@ export default function AuditPage() {
 
       {/* Mode Switcher Tabs */}
       <div className="mb-8 flex justify-center">
-        <div className="inline-flex rounded-xl border border-border/80 bg-surface/60 p-1.5 backdrop-blur-md">
+        <div className="inline-flex rounded-sm border border-border/80 bg-surface/60 p-1.5">
           <button
             onClick={() => setActiveTab("classifier")}
             className={`rounded-lg px-5 py-2 text-xs font-bold transition-all sm:text-sm ${
@@ -169,8 +167,7 @@ export default function AuditPage() {
                 ? "bg-primary text-primary-foreground shadow-md"
                 : "text-muted hover:text-foreground"
             }`}
-          >
-            ⚖️ Risiko-Klassifikator (Annex III)
+          >Risiko-Klassifikator (Annex III)
           </button>
           <button
             onClick={() => setActiveTab("sbom")}
@@ -179,8 +176,7 @@ export default function AuditPage() {
                 ? "bg-primary text-primary-foreground shadow-md"
                 : "text-muted hover:text-foreground"
             }`}
-          >
-            📦 Art. 53 GPAI & SBOM Generator
+          >Art. 53 GPAI & SBOM Generator
           </button>
           <button
             onClick={() => setActiveTab("cicd")}
@@ -189,8 +185,7 @@ export default function AuditPage() {
                 ? "bg-primary text-primary-foreground shadow-md"
                 : "text-muted hover:text-foreground"
             }`}
-          >
-            🤖 Codex CI/CD Bot Quickstart
+          >Codex CI/CD Bot Quickstart
           </button>
         </div>
       </div>
@@ -199,95 +194,87 @@ export default function AuditPage() {
       {activeTab === "classifier" && (
         <div className="grid gap-8 lg:grid-cols-12">
           {/* Left Column: Form Controls */}
-          <div className="glass-panel rounded-2xl p-6 lg:col-span-6">
+          <div className="rounded-sm border border-border bg-surface p-6 lg:col-span-6">
             <h2 className="mb-4 text-base font-bold text-foreground">1. System-Spezifikation eingeben</h2>
             
             <div className="space-y-4 text-sm">
               <div>
-                <label className="block text-xs font-semibold uppercase text-muted mb-1">
-                  Modell- / Systemname
+                <label className="block text-xs font-semibold uppercase text-muted mb-1">Modell- / Systemname
                 </label>
                 <input
-                  type="text"
-                  value={modelName}
+                  type="text"value={modelName}
                   onChange={(e) => setModelName(e.target.value)}
-                  className="w-full rounded-xl border border-border bg-background/50 px-3.5 py-2 text-foreground focus:border-primary focus:outline-none"
-                  placeholder="z. B. CustomerService-Assistant-v2"
+                  className="w-full rounded-sm border border-border bg-background/50 px-3.5 py-2 text-foreground focus:border-primary focus:outline-none"placeholder="z. B. CustomerService-Assistant-v2"
                 />
               </div>
 
               <div>
-                <label className="block text-xs font-semibold uppercase text-muted mb-1">
-                  Einsatz-Domäne (EU Annex III Relevanz)
+                <label className="block text-xs font-semibold uppercase text-muted mb-1">Einsatz-Domäne (EU Annex III Relevanz)
                 </label>
                 <select
                   value={domain}
                   onChange={(e) => setDomain(e.target.value)}
-                  className="w-full rounded-xl border border-border bg-surface px-3.5 py-2 text-foreground focus:border-primary focus:outline-none"
+                  className="w-full rounded-sm border border-border bg-surface px-3.5 py-2 text-foreground focus:border-primary focus:outline-none"
                 >
-                  <option value="recruitment_and_hr">👔 Personalwesen, Recruiting & HR-Screening (Annex III Punkt 4)</option>
-                  <option value="biometrics">👁️ Biometrische Identifikation & Kategorisierung (Annex III Punkt 1)</option>
-                  <option value="critical_infrastructure">⚡ Kritische Infrastrukturen (Energie, Wasser, Verkehr) (Annex III Punkt 2)</option>
-                  <option value="education_and_vocational_training">🎓 Bildung, Notengebung & Zulassung (Annex III Punkt 3)</option>
-                  <option value="law_enforcement">⚖️ Justiz & Strafverfolgung (Annex III Punkt 6)</option>
-                  <option value="healthcare">🏥 Medizintechnik & Diagnostik (MDR-Harmonisierung)</option>
-                  <option value="customer_service">💬 Kundenservice & dialogorientierte Chatbots</option>
-                  <option value="creative_and_gaming">🎨 Kreativ, Medien & Gaming (Minimal)</option>
-                  <option value="general">🌐 Allgemeine Informationsverarbeitung & RAG</option>
+                  <option value="recruitment_and_hr"> Personalwesen, Recruiting & HR-Screening (Annex III Punkt 4)</option>
+                  <option value="biometrics"> Biometrische Identifikation & Kategorisierung (Annex III Punkt 1)</option>
+                  <option value="critical_infrastructure"> Kritische Infrastrukturen (Energie, Wasser, Verkehr) (Annex III Punkt 2)</option>
+                  <option value="education_and_vocational_training"> Bildung, Notengebung & Zulassung (Annex III Punkt 3)</option>
+                  <option value="law_enforcement"> Justiz & Strafverfolgung (Annex III Punkt 6)</option>
+                  <option value="healthcare"> Medizintechnik & Diagnostik (MDR-Harmonisierung)</option>
+                  <option value="customer_service"> Kundenservice & dialogorientierte Chatbots</option>
+                  <option value="creative_and_gaming"> Kreativ, Medien & Gaming (Minimal)</option>
+                  <option value="general"> Allgemeine Informationsverarbeitung & RAG</option>
                 </select>
               </div>
 
               {/* Toggles */}
               <div className="space-y-3 pt-2">
-                <label className="flex items-center justify-between rounded-xl border border-border/60 bg-surface/40 p-3">
+                <label className="flex items-center justify-between rounded-sm border border-border/60 bg-surface/40 p-3">
                   <div>
                     <span className="font-semibold text-foreground">Autonome Entscheidungsfindung</span>
                     <p className="text-xs text-muted">Trifft das System Entscheidungen ohne zwingende manuelle Zwischenbestätigung?</p>
                   </div>
                   <input
-                    type="checkbox"
-                    checked={autonomousDecision}
+                    type="checkbox"checked={autonomousDecision}
                     onChange={(e) => setAutonomousDecision(e.target.checked)}
                     className="h-5 w-5 accent-primary"
                   />
                 </label>
 
-                <label className="flex items-center justify-between rounded-xl border border-border/60 bg-surface/40 p-3">
+                <label className="flex items-center justify-between rounded-sm border border-border/60 bg-surface/40 p-3">
                   <div>
                     <span className="font-semibold text-foreground">Biometrische Fernidentifikation</span>
                     <p className="text-xs text-muted">Erfassung von Gesichtszügen, Stimmmustern oder Verhaltensmerkmalen?</p>
                   </div>
                   <input
-                    type="checkbox"
-                    checked={biometricIdentification}
+                    type="checkbox"checked={biometricIdentification}
                     onChange={(e) => setBiometricIdentification(e.target.checked)}
                     className="h-5 w-5 accent-primary"
                   />
                 </label>
 
                 {biometricIdentification && (
-                  <label className="flex items-center justify-between rounded-xl border border-rose-500/30 bg-rose-950/20 p-3">
+                  <label className="flex items-center justify-between rounded-sm border border-rose-500/30 bg-rose-950/20 p-3">
                     <div>
                       <span className="font-semibold text-rose-300">Öffentlich zugänglicher Raum</span>
                       <p className="text-xs text-rose-200/70">Wird das System im öffentlichen Raum eingesetzt (Gefahr Art. 5 Verbot)?</p>
                     </div>
                     <input
-                      type="checkbox"
-                      checked={publicSpaceDeployment}
+                      type="checkbox"checked={publicSpaceDeployment}
                       onChange={(e) => setPublicSpaceDeployment(e.target.checked)}
                       className="h-5 w-5 accent-rose-500"
                     />
                   </label>
                 )}
 
-                <label className="flex items-center justify-between rounded-xl border border-border/60 bg-surface/40 p-3">
+                <label className="flex items-center justify-between rounded-sm border border-border/60 bg-surface/40 p-3">
                   <div>
                     <span className="font-semibold text-foreground">Generative KI (Text, Audio, Bild)</span>
                     <p className="text-xs text-muted">Erzeugt synthetische Inhalte, die unter Art. 50 fallen?</p>
                   </div>
                   <input
-                    type="checkbox"
-                    checked={generativeAI}
+                    type="checkbox"checked={generativeAI}
                     onChange={(e) => setGenerativeAI(e.target.checked)}
                     className="h-5 w-5 accent-primary"
                   />
@@ -297,7 +284,7 @@ export default function AuditPage() {
           </div>
 
           {/* Right Column: Live Audit Result */}
-          <div className="glass-panel rounded-2xl p-6 lg:col-span-6 flex flex-col justify-between">
+          <div className="rounded-sm border border-border bg-surface p-6 lg:col-span-6 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between">
                 <h2 className="text-base font-bold text-foreground">2. Regulatorische Bewertung</h2>
@@ -305,7 +292,7 @@ export default function AuditPage() {
               </div>
 
               {/* Risk Badge Card */}
-              <div className={`mt-4 rounded-2xl border p-5 ${
+              <div className={`mt-4 rounded-sm border p-5 ${
                 riskColor === "rose"
                   ? "border-rose-500/50 bg-rose-950/30"
                   : riskColor === "amber"
@@ -336,12 +323,11 @@ export default function AuditPage() {
 
               {/* Mandatory Checklist */}
               <div className="mt-6">
-                <h3 className="text-xs font-semibold uppercase tracking-wider text-muted">
-                  Verbindliche Rechtsvorschriften & Artikel:
+                <h3 className="text-xs font-semibold uppercase tracking-wider text-muted">Verbindliche Rechtsvorschriften & Artikel:
                 </h3>
                 <div className="mt-3 space-y-2">
                   {mandatoryArticles.map((item, idx) => (
-                    <div key={idx} className="rounded-xl border border-border/60 bg-surface/50 p-3">
+                    <div key={idx} className="rounded-sm border border-border/60 bg-surface/50 p-3">
                       <div className="flex items-center justify-between">
                         <span className="font-mono text-xs font-bold text-primary">{item.article}</span>
                         <span className="text-[11px] font-semibold text-foreground">{item.title}</span>
@@ -358,9 +344,8 @@ export default function AuditPage() {
               <span className="text-xs text-muted">Prüfung: EU AI Act Konformitäts-Check</span>
               <button
                 onClick={handleDownloadReport}
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-lg transition-all hover:scale-105 hover:bg-primary/90"
-              >
-                📥 Audit-Report (JSON) herunterladen
+                className="inline-flex items-center gap-2 rounded-sm bg-primary px-4 py-2 text-xs font-bold text-primary-foreground transition-all hover:bg-primary/90"
+              >Audit-Report (JSON) herunterladen
               </button>
             </div>
           </div>
@@ -371,42 +356,36 @@ export default function AuditPage() {
       {activeTab === "sbom" && (
         <div className="grid gap-8 lg:grid-cols-12">
           {/* SBOM Metadata */}
-          <div className="glass-panel rounded-2xl p-6 lg:col-span-5 space-y-4">
+          <div className="rounded-sm border border-border bg-surface p-6 lg:col-span-5 space-y-4">
             <h2 className="text-base font-bold text-foreground">General-Purpose AI (GPAI) Spezifikation</h2>
             
             <div>
               <label className="block text-xs font-semibold uppercase text-muted mb-1">Modell-Architektur</label>
               <input
-                type="text"
-                value={modelArchitecture}
+                type="text"value={modelArchitecture}
                 onChange={(e) => setModelArchitecture(e.target.value)}
-                className="w-full rounded-xl border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"
+                className="w-full rounded-sm border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"
               />
             </div>
 
             <div>
-              <label className="block text-xs font-semibold uppercase text-muted mb-1">
-                Trainings-Compute (FLOPs)
+              <label className="block text-xs font-semibold uppercase text-muted mb-1">Trainings-Compute (FLOPs)
               </label>
               <input
-                type="text"
-                value={totalFlops}
+                type="text"value={totalFlops}
                 onChange={(e) => setTotalFlops(e.target.value)}
-                className="w-full rounded-xl border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"
-                placeholder="z. B. 1.5e25"
+                className="w-full rounded-sm border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"placeholder="z. B. 1.5e25"
               />
-              <span className="mt-1 block text-[11px] text-muted">
-                Schwellenwert für systemisches Risiko (Art. 51): ≥ 10²⁵ FLOPs
+              <span className="mt-1 block text-[11px] text-muted">Schwellenwert für systemisches Risiko (Art. 51): ≥ 10²⁵ FLOPs
               </span>
             </div>
 
             <div>
               <label className="block text-xs font-semibold uppercase text-muted mb-1">Energieverbrauch (kWh)</label>
               <input
-                type="number"
-                value={energyKwh}
+                type="number"value={energyKwh}
                 onChange={(e) => setEnergyKwh(Number(e.target.value))}
-                className="w-full rounded-xl border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"
+                className="w-full rounded-sm border border-border bg-background/50 px-3.5 py-2 text-foreground text-sm"
               />
             </div>
 
@@ -415,26 +394,24 @@ export default function AuditPage() {
               <h3 className="text-xs font-bold uppercase text-foreground mb-2">Datensatz zur Lineage hinzufügen</h3>
               <div className="space-y-2">
                 <input
-                  type="text"
-                  placeholder="Datensatz-Name..."
-                  value={newDatasetName}
+                  type="text"placeholder="Datensatz-Name..."value={newDatasetName}
                   onChange={(e) => setNewDatasetName(e.target.value)}
-                  className="w-full rounded-xl border border-border bg-background/50 px-3 py-1.5 text-xs text-foreground"
+                  className="w-full rounded-sm border border-border bg-background/50 px-3 py-1.5 text-xs text-foreground"
                 />
                 <div className="flex gap-2">
                   <select
                     value={newDatasetCategory}
                     onChange={(e) => setNewDatasetCategory(e.target.value as "Web" | "Books" | "Code" | "Media")}
-                    className="w-1/2 rounded-xl border border-border bg-surface px-3 py-1.5 text-xs text-foreground"
+                    className="w-1/2 rounded-sm border border-border bg-surface px-3 py-1.5 text-xs text-foreground"
                   >
-                    <option value="Web">🌐 Web-Daten</option>
-                    <option value="Books">📚 Bücher</option>
-                    <option value="Code">💻 Code</option>
-                    <option value="Media">🖼️ Medien</option>
+                    <option value="Web"> Web-Daten</option>
+                    <option value="Books"> Bücher</option>
+                    <option value="Code"> Code</option>
+                    <option value="Media"> Medien</option>
                   </select>
                   <button
                     onClick={handleAddDataset}
-                    className="w-1/2 rounded-xl border border-primary bg-primary/10 px-3 py-1.5 text-xs font-bold text-primary hover:bg-primary/20"
+                    className="w-1/2 rounded-sm border border-primary bg-primary/10 px-3 py-1.5 text-xs font-bold text-primary hover:bg-primary/20"
                   >
                     + Hinzufügen
                   </button>
@@ -444,12 +421,11 @@ export default function AuditPage() {
           </div>
 
           {/* Generated SBOM Preview */}
-          <div className="glass-panel rounded-2xl p-6 lg:col-span-7 flex flex-col justify-between">
+          <div className="rounded-sm border border-border bg-surface p-6 lg:col-span-7 flex flex-col justify-between">
             <div>
               <div className="flex items-center justify-between mb-4">
                 <h2 className="text-base font-bold text-foreground">KI Software Bill of Materials (Art. 53 Konform)</h2>
-                <span className="rounded-full border border-emerald-500/30 bg-emerald-950/30 px-2.5 py-0.5 font-mono text-[10px] font-bold text-emerald-400">
-                  EU AI Act SBOM v1.0
+                <span className="rounded-full border border-emerald-500/30 bg-emerald-950/30 px-2.5 py-0.5 font-mono text-[10px] font-bold text-emerald-400">EU AI Act SBOM v1.0
                 </span>
               </div>
 
@@ -470,7 +446,7 @@ export default function AuditPage() {
                         <td className="py-2.5 font-semibold text-foreground">{d.name}</td>
                         <td className="py-2.5 text-muted">{d.category}</td>
                         <td className="py-2.5 text-muted">{d.license}</td>
-                        <td className="py-2.5 text-emerald-400">✓ Verifiziert</td>
+                        <td className="py-2.5 text-emerald-400"> Verifiziert</td>
                       </tr>
                     ))}
                   </tbody>
@@ -478,7 +454,7 @@ export default function AuditPage() {
               </div>
 
               {/* JSON Snippet */}
-              <div className="mt-4 rounded-xl border border-border/80 bg-slate-950 p-3 font-mono text-[11px] text-emerald-400 overflow-x-auto max-h-48">
+              <div className="mt-4 rounded-sm border border-border/80 bg-background p-3 font-mono text-[11px] text-emerald-400 overflow-x-auto max-h-48">
                 <pre>{JSON.stringify({ datasetCount: datasets.length, lineage: datasets }, null, 2)}</pre>
               </div>
             </div>
@@ -486,9 +462,8 @@ export default function AuditPage() {
             <div className="mt-4 pt-4 border-t border-border/60 flex justify-end">
               <button
                 onClick={handleDownloadReport}
-                className="inline-flex items-center gap-2 rounded-xl bg-primary px-4 py-2 text-xs font-bold text-primary-foreground shadow-lg transition-all hover:scale-105 hover:bg-primary/90"
-              >
-                📥 Vollständiges SBOM-Manifest (.json) exportieren
+                className="inline-flex items-center gap-2 rounded-sm bg-primary px-4 py-2 text-xs font-bold text-primary-foreground transition-all hover:bg-primary/90"
+              >Vollständiges SBOM-Manifest (.json) exportieren
               </button>
             </div>
           </div>
@@ -497,28 +472,22 @@ export default function AuditPage() {
 
       {/* TAB 3: CI/CD BOT QUICKSTART */}
       {activeTab === "cicd" && (
-        <div className="glass-panel rounded-2xl p-6 lg:p-8">
+        <div className="rounded-sm border border-border bg-surface p-6 lg:p-8">
           <div className="max-w-3xl">
-            <h2 className="text-xl font-bold text-foreground">
-              Automatisierter PR-Compliance Audit in GitHub Actions
+            <h2 className="text-xl font-bold text-foreground">Automatisierter PR-Compliance Audit in GitHub Actions
             </h2>
-            <p className="mt-2 text-sm text-muted">
-              Integriere die Prüfung direkt in dein Repository. Bei jedem Pull Request analysiert der Codex-Audit-Workflow 
+            <p className="mt-2 text-sm text-muted">Integriere die Prüfung direkt in dein Repository. Bei jedem Pull Request analysiert der Codex-Audit-Workflow 
               automatisch Modell-Spezifikationen und warnt vor Verstößen gegen den EU AI Act.
             </p>
 
-            <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-primary">
-              1. Installation via Python & CLI
+            <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-primary">1. Installation via Python & CLI
             </h3>
-            <div className="mt-2 rounded-xl border border-border/80 bg-slate-950 p-3 font-mono text-xs text-blue-300">
-              pip install aiact<br />
-              aiact-check --config model-spec.json --output report.json
+            <div className="mt-2 rounded-sm border border-border/80 bg-background p-3 font-mono text-xs text-blue-300">pip install aiact<br />aiact-check --config model-spec.json --output report.json
             </div>
 
-            <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-primary">
-              2. GitHub Actions Workflow (.github/workflows/codex-audit.yml)
+            <h3 className="mt-6 text-xs font-semibold uppercase tracking-wider text-primary">2. GitHub Actions Workflow (.github/workflows/codex-audit.yml)
             </h3>
-            <div className="mt-2 rounded-xl border border-border/80 bg-slate-950 p-3 font-mono text-xs text-amber-300 overflow-x-auto">
+            <div className="mt-2 rounded-sm border border-border/80 bg-background p-3 font-mono text-xs text-amber-300 overflow-x-auto">
               <pre>{`name: EU AI Act Codex Audit
 on: [pull_request]
 
@@ -536,18 +505,12 @@ jobs:
 
             <div className="mt-6 flex items-center gap-3">
               <Link
-                href="https://github.com/OrhanHero/AIActEU"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-xl bg-foreground px-4 py-2 text-xs font-bold text-background shadow-lg transition-all hover:scale-105"
-              >
-                GitHub Repository ansehen ↗
+                href="https://github.com/OrhanHero/AIActEU"target="_blank"rel="noopener noreferrer"className="inline-flex items-center gap-1.5 rounded-sm bg-foreground px-4 py-2 text-xs font-bold text-background transition-all"
+              >GitHub Repository ansehen ↗
               </Link>
               <Link
-                href="/compliance"
-                className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-surface px-4 py-2 text-xs font-bold text-foreground transition-all hover:bg-surface-hover"
-              >
-                EU AI Act Leitfaden lesen →
+                href="/compliance"className="inline-flex items-center gap-1.5 rounded-sm border border-border bg-surface px-4 py-2 text-xs font-bold text-foreground transition-all hover:bg-surface-hover"
+              >EU AI Act Leitfaden lesen →
               </Link>
             </div>
           </div>

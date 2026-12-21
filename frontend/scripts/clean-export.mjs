@@ -47,11 +47,16 @@ const after = await countFiles(OUT_DIR);
 console.log(`clean-export: ${before} → ${after} Dateien in out/ (Prefetch-.txt entfernt)`);
 
 // Automatischer Sync in das lokale Benutzer-Syncverzeichnis, falls vorhanden
-const SYNC_DIR = "C:/Users/Hero/Documents/AIActEU";
+const SYNC_DIR = "D:/Documents/AIActEU";
 try {
   const { cp, access, constants } = await import("node:fs/promises");
   await access(SYNC_DIR, constants.F_OK);
   // Alte Dateien im Sync-Ordner bereinigen und aktuellen Stand spiegeln
+  const existing = await readdir(SYNC_DIR, { withFileTypes: true });
+  for (const entry of existing) {
+    if (entry.name.startsWith(".")) continue;
+    await rm(join(SYNC_DIR, entry.name), { recursive: true, force: true });
+  }
   await cp(OUT_DIR, SYNC_DIR, { recursive: true, force: true });
   console.log(`sync: Stand erfolgreich nach ${SYNC_DIR} gespiegelt.`);
 } catch {

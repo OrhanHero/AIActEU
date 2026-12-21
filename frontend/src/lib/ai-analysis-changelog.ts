@@ -1,4 +1,4 @@
-// Artificial Analysis Changelog – kuratierte Einträge (Stand: 17. Sept. 2026)
+// Artificial Analysis Changelog – kuratierte Einträge (Stand: 30. Okt. 2026)
 // Quelle: https://artificialanalysis.ai/de/changelog
 // Diese Daten werden manuell aktualisiert; die primäre Quelle ist immer AA selbst.
 
@@ -13,6 +13,70 @@ export interface ChangelogEntry {
 }
 
 export const aaChangelog: ChangelogEntry[] = [
+  // 29. Okt. 2026
+  {
+    date: "2026-10-29",
+    dateLabel: "29. Okt. 2026",
+    type: "benchmark",
+    title: "Announcing Artificial Analysis Intelligence Index v5.0",
+    description: "Neue Benchmark-Generation mit 60 % nicht öffentlichen Testaufgaben (Private Holdout) gegen Benchmark-Gaming sowie erweiterten Agenten- und Cybersecurity-Tests.",
+    url: "https://artificialanalysis.ai/de/changelog",
+  },
+  {
+    date: "2026-10-29",
+    dateLabel: "29. Okt. 2026",
+    type: "model",
+    title: "Mistral Large 4 („Le Chonk“) Open-Weight",
+    intelligenceIndex: 62,
+    description: "Mistral veröffentlicht die Modellgewichte seines Billionen-Parameter-Flaggschiffs auf Hugging Face mit stark verbesserter Coding- und Cybersecurity-Leistung.",
+    url: "https://huggingface.co/blog/mistral-large4",
+  },
+  {
+    date: "2026-10-28",
+    dateLabel: "28. Okt. 2026",
+    type: "model",
+    title: "Gemini 4 Carbon (Frontier Preview)",
+    intelligenceIndex: 67,
+    description: "Google DeepMind stellt Gemini 4 Carbon als leistungsstärkere Frontier-Stufe oberhalb von Gemini 4 Argon vor.",
+    url: "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+  },
+  {
+    date: "2026-10-27",
+    dateLabel: "27. Okt. 2026",
+    type: "model",
+    title: "GPT-6.1 Terra & Kimi K3.1 Pro",
+    intelligenceIndex: 65,
+    description: "Neue Reasoning- und Agenten-Checkpoints von OpenAI und Moonshot AI erreichen Spitzenwerte im AA Coding Agent Index.",
+    url: "https://artificialanalysis.ai/de/leaderboards/models",
+  },
+  {
+    date: "2026-10-15",
+    dateLabel: "15. Okt. 2026",
+    type: "model",
+    title: "Meta Muse Spark Open (1M Context)",
+    intelligenceIndex: 59,
+    description: "Metas Open-Weight-Modell für agentisches Coding startet mit 1-Million-Token-Kontextfenster auf Together AI und Serverless-Endpunkten.",
+    url: "https://www.together.ai/blog/meta-muse-spark-open",
+  },
+  {
+    date: "2026-10-13",
+    dateLabel: "13. Okt. 2026",
+    type: "article",
+    title: "Gemini 4 Argon & Meta Muse Wonder im Benchmark-Vergleich",
+    intelligenceIndex: 65,
+    description: "Unabhängige Analyse von Google DeepMinds Gemini 4 Argon (inkl. Robotics & Cyber-Fokus) und Metas neuem kommerziellen Flaggschiff Muse Wonder.",
+    url: "https://deepmind.google/blog/introducing-gemini-4-argon/",
+  },
+  {
+    date: "2026-10-08",
+    dateLabel: "8. Okt. 2026",
+    type: "model",
+    title: "Claude Haiku 5.5",
+    intelligenceIndex: 54,
+    description: "Anthropic senkt die API-Preise mit Claude Haiku 5.5 um bis zu 90 % bei drastisch gesteigerter Geschwindigkeit an der Pareto-Frontier.",
+    url: "https://artificialanalysis.ai/de/leaderboards/models",
+  },
+
   // 16. Sept. 2026
   {
     date: "2026-09-16",

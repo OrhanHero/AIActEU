@@ -1,32 +1,28 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans, Newsreader, Geist_Mono } from "next/font/google";
+import { Inter, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { BackToTopButton } from "@/components/BackToTopButton";
 import { siteUrl } from "@/lib/site";
+import { LanguageProvider } from "@/context/LanguageContext";
 
-const plusJakartaSans = Plus_Jakarta_Sans({
+const inter = Inter({
   variable: "--font-sans",
   subsets: ["latin"],
   display: "swap",
 });
 
-const newsreader = Newsreader({
-  variable: "--font-serif",
+const ibmPlexMono = IBM_Plex_Mono({
+  variable: "--font-mono",
   subsets: ["latin"],
-  style: ["normal", "italic"],
+  weight: ["400", "500", "600", "700"],
   display: "swap",
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const title = "AIActEU – KI News, Hardware & Compliance";
+const title = "AIActEU – European AI Intelligence & Governance";
 const description =
-  "Zentrale, kuratierte Nachrichten- und Wissensplattform für den deutschsprachigen KI-Sektor – von Hardware & Silicon über Modelle und RAG bis EU-Verhaltenskodex-konformer Compliance-Kennzeichnung.";
+  "Europäische Informations- und Compliance-Plattform für künstliche Intelligenz, EU AI Act (EU 2024/1689), Forschung und Benchmarks.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -36,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "de_DE",
-    siteName: "AIActEU KI News Hub",
+    siteName: "AIActEU · European AI Intelligence",
     title,
     description,
   },
@@ -48,8 +44,6 @@ export const metadata: Metadata = {
   },
 };
 
-import { LanguageProvider } from "@/context/LanguageContext";
-
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -58,14 +52,14 @@ export default function RootLayout({
   return (
     <html
       lang="de"
-      className={`${plusJakartaSans.variable} ${newsreader.variable} ${geistMono.variable} h-full antialiased`}
+      className={`${inter.variable} ${ibmPlexMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
       <head>
         <script
-          // Vermeidet Flash of Wrong Theme: Theme-Präferenz vor Hydration setzen.
+          // Primärer Designmodus: Dark Mode (Midnight Navy), sofern Nutzer nicht explizit Light gewählt hat.
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light"){document.documentElement.setAttribute("data-theme",t);}}catch(e){}`,
+            __html: `try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}`,
           }}
         />
       </head>

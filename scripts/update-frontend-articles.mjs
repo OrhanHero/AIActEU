@@ -100,7 +100,7 @@ function cleanTitle(title) {
   // Kuratierte Hauptstories zuerst aufbauen: ihre Slugs und URLs blockieren
   // anschliessend die RSS-Duplikate, damit derselbe Artikel nicht zweimal
   // erscheint - einmal redaktionell aufbereitet, einmal als roher Feed-Text.
-  const featuredArticles = featuredRaw.map((entry) => {
+  const featuredArticles = featuredRaw.map((entry, index) => {
     const slug = entry.slug || "featured-" + Math.random().toString(36).substring(2, 8);
     seenSlugs.add(slug);
     return {
@@ -112,8 +112,8 @@ function cleanTitle(title) {
       sourceName: entry.sourceName || "KI Redaktion",
       aiGenerated: entry.aiGenerated ?? false,
       humanReviewed: entry.humanReviewed ?? true,
-      breaking: true,
-      editorsPick: true,
+      breaking: index < 3,
+      editorsPick: index < 4,
     };
   });
   const featuredUrls = new Set(featuredArticles.map((a) => normalizeUrl(a.sourceUrl)));
@@ -174,9 +174,17 @@ function cleanTitle(title) {
     if (i < autoBreakingCount) {
       processedArticles[i].breaking = true;
     }
-    if (i === 1 || i === 5 || i === 12) {
-      processedArticles[i].editorsPick = true;
-      processedArticles[i].editorsNote = "Sehr relevante Entwicklung für das KI-Ökosystem – direkte Leseempfehlung.";
+  }
+
+  // Redaktionsempfehlungen fuer verarbeitete Meldungen (Ausschluss von Wahl-/Parteipolitik-Themen)
+  const isExcludedFromPicks = (title) => /wahl|election|vote|zwischenwahl|wahlkampf/i.test(title);
+  let picksAssigned = 0;
+  for (let i = 0; i < processedArticles.length && picksAssigned < 2; i++) {
+    const article = processedArticles[i];
+    if (!isExcludedFromPicks(article.title) && (article.sourceName.includes("Heise") || article.sourceName.includes("Golem") || article.sourceName.includes("EU Digital"))) {
+      article.editorsPick = true;
+      article.editorsNote = "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung.";
+      picksAssigned++;
     }
   }
 

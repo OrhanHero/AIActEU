@@ -1,62 +1,104 @@
-# AIActEU
+# AIActEU — European AI Intelligence & EU AI Act Compliance Research Framework
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![CI Pipeline](https://github.com/OrhanHero/AIActEU/actions/workflows/ci.yml/badge.svg)](https://github.com/OrhanHero/AIActEU/actions/workflows/ci.yml)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![EU AI Act Compliance](https://img.shields.io/badge/Focus-EU%20AI%20Act%20Governance-purple.svg)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+[![EU AI Act](https://img.shields.io/badge/Regulation-EU%202024%2F1689-1d4ed8.svg)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
+[![Live Platform](https://img.shields.io/badge/Platform-aiacteu.de-0ea5e9.svg)](https://aiacteu.de)
 
-An open-source developer toolkit and compliance framework designed to parse, classify, and audit artificial intelligence systems according to the **European Union Artificial Intelligence Act (Regulation EU 2024/1689)**.
+An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
----
-
-## 📌 Mission
-
-The EU AI Act introduces strict horizontal risk tiers (Prohibited, High-Risk, Transparency/Limited, Minimal) and rigorous documentation duties. **AIActEU** provides an accessible, developer-first toolchain to:
-* Automatically evaluate system specifications against prohibited and high-risk definitions (Annex III).
-* Structure mandatory technical documentation and post-market monitoring pipelines.
-* Provide clean, versioned APIs and CLI tools for automated CI/CD compliance validation.
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md) · **Citation Metadata**: [`CITATION.cff`](CITATION.cff) · **Governance**: [`COMPLIANCE.md`](COMPLIANCE.md) · [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md)
 
 ---
 
-## 🚀 Key Features
+## Research Focus & Methodology
 
-* **Risk Tier Assessment Engine**: Rule-based and semantic validation to determine obligations under Title II, III, and IV.
-* **Structured Regulatory Taxonomy**: Up-to-date parsing of EU regulatory articles, recital references, and harmonized standards.
-* **Automated Audit Reports**: Generation of machine-readable (JSON/YAML) and human-readable (Markdown/HTML) compliance declarations.
-* **DevOps & CI/CD Ready**: Plug validation checks directly into automated build steps to prevent deploying non-compliant AI pipelines.
+### English Overview
+
+**AIActEU** serves as an applied research artifact at the intersection of **Business Administration (Taxation, Controlling & Corporate Planning)**, **Digital Business Models**, and **AI Governance**. The project investigates how regulatory mandates under Regulation (EU) 2024/1689 can be translated into transparent, auditable, and economically viable workflows for SMEs and professional advisory firms:
+
+1. **Knowledge-Intensive Analysis, Compliance & Planning Processes in SMEs and Advisory Practices**
+   - Examines how AI-assisted workflows support recurring analysis, corporate planning, controlling, and regulatory review tasks in SMEs as well as tax and management consulting firms (*Steuer- und Unternehmensberatungen*).
+   - Investigates human-in-the-loop oversight patterns (Art. 14 EU AI Act) required when deploying LLMs in high-accountability business domains.
+
+2. **Systematic Assessment of Regulatory (EU AI Act) & Business Requirements for SMEs**
+   - Maps horizontal risk tiers (Title II Prohibited AI, Annex III High-Risk Systems, Art. 50 Transparency Obligations, Art. 51–55 GPAI Duties, and Art. 111 Transition Deadlines) to operational software and documentation artifacts.
+   - Evaluates compliance overhead, role-specific obligations (*Provider* vs. *Deployer*), and documentation schemas (Annex IV technical documentation, AI-SBOM / dataset lineage) from an SME feasibility perspective.
+
+3. **Methodical Evaluation & Benchmarking of Prompting Strategies, LLMs & Agentic Workflows**
+   - Establishes structured criteria for evaluating LLMs, prompting patterns, and multi-step agentic pipelines along four core dimensions:
+     - **Auditability & Traceability (*Nachvollziehbarkeit*)**: Explicit separation of primary sources, automated extraction, and human verification.
+     - **Factual Precision (*Präzision*)**: Tracking frontier and open-weight model capabilities, latency, and cost efficiency via independent benchmarks.
+     - **Source Integrity (*Quellenintegrität*)**: Strict linkage to verifiable primary sources (official EU publications, research preprints, vendor disclosures) without unverified claims.
+     - **Regulatory Conformity (*Rechtskonformität*)**: Explicit labeling of AI-assisted outputs under Art. 50 EU AI Act and clear separation between informational source status and formal legal conformity assessments.
+
+### Deutsche Zusammenfassung (Forschungsfokus)
+
+**AIActEU** verbindet betriebswirtschaftliche Fragestellungen (Steuerberatung, Unternehmensplanung/Controlling, digitale Geschäftsmodelle) mit der praxisnahen Umsetzung und Evaluierung der europäischen KI-Verordnung (**EU AI Act, Verordnung (EU) 2024/1689**):
+
+* **Wissensintensive Prozesse in KMU & Kanzleien**: Untersuchung KI-gestützter Analyse-, Compliance- und Planungsprozesse in Unternehmen sowie Steuer- und Unternehmensberatungen unter Wahrung menschlicher Aufsicht (Art. 14).
+* **Regulatorische & betriebswirtschaftliche Systematisierung**: Strukturierte Aufbereitung von Risikoklassen, Anbieter- und Betreiberpflichten (Art. 5, 9–15, 26–27, 50, 51–55, 111) sowie Dokumentationsanforderungen für KMU.
+* **Methodische Evaluierung von LLMs & agentischen Workflows**: Systematische Bewertung von Prompting-Strategien, Sprachmodellen und agentischen Pipelines hinsichtlich Nachvollziehbarkeit, Präzision, Quellenintegrität und Rechtskonformität.
 
 ---
 
-## 🛠️ Quick Start
+## Repository Architecture
+
+The repository combines a Python compliance toolkit, a primary-source ingestion pipeline, and a static-exported Next.js research and intelligence portal:
+
+| Directory / File | Role & Scope |
+|---|---|
+| `aiact/` | Python compliance engine (`RiskClassifier`, `GPAIEvaluator`, `SBOMGenerator`, CLI `aiact-check`) for rule-based EU AI Act risk tiering and AI-SBOM generation. |
+| `tests/` | Automated unit tests (`pytest`) validating risk classification logic and SBOM generation (`test_compliance.py`, `test_sbom.py`). |
+| `frontend/` | Next.js web platform powering [aiacteu.de](https://aiacteu.de): Intelligence Dashboard, Interactive EU AI Act Compliance Center (`/compliance`), Annex III Self-Audit Playground (`/audit`), Model Transparency Register (`/verzeichnis`), and Benchmark Matrix (`/ki-analyse`). |
+| `scripts/` | Automated feed verification (`verify-sources.mjs`), primary-source ingestion (`ingest.mjs`), and frontend dataset synchronization (`update-frontend-articles.mjs`). |
+| `data/` | Structured JSON registries for verified primary sources (`sources.json`), editorial lead dossiers (`featured.json`), benchmarks (`benchmarks.json`), research publications (`publications.json`), and tooling (`tools-directory.json`). |
+| `docs/` & Root `.md` | Architecture ([`ARCHITECTURE.md`](ARCHITECTURE.md)), compliance methodology ([`COMPLIANCE.md`](COMPLIANCE.md)), editorial verification policy ([`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md)), and project roadmap ([`PROJEKTPLAN.md`](PROJEKTPLAN.md)). |
+
+---
+
+## Key Capabilities
+
+* **Risk Tier Assessment Engine (`aiact`)**: Evaluates AI system profiles against Regulation (EU) 2024/1689 risk tiers (Title II, Annex III, Art. 50) and outputs applicable statutory obligations.
+* **GPAI & AI-SBOM Generator**: Structures Article 53 training data provenance summaries and machine-readable JSON audit reports.
+* **Interactive Compliance Center & Self-Audit UI**: Role-filtered obligation matrix (*Provider* vs. *Deployer*), regulatory timeline monitor, and browser-based Annex III risk classifier.
+* **Verified Primary-Source Intelligence Pipeline**: Continuous monitoring of European regulatory bodies, research feeds, and technical disclosures with explicit source-trust badges (*Primärquelle*, *Verifiziert*, *KI-Analyse*).
+
+---
+
+## Quick Start
 
 ### Prerequisites
-* Python >= 3.11
-* `git`
+* Python >= 3.11 (for the `aiact` compliance package & test suite)
+* Node.js >= 20 (for the `scripts/` ingestion pipeline and `frontend/` Next.js app)
 
-### Installation
+### 1. Python Compliance Toolkit (`aiact`)
+
 ```bash
 git clone https://github.com/OrhanHero/AIActEU.git
 cd AIActEU
 python -m venv .venv
 source .venv/bin/activate  # On Windows: .venv\Scripts\activate
-pip install -e .
+pip install -e ".[dev]"
 ```
 
-### Basic Usage
+Run the CLI audit check, GPAI evaluation, or AI-SBOM generator:
 
-#### 1. Validate System Configuration via CLI
 ```bash
-aiact-check --config ./examples/sample-model-config.json --output report.json
+aiact-check --output report.json
+aiact-check --evaluate-gpai --output gpai-report.json
+aiact-check --generate-sbom --output sbom.json
 ```
 
-#### 2. Python API Integration
+Use the Python API directly:
+
 ```python
 from aiact import RiskClassifier, ModelProfile
 
 profile = ModelProfile(
     domain="recruitment_and_hr",
     autonomous_decision_making=True,
-    biometric_identification=False
+    biometric_identification=False,
 )
 
 classifier = RiskClassifier()
@@ -66,31 +108,68 @@ print(f"Assigned Risk Tier: {assessment.risk_tier}")
 print(f"Applicable Articles: {assessment.mandatory_articles}")
 ```
 
----
+Run the test suite:
 
-## 🗺️ Roadmap
+```bash
+pytest
+```
 
-- [x] Initial taxonomy mapping for Regulation (EU) 2024/1689
-- [x] Annex III High-Risk heuristic engine
-- [x] General-Purpose AI (GPAI) model duty checklist (Article 53)
-- [x] Automated SBOM (Software Bill of Materials) & dataset lineage generator
-- [ ] Direct integration with LLM-evaluation pipelines
+### 2. Web Platform & Ingestion Pipeline (`frontend/` & `scripts/`)
 
+```bash
+node scripts/verify-sources.mjs
+node scripts/ingest.mjs
+node scripts/update-frontend-articles.mjs
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) and [Code of Conduct](CODE_OF_CONDUCT.md) before opening pull requests.
-
----
-
-## 🔒 Security
-
-For responsible vulnerability disclosure, see [SECURITY.md](SECURITY.md).
+cd frontend
+npm install
+npm run build
+```
 
 ---
 
-## 📄 License
+## Research & Engineering Roadmap
 
-Distributed under the **MIT License**. See [LICENSE](LICENSE) for full details.
+- [x] Initial regulatory taxonomy mapping for Regulation (EU) 2024/1689
+- [x] Annex III High-Risk classification engine (`aiact`) & interactive `/audit` web playground
+- [x] General-Purpose AI (GPAI) Article 53 transparency register & AI-SBOM generator
+- [x] Automated primary-source verification & Art. 50 transparency labeling pipeline (`aiacteu.de`)
+- [x] Role-based EU AI Act Compliance Center (*Provider* vs. *Deployer*) & statutory deadline monitor
+- [ ] Structured evaluation harness for comparing prompting strategies and agentic workflows on SME & tax-advisory compliance tasks
+- [ ] Empirical benchmark dataset for traceability, citation accuracy, and hallucination rates across frontier and open-weight LLMs
+- [ ] Standardized SME/advisory compliance templates (Annex IV technical documentation & Art. 27 FRIA checklists)
+
+---
+
+## Academic Context & Author
+
+* **Author & Maintainer**: Orhan Kahraman
+* **Role**: Undergraduate Student (B.A. Business Administration – Specialization: Taxation / *Steuerberatung*, 5th Semester) & Open-Source Developer
+* **Academic Affiliation**: IU International University of Applied Sciences (*IU Internationale Hochschule*)
+* **Research Field**: Business Administration (Taxation / *Steuerberatung*), Corporate Planning & Controlling (*Unternehmensplanung & Controlling*), Digital Business Models (*Digitale Geschäftsmodelle*), and EU AI Act & AI Regulation
+* **Academic Contact**: [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) · **Project Contact**: [info@aiacteu.de](mailto:info@aiacteu.de)
+
+---
+
+## How to Cite
+
+If you reference this repository, its regulatory taxonomy, or its evaluation methodology in academic or applied work, please use the metadata provided in [`CITATION.cff`](CITATION.cff) or the following BibTeX entry:
+
+```bibtex
+@software{kahraman2026aiacteu,
+  author       = {Kahraman, Orhan},
+  title        = {{AIActEU: Applied Research Framework for EU AI Act Compliance, Regulatory Intelligence, and Agentic LLM Evaluation in SMEs and Advisory Practices}},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {https://github.com/OrhanHero/AIActEU},
+  license      = {MIT}
+}
+```
+
+---
+
+## Contributing, Security & License
+
+* **Contributing**: See [CONTRIBUTING.md](CONTRIBUTING.md) and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+* **Security**: For responsible vulnerability disclosure, see [SECURITY.md](SECURITY.md).
+* **License**: Distributed under the **MIT License**. See [LICENSE](LICENSE) for full details.

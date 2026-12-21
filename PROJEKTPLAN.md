@@ -1,7 +1,8 @@
 # 📋 AIActEU KI News Webseite – Vollständiger Projektplan
 
-**Datum:** 14.10.2026 (Aktualisiert)  
-**Status:** Live-Betrieb & kontinuierliche Ingestion (Stand 14.10.2026: 233 ingestierte Artikel aus 24 verifizierten Quellen, Lead Story zu Apples AI-Act-bedingtem EU-Verzicht auf das Smart-Display Homeview, Anthropics Warnung vor KI-Selbstreplikation auf IoT-Geräten, dem mutmaßlich ersten KI-Angriff auf eine deutsche Kommune (Tangerhütte), Gemini 4 Argon, Meta Muse Wonder & Microsoft Maia 300, siehe [`README.md`](./README.md))  
+**Datum:** 21.12.2026 (Aktualisiert · Akademische & Forschungs-Dokumentation)  
+**Status:** Live-Betrieb, European AI Intelligence Architektur & Open-Source-Forschungsreferenz (Stand 21.12.2026: Öffentliche Projektdarstellung in [`README.md`](./README.md), [`CITATION.cff`](./CITATION.cff), `pyproject.toml` und `package.json` um Forschungsfokus & Methodik für KMU/Kanzleien, EU-AI-Act-Evaluierung und agentische LLM-Workflows geschärft; Datenstand 14.12.2026: 211 ingestierte Artikel aus 24 verifizierten Quellen)  
+**Forschungskontext:** Orhan Kahraman (B.A. Betriebswirtschaftslehre – Steuerberatung, 5. Semester, IU Internationale Hochschule, `orhan.kahraman@iu-study.org`) · Forschungsgebiet: BWL (Steuerberatung), Unternehmensplanung & Controlling, Digitale Geschäftsmodelle, EU AI Act & Regulierung  
 **Zielgruppe:** Entwickler, KI-Forscher, Policy-Maker, Tech-Interessierte (DE/EN)
 
 ---
@@ -309,7 +310,7 @@ AIActEU KI News Hub
 ├── Content Sections
 │   ├── Breaking News Carousel (Live-Updates)
 │   ├── 12 Kategorien (Cards/Tiles, inkl. Hardware & Silicon, Nachhaltigkeit, Safety u. a.)
-│   ├── KI-Analyse & Benchmarks (/ki-analyse: Artificial Analysis Intelligence Index v4.3, AutomationBench-AA & Live-Changelog)
+│   ├── KI-Analyse & Benchmarks (/ki-analyse: Artificial Analysis Intelligence Index v5.0, AutomationBench-AA & Live-Changelog)
 │   ├── Trending Dieser Woche
 │   └── Editor's Picks
 ├── Sidebar/Widgets
@@ -548,7 +549,7 @@ AIActEU KI News Hub
 4. [x] **Datenquellen**: RSS-Feeds testen & dokumentieren → [`data/sources.json`](./data/sources.json) (56 Quellen, davon 24 per HTTP verifiziert, `scripts/verify-sources.mjs`), ergänzt um [`data/tools-directory.json`](./data/tools-directory.json) (165 Anbieter über 15 Domänen — inkl. "Hardware & Silicon", LLM-Gateways/Agent-Tools wie OpenRouter/OpenCode/Composio/Google Antigravity, Entwickler-Portale der großen Tech-Konzerne, Zertifizierungs-Einträgen im Education-Bereich sowie vier neuen Domänen für Green AI, Applications, Community und AI Safety) und [`data/benchmarks.json`](./data/benchmarks.json) (Top-3-Benchmark-Plattformen)
 5. [x] **Open-Source Governance & Codex-for-OSS**: Öffentliches Repository (`https://github.com/OrhanHero/AIActEU`), vollständige Community-Health-Standards (MIT-Lizenz, `SECURITY.md`, `CONTRIBUTING.md`, `CODE_OF_CONDUCT.md`, Issue/PR-Templates) implementiert.
 6. [x] **Automatisierte CI/CD-Pipeline**: GitHub Actions (`.github/workflows/ci.yml`) für Python 3.11 & 3.12 mit Ruff und Pytest eingerichtet (Status: 100 % grün).
-7. [x] **Automatisierte Sync-Pipeline**: Kontinuierlicher statischer Export mit automatischem Mirroring nach `C:\Users\Hero\Documents\AIActEU` via `clean-export.mjs`.
+7. [x] **Automatisierte Sync-Pipeline**: Kontinuierlicher statischer Export mit automatischem Mirroring nach `D:\Documents\AIActEU` via `clean-export.mjs`.
 8. [x] **Compliance Audit**: Rechtliche Prüfung & Gestaltung (DSGVO, Impressum, etc.) vollständig abgeschlossen → ([`COMPLIANCE.md`](./COMPLIANCE.md), `/impressum`, `/datenschutz`)
 
 ---

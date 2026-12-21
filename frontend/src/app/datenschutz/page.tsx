@@ -7,8 +7,8 @@ export const metadata: Metadata = {
 
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
-    <section className="mb-6 text-muted leading-relaxed">
-      <h2 className="mb-2 text-lg font-semibold text-foreground">{title}</h2>
+    <section className="mb-8 border-t border-border pt-6 text-sm leading-relaxed text-muted">
+      <h2 className="font-serif-heading mb-3 text-xl font-bold text-foreground">{title}</h2>
       {children}
     </section>
   );
@@ -17,7 +17,7 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 function SubSection({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <div className="mb-4">
-      <h3 className="mb-1 font-medium text-foreground">{title}</h3>
+      <h3 className="mb-1.5 font-semibold text-foreground">{title}</h3>
       {children}
     </div>
   );
@@ -26,9 +26,14 @@ function SubSection({ title, children }: { title: string; children: React.ReactN
 export default function DatenschutzPage() {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 px-4 py-10 sm:px-6 lg:px-8">
-      <h1 className="mb-8 text-3xl font-semibold tracking-tight text-foreground">
-        Datenschutzerklärung
-      </h1>
+      <div className="editorial-rule mb-8 pt-4">
+        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-primary">
+          DSGVO · Informationspflichten
+        </span>
+        <h1 className="font-serif-heading mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          Datenschutzerklärung
+        </h1>
+      </div>
 
       <Section title="1. Datenschutz auf einen Blick">
         <SubSection title="Allgemeine Hinweise">

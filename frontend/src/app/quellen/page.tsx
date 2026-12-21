@@ -109,38 +109,44 @@ export default function QuellenPage() {
   const ratio = total ? Math.round((verifiedSourceCount / total) * 100) : 0;
 
   return (
-    <div className="mx-auto w-full max-w-6xl flex-1 px-4 py-10 sm:px-6 lg:px-8">
-      <h1 className="mb-2 text-3xl font-semibold tracking-tight text-foreground">Quellen</h1>
-      <p className="mb-8 max-w-2xl leading-relaxed text-muted">
-        Alle Feeds, die unsere Ingestion-Pipeline kennt – inklusive der Quellen, die aktuell nicht
-        abgerufen werden. Nur <strong className="text-foreground">verifizierte</strong> Feeds
-        (per HTTP geprüft, gültiges RSS/Atom) fließen in den Artikel-Feed ein. Jeder Artikel verlinkt
-        zusätzlich direkt auf seine Originalquelle (siehe{" "}
-        <Link href="/compliance" className="text-primary hover:underline">
-          Compliance
-        </Link>
-        ).
-      </p>
+    <div className="mx-auto w-full max-w-7xl flex-1 px-4 py-10 sm:px-6 lg:px-8">
+      <div className="editorial-rule mb-8 pt-4">
+        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-primary">
+          Transparenz &amp; Pipeline
+        </span>
+        <h1 className="font-serif-heading mt-2 mb-3 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          Quellenverzeichnis
+        </h1>
+        <p className="max-w-2xl text-base leading-relaxed text-muted">
+          Alle Feeds, die unsere Ingestion-Pipeline kennt – inklusive der Quellen, die aktuell nicht
+          abgerufen werden. Nur <strong className="text-foreground">verifizierte</strong> Feeds
+          (per HTTP geprüft, gültiges RSS/Atom) fließen in den Artikel-Feed ein (siehe{" "}
+          <Link href="/compliance" className="text-primary hover:underline">
+            Compliance-Statut
+          </Link>
+          ).
+        </p>
+      </div>
 
       {/* Kennzahlen */}
       <div className="mb-10 grid gap-4 sm:grid-cols-3">
         <GlassCard className="p-5">
           <p className="font-mono text-[10px] uppercase tracking-widest text-muted">Quellen gesamt</p>
-          <p className="mt-1 text-3xl font-bold text-foreground">{total}</p>
+          <p className="mt-1 font-mono text-3xl font-bold tabular-nums text-foreground">{total}</p>
         </GlassCard>
         <GlassCard className="p-5">
           <p className="font-mono text-[10px] uppercase tracking-widest text-muted">Aktiv &amp; verifiziert</p>
-          <p className="mt-1 text-3xl font-bold text-[var(--status-ok)]">
+          <p className="mt-1 font-mono text-3xl font-bold tabular-nums text-[var(--status-ok)]">
             {verifiedSourceCount}
-            <span className="ml-2 text-base font-medium text-muted">({ratio} %)</span>
+            <span className="ml-2 text-base font-medium text-muted">({ratio}%)</span>
           </p>
-          <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-border/60" aria-hidden>
-            <div className="h-full rounded-full bg-[var(--status-ok)]" style={{ width: `${ratio}%` }} />
+          <div className="mt-3 h-1.5 w-full overflow-hidden rounded-sm bg-border" aria-hidden>
+            <div className="h-full bg-[var(--status-ok)]" style={{ width: `${ratio}%` }} />
           </div>
         </GlassCard>
         <GlassCard className="p-5">
           <p className="font-mono text-[10px] uppercase tracking-widest text-muted">Letzte Ingestion</p>
-          <p className="mt-1 text-lg font-semibold text-foreground">
+          <p className="mt-1 font-mono text-lg font-semibold text-foreground">
             <time dateTime={lastUpdated.iso}>{lastUpdated.formattedDE}</time>
           </p>
         </GlassCard>
@@ -152,17 +158,17 @@ export default function QuellenPage() {
           <a
             key={g.type}
             href={`#${g.type}`}
-            className="rounded-full border border-border px-3 py-1 text-xs text-muted transition-colors hover:border-primary/50 hover:text-foreground"
+            className="rounded-sm border border-border bg-surface px-3 py-1 font-mono text-xs text-muted transition-colors hover:border-foreground hover:text-foreground"
           >
-            {g.label} <span className="font-mono">({g.items.filter((s) => s.verified).length}/{g.items.length})</span>
+            {g.label} ({g.items.filter((s) => s.verified).length}/{g.items.length})
           </a>
         ))}
       </nav>
 
-      <div className="flex flex-col gap-8">
+      <div className="flex flex-col gap-10">
         {groups.map((group) => (
           <section key={group.type} id={group.type} className="scroll-mt-24">
-            <h2 className="mb-3 flex items-baseline gap-3 text-xl font-semibold tracking-tight text-foreground">
+            <h2 className="font-serif-heading mb-3 flex items-baseline gap-3 text-2xl font-bold tracking-tight text-foreground">
               {group.label}
               <span className="font-mono text-xs font-normal text-muted">
                 {group.items.filter((s) => s.verified).length} von {group.items.length} aktiv

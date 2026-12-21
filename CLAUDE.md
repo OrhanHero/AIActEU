@@ -15,3 +15,7 @@ Single-context layout: `CONTEXT.md` + `docs/adr/` at the repo root (created lazi
 ## Frontend (`frontend/`)
 
 This is NOT the Next.js you know — this version has breaking changes; APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `frontend/node_modules/next/dist/docs/` before writing any frontend code. Heed deprecation notices.
+
+### Build & Sync Directory (`D:\Documents\AIActEU`)
+
+For `aiacteu.de`, the production static export (`frontend/out/`) is always automatically synced to **`D:\Documents\AIActEU`** (`D:/Documents/AIActEU`) via the `postbuild` script `frontend/scripts/clean-export.mjs` whenever `npm run build` is executed. Always keep `SYNC_DIR = "D:/Documents/AIActEU"` configured as the permanent sync target for this website.

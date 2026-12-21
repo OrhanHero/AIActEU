@@ -45,20 +45,24 @@ export default async function TutorialPage({ params }: Props) {
 
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 px-4 py-10 sm:px-6 lg:px-8">
-      <Link href="/tutorials" className="text-sm text-primary hover:underline">
+      <Link href="/tutorials" className="font-mono text-xs text-primary hover:underline">
         ← Alle Tutorials
       </Link>
 
-      <div className="mt-4 mb-8">
-        <div className="mb-2 flex items-center gap-2 text-xs text-muted">
-          <span className="rounded-full border border-border px-2 py-0.5">{tutorial.level}</span>
+      <div className="editorial-rule mt-4 mb-8 pt-4">
+        <div className="mb-2.5 flex flex-wrap items-center gap-2 font-mono text-[11px] text-muted">
+          <span className="rounded-sm border border-primary/30 bg-primary/5 px-2 py-0.5 font-semibold text-primary">
+            {tutorial.level}
+          </span>
           {tutorial.tags.map((tag) => (
-            <span key={tag} className="rounded-full border border-border px-2 py-0.5">
+            <span key={tag} className="rounded-sm border border-border bg-surface px-2 py-0.5">
               {tag}
             </span>
           ))}
         </div>
-        <h1 className="text-3xl font-semibold tracking-tight text-foreground">{tutorial.title}</h1>
+        <h1 className="font-serif-heading text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          {tutorial.title}
+        </h1>
       </div>
 
       <article>

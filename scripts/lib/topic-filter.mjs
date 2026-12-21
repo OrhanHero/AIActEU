@@ -78,6 +78,7 @@ const CASE_INSENSITIVE_PATTERNS = [
 // statt irgendwo im Text: ein Artikel ueber Werbe-KI soll erhalten bleiben.
 const AD_TITLE_PATTERNS = [
   /^\s*anzeige\s*[:|-]/i,
+  /^\s*heise-angebot\s*[:|-]/i,
   /^\s*sponsored\s*[:|-]/i,
   /^\s*werbung\s*[:|-]/i,
   /^\s*\[?anzeige\]?\s*$/i,

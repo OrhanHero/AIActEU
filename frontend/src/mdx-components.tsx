@@ -6,17 +6,17 @@ import Link from "next/link";
 // Rest der Seite zu bleiben (siehe DESIGN.md Typografie-/Farb-Tokens).
 const components: MDXComponents = {
   h1: ({ children }) => (
-    <h1 className="mb-4 mt-10 text-3xl font-semibold tracking-tight text-foreground first:mt-0">
+    <h1 className="font-serif-heading mb-4 mt-10 text-3xl font-bold tracking-tight text-foreground first:mt-0">
       {children}
     </h1>
   ),
   h2: ({ children }) => (
-    <h2 className="mb-3 mt-10 text-2xl font-semibold tracking-tight text-foreground">
+    <h2 className="font-serif-heading mb-3 mt-10 border-t border-border pt-6 text-2xl font-bold tracking-tight text-foreground">
       {children}
     </h2>
   ),
   h3: ({ children }) => (
-    <h3 className="mb-2 mt-8 text-lg font-semibold text-foreground">{children}</h3>
+    <h3 className="font-serif-heading mb-2 mt-8 text-lg font-bold text-foreground">{children}</h3>
   ),
   p: ({ children }) => <p className="mb-4 leading-relaxed text-muted">{children}</p>,
   ul: ({ children }) => (
@@ -52,7 +52,7 @@ const components: MDXComponents = {
     </code>
   ),
   pre: ({ children }) => (
-    <pre className="mb-4 overflow-x-auto rounded-lg border border-border bg-surface p-4 text-sm">
+    <pre className="mb-4 overflow-x-auto rounded-sm border border-border bg-surface p-4 text-sm">
       {children}
     </pre>
   ),

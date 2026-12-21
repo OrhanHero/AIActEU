@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Impressum",
@@ -8,10 +9,17 @@ export const metadata: Metadata = {
 export default function ImpressumPage() {
   return (
     <div className="mx-auto w-full max-w-3xl flex-1 px-4 py-10 sm:px-6 lg:px-8">
-      <h1 className="mb-8 text-3xl font-semibold tracking-tight text-foreground">Impressum</h1>
+      <div className="editorial-rule mb-8 pt-4">
+        <span className="font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-primary">
+          Rechtliche Pflichtangaben · § 5 DDG / § 18 MStV
+        </span>
+        <h1 className="font-serif-heading mt-2 text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+          Impressum
+        </h1>
+      </div>
 
-      <section className="mb-6 text-muted leading-relaxed">
-        <h2 className="mb-2 text-lg font-semibold text-foreground">Angaben gemäß § 5 DDG</h2>
+      <section className="mb-6 border-t border-border pt-6 text-sm leading-relaxed text-muted">
+        <h2 className="font-serif-heading mb-2 text-xl font-bold text-foreground">Angaben gemäß § 5 DDG</h2>
         <p>Orhan Kahraman</p>
         <p>Weichselstr. 41</p>
         <p>12045 Berlin</p>
@@ -103,9 +111,9 @@ export default function ImpressumPage() {
           Diese Plattform kuratiert und fasst Inhalte externer Quellen KI-unterstützt zusammen.
           Für die Richtigkeit externer Inhalte übernehmen wir keine Gewähr; jeder Artikel verlinkt
           zur Originalquelle. Details siehe{" "}
-          <a href="/compliance" className="text-primary hover:underline">
+          <Link href="/compliance" className="text-primary hover:underline">
             EU-Verhaltenskodex &amp; Transparenz
-          </a>
+          </Link>
           .
         </p>
       </section>

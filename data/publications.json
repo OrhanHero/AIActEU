@@ -1,5 +1,5 @@
 {
-  "_comment": "Kuratierte Forschungspublikationen/Reports (keine RSS-News, siehe /publikationen). Auswahl: Umwelt-/Ressourcenfußabdruck von KI sowie allgemeinere, oft zitierte AI-Landscape-/Safety-Reports. Alle URLs manuell verifiziert, Stand 08/2026.",
+  "_comment": "Kuratierte Forschungspublikationen/Reports (keine RSS-News, siehe /publikationen). Auswahl: Umwelt-/Ressourcenfußabdruck von KI sowie allgemeinere, oft zitierte AI-Landscape-/Safety-Reports. Alle URLs manuell verifiziert, Stand 10/2026.",
   "topics": [
     {
       "slug": "umwelt-ressourcen",
@@ -92,6 +92,22 @@
       "publishedDate": "2025-12-17",
       "topic": "deutschland",
       "summary": "Bitkom-Umfrage unter über 600 deutschen Unternehmen: 84 % sehen KI als Chance für Klimaschutz und Nachhaltigkeit, zwei Drittel erwarten CO₂-Einsparungen durch KI-Einsatz. Gleichzeitig halten 83 % den hohen Energieverbrauch beim Training von KI-Modellen für problematisch und fordern effiziente Algorithmen sowie optimierte Rechenzentren."
+    },
+    {
+      "title": "First Harmonised Standard Supporting the AI Act Published in the Official Journal",
+      "authors": "Europäische Kommission — DG CNECT / European AI Office (mit CEN-CENELEC)",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+      "publishedDate": "2026-10-28",
+      "topic": "landschaft-sicherheit",
+      "summary": "Meilenstein der europäischen KI-Regulierung: Mit der Veröffentlichung der ersten harmonisierten Norm im Amtsblatt der Europäischen Union erhalten Anbieter von Hochrisiko-KI-Systemen erstmals die gesetzliche Konformitätsvermutung nach Art. 40 EU AI Act. Definiert prüfbare technische Anforderungen an Qualitätsmanagement-, Risikomanagement- und Dokumentationsprozesse entlang des gesamten KI-Lebenszyklus."
+    },
+    {
+      "title": "How We Detect Frontier Model Misalignment & Introducing the Model Spec",
+      "authors": "OpenAI Alignment & Safety Systems Team",
+      "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
+      "publishedDate": "2026-10-28",
+      "topic": "landschaft-sicherheit",
+      "summary": "Technischer Forschungsbericht zur Erkennung verdeckter Fehlausrichtung (Scheming, Deceptive Alignment, Reward Hacking) bei autonomen Frontier-Agenten. Kombiniert Chain-of-Thought-Monitoring, synthetische Honeypot-Umgebungen und automatisiertes Red-Teaming im Realbetrieb und knüpft diese direkt an OpenAIs öffentlich dokumentierte Verhaltensspezifikation (Model Spec)."
     },
     {
       "title": "The 2026 AI Index Report",

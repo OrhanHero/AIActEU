@@ -1,5 +1,5 @@
 {
-  "_comment": "Anbieter- & Tools-Verzeichnis (PROJEKTPLAN.md Abschnitt 7 'TOOLS & RESOURCES DIRECTORY'). Reine Link-Directory (Name/URL/Beschreibung) im Gegensatz zu data/sources.json, das ausschließlich RSS-fähige News-/Blog-Quellen für die Ingestion-Pipeline listet. Top 10 je Domäne, ausgewählt nach Marktrelevanz zum Stand 08/2026. Vor Veröffentlichung stichprobenartig auf tote Links prüfen (siehe EDITORIAL_POLICY.md Abschnitt 5, vierteljährliche Quellenprüfung).",
+  "_comment": "Anbieter- & Tools-Verzeichnis (PROJEKTPLAN.md Abschnitt 7 'TOOLS & RESOURCES DIRECTORY'). Reine Link-Directory (Name/URL/Beschreibung) im Gegensatz zu data/sources.json, das ausschließlich RSS-fähige News-/Blog-Quellen für die Ingestion-Pipeline listet. Top 10 je Domäne, ausgewählt nach Marktrelevanz zum Stand 10/2026. Vor Veröffentlichung stichprobenartig auf tote Links prüfen (siehe EDITORIAL_POLICY.md Abschnitt 5, vierteljährliche Quellenprüfung).",
   "domains": [
     {
       "slug": "llm-labs",
@@ -93,17 +93,17 @@
     }
   ],
   "providers": [
-    { "name": "OpenAI", "url": "https://openai.com", "domain": "llm-labs", "description": "GPT-Modellreihe, ChatGPT, API-Plattform." },
-    { "name": "Anthropic", "url": "https://www.anthropic.com", "domain": "llm-labs", "description": "Claude-Modellreihe, Fokus auf Safety & Constitutional AI." },
-    { "name": "Google DeepMind", "url": "https://deepmind.google", "domain": "llm-labs", "description": "Gemini-Modelle, AlphaFold und KI-Grundlagenforschung." },
-    { "name": "Meta AI", "url": "https://ai.meta.com", "domain": "llm-labs", "description": "Llama-Modellreihe, größtenteils offene Gewichte." },
-    { "name": "Microsoft AI", "url": "https://www.microsoft.com/en-us/ai", "domain": "llm-labs", "description": "Copilot, Phi-Modelle, Azure-OpenAI-Integration." },
-    { "name": "xAI", "url": "https://x.ai", "domain": "llm-labs", "description": "Grok-Modellreihe, Integration in X (Twitter)." },
-    { "name": "Mistral AI", "url": "https://mistral.ai", "domain": "llm-labs", "description": "Französisches Lab, EU-Datenresidenz als Positionierung." },
-    { "name": "Cohere", "url": "https://cohere.com", "domain": "llm-labs", "description": "Enterprise-fokussierte LLMs und Embeddings." },
-    { "name": "DeepSeek", "url": "https://www.deepseek.com", "domain": "llm-labs", "description": "Chinesisches Lab, starke Open-Weight-Modelle." },
-    { "name": "Alibaba Cloud Qwen", "url": "https://qwenlm.github.io", "domain": "llm-labs", "description": "Qwen-Modellreihe, breite Open-Source-Veröffentlichung." },
-    { "name": "Moonshot AI", "url": "https://www.moonshot.ai", "domain": "llm-labs", "description": "Chinesisches Lab hinter Kimi, bekannt für sehr große Kontextfenster." },
+    { "name": "OpenAI", "url": "https://openai.com", "domain": "llm-labs", "description": "GPT-6-Modellreihe (Astra, Terra, Sol), ChatGPT, Codex & Agents-API-Plattform." },
+    { "name": "Anthropic", "url": "https://www.anthropic.com", "domain": "llm-labs", "description": "Claude-Modellreihe (Fable 5.1, Opus 5, Haiku 5.5), Fokus auf Safety & Constitutional AI." },
+    { "name": "Google DeepMind", "url": "https://deepmind.google", "domain": "llm-labs", "description": "Gemini-4-Modelle (Carbon, Argon), Genie 4, AlphaFold und KI-Grundlagenforschung." },
+    { "name": "Meta AI", "url": "https://ai.meta.com", "domain": "llm-labs", "description": "Muse- (Wonder, Spark Open) und Llama-Modellreihe, Fokus auf offene und hybride Gewichte." },
+    { "name": "Microsoft AI", "url": "https://www.microsoft.com/en-us/ai", "domain": "llm-labs", "description": "Copilot, Phi-Modelle, Azure-Foundry-Integration." },
+    { "name": "xAI", "url": "https://x.ai", "domain": "llm-labs", "description": "Grok-4.7-Modellreihe, Colossus-Supercluster und Integration in X." },
+    { "name": "Mistral AI", "url": "https://mistral.ai", "domain": "llm-labs", "description": "Französisches Frontier-Lab (Mistral Large 4 Open-Weight, Codestral, Le Chat), EU-Datenresidenz." },
+    { "name": "Cohere", "url": "https://cohere.com", "domain": "llm-labs", "description": "Enterprise-fokussierte LLMs (Command, Rerank) und souveräne EU-Cloud-Kooperationen." },
+    { "name": "DeepSeek", "url": "https://www.deepseek.com", "domain": "llm-labs", "description": "Chinesisches Lab hinter DeepSeek V4.1 & R2, führende Open-Weight-MoE-Modelle." },
+    { "name": "Alibaba Cloud Qwen", "url": "https://qwenlm.github.io", "domain": "llm-labs", "description": "Qwen-3.8- und Qwen-Image-2.1-Modellreihe, breite Open-Weight-Veröffentlichung." },
+    { "name": "Moonshot AI", "url": "https://www.moonshot.ai", "domain": "llm-labs", "description": "Chinesisches Lab hinter Kimi K3.1 Pro, bekannt für Agentic Tool-Use und 2M-Kontextfenster." },
     { "name": "Aleph Alpha", "url": "https://aleph-alpha.com/blog/", "domain": "llm-labs", "description": "Deutsches Lab (Heidelberg), Fokus auf souveräne, EU-konforme Enterprise-KI." },
 
     { "name": "LangChain", "url": "https://www.langchain.com", "domain": "rag-vector-db", "description": "Meistgenutztes Framework für LLM-Anwendungsketten inkl. RAG." },
@@ -127,7 +127,7 @@
     { "name": "CAMEL-AI", "url": "https://www.camel-ai.org", "domain": "agentic-frameworks", "description": "Forschungsorientiertes Multi-Agent-Framework." },
     { "name": "Microsoft Semantic Kernel", "url": "https://learn.microsoft.com/semantic-kernel/", "domain": "agentic-frameworks", "description": "SDK zur Integration von LLMs/Agenten in bestehende Enterprise-Software." },
     { "name": "n8n", "url": "https://n8n.io", "domain": "agentic-frameworks", "description": "Workflow-Automatisierung mit wachsendem Fokus auf KI-Agenten." },
-    { "name": "Google Antigravity", "url": "https://antigravity.google", "domain": "agentic-frameworks", "description": "Agentic-Entwicklungsplattform von Google: Agenten planen, führen aus und verifizieren Aufgaben eigenständig über Editor, Terminal und Browser hinweg; unterstützt u. a. Gemini 3 Pro und Claude Sonnet 4.5." },
+    { "name": "Google Antigravity", "url": "https://antigravity.google", "domain": "agentic-frameworks", "description": "Agentic-Entwicklungsplattform von Google (Antigravity 2.0): Agenten planen, führen aus und verifizieren Aufgaben eigenständig über Editor, Terminal und Browser hinweg; unterstützt u. a. Gemini 4 Carbon und Claude Fable 5.1." },
 
     { "name": "Stability AI", "url": "https://stability.ai", "domain": "multimodal", "description": "Stable-Diffusion-Modellreihe für Bildgenerierung." },
     { "name": "Runway", "url": "https://runwayml.com", "domain": "multimodal", "description": "Video-Generierung und -Bearbeitung mit KI." },
@@ -175,7 +175,7 @@
     { "name": "Microsoft Developer", "url": "https://developer.microsoft.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für Azure Cloud, .NET, Windows-Apps, Visual Studio, GitHub-Integrationen und OpenAI-Modelle." },
     { "name": "AWS Developer Center", "url": "https://aws.amazon.com/developer/", "domain": "dev-tools-infra", "description": "Entwickler-Portal für Cloud-Infrastruktur, Serverless (Lambda), Speicher (S3), Datenbanken und Amazon Bedrock (KI)." },
     { "name": "Meta for Developers", "url": "https://developers.facebook.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für Graph API, WhatsApp Business API, Messenger-Plattform, Instagram Graph API und Meta Spark (AR)." },
-    { "name": "OpenAI Developer", "url": "https://platform.openai.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für ChatGPT API, GPT-4o, DALL·E, Embeddings und KI-Agenten-Workflows." },
+    { "name": "OpenAI Developer", "url": "https://platform.openai.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für Responses API, GPT-6 Astra/Terra/Sol, Codex, Embeddings und autonome Agenten-Workflows." },
     { "name": "GitHub Developer", "url": "https://docs.github.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für GitHub REST/GraphQL API, GitHub Actions, Webhooks und GitHub-Copilot-Erweiterungen." },
     { "name": "NVIDIA Developer", "url": "https://developer.nvidia.com", "domain": "dev-tools-infra", "description": "Entwickler-Portal für CUDA, GPU-beschleunigtes Computing, Deep Learning, Omniverse und Jetson (Robotik)." },
     { "name": "Claude Developer Platform", "url": "https://platform.claude.com/docs/en/home", "domain": "dev-tools-infra", "description": "Offizielle API-Dokumentation von Anthropic: Messages API, Managed Agents, Tool Use, Prompt Caching, SDKs für Python/TypeScript/Go u. a., Modellübersicht und Cookbook." },

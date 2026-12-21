@@ -9,18 +9,15 @@ export function LiveIndicator({ className = "" }: { className?: string }) {
   const formattedTime = lang === "en" ? lastUpdatedData.formattedEN : lastUpdatedData.formattedDE;
   const labelText =
     lang === "en"
-      ? `Live · Stand: ${formattedTime}`
-      : `Live · Stand: ${formattedTime}`;
+      ? `Stand: ${formattedTime}`
+      : `Stand: ${formattedTime}`;
 
   return (
     <span
       title={lang === "en" ? `Last Sync: ${formattedTime}` : `Letzter Sync: ${formattedTime}`}
-      className={`inline-flex items-center gap-2 rounded-full border border-border/50 bg-surface/60 px-3 py-1 text-xs text-muted backdrop-blur-sm transition-colors hover:border-primary/40 ${className}`}
+      className={`inline-flex items-center gap-1.5 font-mono text-[11px] text-muted ${className}`}
     >
-      <span className="relative flex h-2 w-2" aria-hidden>
-        <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-75" />
-        <span className="relative inline-flex h-2 w-2 rounded-full bg-green-500" />
-      </span>
+      <span className="h-1.5 w-1.5 rounded-full bg-emerald-500" aria-hidden />
       <span>{labelText}</span>
     </span>
   );

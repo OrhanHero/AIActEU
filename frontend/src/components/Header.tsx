@@ -1,11 +1,27 @@
 "use client";
 
 import Link from "next/link";
-import Image from "next/image";
 import { useState, useRef, useEffect } from "react";
 import { ThemeToggle } from "./ThemeToggle";
 import { SearchBox } from "./SearchBox";
 import { useLanguage } from "@/context/LanguageContext";
+
+export function LogoMark({ className = "h-8 w-8" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 36 36" fill="none" className={className} aria-hidden>
+      <rect width="36" height="36" rx="3" fill="#121a30" stroke="#24324d" strokeWidth="1.5" />
+      <path
+        d="M10.5 26L18 9.5L25.5 26"
+        stroke="#eef2ff"
+        strokeWidth="2.2"
+        strokeLinecap="square"
+        strokeLinejoin="miter"
+      />
+      <path d="M13.5 20.5H22.5" stroke="#35d5f2" strokeWidth="2.2" strokeLinecap="square" />
+      <rect x="27" y="6" width="3" height="3" fill="#4778ff" />
+    </svg>
+  );
+}
 
 function GitHubIcon({ className }: { className?: string }) {
   return (
@@ -23,16 +39,15 @@ function LanguageToggleButton({ className }: { className?: string }) {
       onClick={toggleLanguage}
       aria-label="Sprache / Language"
       title="Sprache zwischen Deutsch und Englisch umschalten"
-      className={`inline-flex items-center gap-1 rounded-full border border-primary/30 bg-primary/10 px-3 py-1 font-mono text-xs font-semibold text-primary transition-all duration-200 hover:scale-105 hover:bg-primary/20 hover:shadow-sm ${className ?? ""}`}
+      className={`inline-flex h-8 items-center gap-1 rounded-sm border border-border px-2 font-mono text-[11px] font-medium text-muted transition-colors hover:border-cyan/60 hover:text-foreground ${className ?? ""}`}
     >
-      <span className={lang === "de" ? "font-bold text-primary" : "text-muted"}>DE</span>
-      <span className="text-muted">/</span>
-      <span className={lang === "en" ? "font-bold text-primary" : "text-muted"}>EN</span>
+      <span className={lang === "de" ? "font-bold text-cyan" : "text-muted"}>DE</span>
+      <span className="text-border">/</span>
+      <span className={lang === "en" ? "font-bold text-cyan" : "text-muted"}>EN</span>
     </button>
   );
 }
 
-/** "Tools"-Dropdown: fasst die 5 sekundären Nav-Links zusammen */
 function ToolsDropdown({ onNavigate }: { onNavigate?: () => void }) {
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
@@ -48,11 +63,12 @@ function ToolsDropdown({ onNavigate }: { onNavigate?: () => void }) {
   }, []);
 
   const toolLinks = [
-    { href: "/verzeichnis", label: "KI-Modell-Register" },
-    { href: "/ki-analyse", label: "KI-Analyse" },
-    { href: "/audit", label: "Audit-Tools" },
-    { href: "/tutorials", label: "Tutorials" },
-    { href: "/publikationen", label: "Publikationen" },
+    { href: "/verzeichnis", label: "KI-Modell-Register (Art. 53)" },
+    { href: "/ki-analyse", label: "AI Research & Benchmarks" },
+    { href: "/audit", label: "Risiko-Klassifikator (Annex III)" },
+    { href: "/publikationen", label: "Forschungspublikationen" },
+    { href: "/quellen", label: "Quellenverzeichnis & Status" },
+    { href: "/tutorials", label: "Technische Leitfäden" },
   ];
 
   return (
@@ -62,23 +78,33 @@ function ToolsDropdown({ onNavigate }: { onNavigate?: () => void }) {
         onClick={() => setOpen((o) => !o)}
         aria-expanded={open}
         aria-haspopup="true"
-        className="flex items-center gap-1 text-sm font-medium text-muted transition-all duration-200 hover:text-primary"
+        className="flex items-center gap-1 text-[13px] font-medium text-muted transition-colors hover:text-foreground"
       >
-        Tools
-        <svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" strokeWidth="2.5"
-          className={`transition-transform duration-200 ${open ? "rotate-180" : ""}`}>
+        <span>Research &amp; Tools</span>
+        <svg
+          viewBox="0 0 24 24"
+          width="12"
+          height="12"
+          fill="none"
+          stroke="currentColor"
+          strokeWidth="2"
+          className={`transition-transform duration-150 ${open ? "rotate-180" : ""}`}
+        >
           <path d="M6 9l6 6 6-6" strokeLinecap="round" strokeLinejoin="round" />
         </svg>
       </button>
 
       {open && (
-        <div className="absolute left-0 top-full z-50 mt-2 min-w-[180px] rounded-xl border border-border bg-surface/95 p-2 shadow-xl backdrop-blur-xl">
+        <div className="absolute left-0 top-full z-50 mt-2.5 min-w-[248px] rounded-sm border border-border bg-surface p-1 shadow-md">
           {toolLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
-              onClick={() => { setOpen(false); onNavigate?.(); }}
-              className="block rounded-lg px-3 py-2 text-sm text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
+              onClick={() => {
+                setOpen(false);
+                onNavigate?.();
+              }}
+              className="block rounded-sm px-3 py-2 text-xs font-medium text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
             >
               {link.label}
             </Link>
@@ -92,9 +118,9 @@ function ToolsDropdown({ onNavigate }: { onNavigate?: () => void }) {
 function PrimaryNavLinks({ className, onNavigate }: { className?: string; onNavigate?: () => void }) {
   const { t } = useLanguage();
   const primaryLinks = [
-    { href: "/", label: "News" },
-    { href: "/compliance", label: "Compliance" },
-    { href: "/kategorien", label: "Kategorien" },
+    { href: "/", label: "Intelligence" },
+    { href: "/compliance", label: "Compliance Center" },
+    { href: "/kategorien", label: "News & Themen" },
     { href: "/ueber-uns", label: t("navUeberUns") },
   ];
   return (
@@ -112,49 +138,39 @@ export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-border/80 bg-background/80 backdrop-blur-xl transition-all duration-300">
+    <header className="sticky top-0 z-50 border-b border-border bg-background/95 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-        <Link href="/" className="group flex items-center gap-3 font-semibold">
-          <span className="relative inline-flex h-10 w-10 overflow-hidden rounded-xl border border-primary/30 shadow-md shadow-primary/20 transition-all duration-300 group-hover:scale-105 group-hover:border-primary/60 group-hover:shadow-primary/40">
-            <Image
-              src="/images/hero_ai_act_governance.png"
-              alt="AIActEU Logo"
-              fill
-              sizes="40px"
-              className="object-cover object-center transition-transform duration-500 group-hover:scale-110"
-            />
-          </span>
-          <span className="flex flex-col leading-tight">
-            <span className="text-lg font-bold tracking-tight text-foreground transition-colors group-hover:text-primary">
+        <Link href="/" className="group flex items-center gap-3">
+          <LogoMark className="h-8 w-8 shrink-0 transition-opacity group-hover:opacity-90" />
+          <span className="flex flex-col leading-none">
+            <span className="text-lg font-bold tracking-tight text-foreground">
               AIActEU
             </span>
-            <span className="font-mono text-[10px] font-semibold uppercase tracking-widest text-muted">
-              KI News Hub
+            <span className="mt-0.5 font-mono text-[9px] uppercase tracking-[0.16em] text-cyan">
+              European AI Intelligence
             </span>
           </span>
         </Link>
 
         {/* Desktop Nav */}
-        <nav className="hidden items-center gap-5 text-sm font-medium md:flex lg:gap-7" aria-label="Hauptnavigation">
-          <PrimaryNavLinks className="text-muted transition-all duration-200 hover:text-primary" />
+        <nav className="hidden items-center gap-6 md:flex lg:gap-7" aria-label="Hauptnavigation">
+          <PrimaryNavLinks className="text-[13px] font-medium text-muted transition-colors hover:text-foreground" />
           <ToolsDropdown />
         </nav>
 
         <div className="flex items-center gap-2 text-sm">
-          <SearchBox className="hidden w-48 md:block" />
+          <SearchBox className="hidden w-44 md:block" />
           <LanguageToggleButton className="hidden sm:inline-flex" />
 
-          {/* A5: GitHub-Link */}
           <a
             href="https://github.com/OrhanHero/AIActEU"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub Repository öffnen"
             title="Quellcode auf GitHub"
-            className="hidden items-center gap-1.5 rounded-md border border-border px-2.5 py-1.5 font-mono text-xs text-muted transition-all duration-200 hover:border-primary/50 hover:text-foreground sm:inline-flex"
+            className="hidden h-8 w-8 items-center justify-center rounded-sm border border-border text-muted transition-colors hover:border-cyan/60 hover:text-foreground sm:inline-flex"
           >
-            <GitHubIcon className="h-3.5 w-3.5" />
-            <span>GitHub</span>
+            <GitHubIcon className="h-4 w-4" />
           </a>
 
           <ThemeToggle />
@@ -166,15 +182,15 @@ export function Header() {
             aria-label={mobileOpen ? "Menü schließen" : "Menü öffnen"}
             aria-expanded={mobileOpen}
             aria-controls="mobile-nav"
-            className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-border text-muted transition-colors hover:border-primary/50 hover:text-foreground md:hidden"
+            className="inline-flex h-8 w-8 items-center justify-center rounded-sm border border-border text-muted transition-colors hover:text-foreground md:hidden"
           >
             <span className="sr-only">Menü</span>
             {mobileOpen ? (
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
               </svg>
             ) : (
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="2">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" strokeWidth="2">
                 <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />
               </svg>
             )}
@@ -184,42 +200,44 @@ export function Header() {
 
       {/* Mobile Nav */}
       {mobileOpen && (
-        <div id="mobile-nav" className="border-t border-border bg-background/95 backdrop-blur-2xl md:hidden">
-          <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4">
+        <div id="mobile-nav" className="border-t border-border bg-background p-4 md:hidden">
+          <div className="flex flex-col gap-3">
             <SearchBox onSubmit={() => setMobileOpen(false)} />
             <nav className="flex flex-col gap-1 text-sm font-medium" aria-label="Mobile Navigation">
               <PrimaryNavLinks
-                className="rounded-lg px-3 py-2 text-muted transition-all hover:bg-surface-hover hover:text-foreground"
+                className="rounded-sm px-2.5 py-2 text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
                 onNavigate={() => setMobileOpen(false)}
               />
-              {/* Tools-Links direkt im Mobile-Menu aufklappen */}
-              <div className="mt-1 border-t border-border/50 pt-2">
-                <p className="px-3 pb-1 font-mono text-[10px] uppercase tracking-wider text-muted">Tools</p>
+              <div className="mt-2 border-t border-border pt-2">
+                <p className="px-2.5 pb-1 font-mono text-[10px] uppercase tracking-wider text-muted">
+                  Research &amp; Tools
+                </p>
                 {[
-                  { href: "/verzeichnis", label: "KI-Modell-Register" },
-                  { href: "/ki-analyse", label: "KI-Analyse" },
-                  { href: "/audit", label: "Audit-Tools" },
-                  { href: "/tutorials", label: "Tutorials" },
+                  { href: "/verzeichnis", label: "KI-Modell-Register (Art. 53)" },
+                  { href: "/ki-analyse", label: "AI Research & Benchmarks" },
+                  { href: "/audit", label: "Risiko-Klassifikator" },
                   { href: "/publikationen", label: "Publikationen" },
+                  { href: "/quellen", label: "Quellenverzeichnis" },
+                  { href: "/tutorials", label: "Leitfäden" },
                 ].map((link) => (
                   <Link
                     key={link.href}
                     href={link.href}
                     onClick={() => setMobileOpen(false)}
-                    className="block rounded-lg px-3 py-2 text-muted transition-all hover:bg-surface-hover hover:text-foreground"
+                    className="block rounded-sm px-2.5 py-2 text-xs text-muted transition-colors hover:bg-surface-hover hover:text-foreground"
                   >
                     {link.label}
                   </Link>
                 ))}
               </div>
             </nav>
-            <div className="flex items-center gap-3">
+            <div className="mt-2 flex items-center gap-3 border-t border-border pt-3">
               <LanguageToggleButton />
               <a
                 href="https://github.com/OrhanHero/AIActEU"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-md border border-border px-2.5 py-1.5 font-mono text-xs text-muted hover:text-foreground"
+                className="inline-flex h-8 items-center gap-1.5 rounded-sm border border-border px-2.5 font-mono text-xs text-muted"
               >
                 <GitHubIcon className="h-3.5 w-3.5" />
                 GitHub

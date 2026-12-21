@@ -5,8 +5,10 @@ import { getTopTags, type Article } from "@/lib/articles";
 import { ArticleCard } from "./ArticleCard";
 
 function tagButtonClass(active: boolean) {
-  return `rounded-full border px-2.5 py-1 text-xs transition-colors ${
-    active ? "border-primary bg-primary text-primary-foreground" : "border-border text-muted hover:text-foreground"
+  return `rounded-sm border px-2.5 py-1 font-mono text-[11px] transition-colors ${
+    active
+      ? "border-foreground bg-foreground text-background font-semibold"
+      : "border-border bg-surface text-muted hover:border-foreground/40 hover:text-foreground"
   }`;
 }
 
@@ -19,9 +21,9 @@ export function CategoryArticleFilter({ articles }: { articles: Article[] }) {
 
   if (articles.length === 0) {
     return (
-      <p className="text-muted">
-        Noch keine Artikel in dieser Kategorie. Die automatisierte Ingestion-Pipeline (Phase 2)
-        befüllt diesen Bereich fortlaufend.
+      <p className="text-sm text-muted">
+        Noch keine Artikel in dieser Kategorie. Die automatisierte Ingestion-Pipeline befüllt
+        diesen Bereich fortlaufend.
       </p>
     );
   }
@@ -46,7 +48,7 @@ export function CategoryArticleFilter({ articles }: { articles: Article[] }) {
         </div>
       )}
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className="grid gap-x-8 gap-y-2 sm:grid-cols-2">
         {filtered.map((article) => (
           <ArticleCard key={article.slug} article={article} />
         ))}
