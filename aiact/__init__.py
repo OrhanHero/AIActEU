@@ -2,6 +2,13 @@
 
 from dataclasses import dataclass, field
 
+from aiact.evaluator import (
+    BenchmarkSuiteReport,
+    EvaluationScenario,
+    ScenarioEvaluationResult,
+    SMEEvaluationHarness,
+    default_sme_scenarios,
+)
 from aiact.gpai import GPAIAuditResult, GPAIEvaluator, GPAISpec
 from aiact.sbom import DatasetComponent, ModelSBOM, SBOMGenerator
 
@@ -51,7 +58,9 @@ class RiskClassifier:
 
 __all__ = [
     "AssessmentResult",
+    "BenchmarkSuiteReport",
     "DatasetComponent",
+    "EvaluationScenario",
     "GPAIAuditResult",
     "GPAIEvaluator",
     "GPAISpec",
@@ -59,5 +68,8 @@ __all__ = [
     "ModelSBOM",
     "RiskClassifier",
     "SBOMGenerator",
+    "ScenarioEvaluationResult",
+    "SMEEvaluationHarness",
+    "default_sme_scenarios",
 ]
 

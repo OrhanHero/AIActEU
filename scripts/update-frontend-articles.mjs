@@ -131,6 +131,14 @@ function cleanTitle(title) {
     seenSlugs.add(slug);
 
     let categorySlug = validCategorySlugs.has(item.categorySlug) ? item.categorySlug : "technisch";
+    const signalText = `${item.title} ${item.summary || ""}`.toLowerCase();
+    if (categorySlug === "technisch" || categorySlug === "breaking-news") {
+      if (/\b(eu ai act|verordnung|regulierung|datenschutz|abmahnung|export control|exportkontrolle|senate|gesetzgeber|dsgvo|compliance)\b/i.test(signalText)) {
+        categorySlug = "policy";
+      } else if (/\b(ai safety|alignment|human oversight|sabotage|red team|guardrail|killswitch|sicherheitsdrosselung)\b/i.test(signalText)) {
+        categorySlug = "safety";
+      }
+    }
     const tags = item.tags && item.tags.length > 0 ? item.tags : deriveTags(item.title, item.summary, item.sourceName);
 
     const cleanedTitle = cleanTitle(item.title);
@@ -188,9 +196,48 @@ function cleanTitle(title) {
     }
   }
 
-  // featuredArticles zuerst: die Hero-Sektion der Startseite liest
-  // getBreakingArticles()[0], also den ersten Eintrag dieses Arrays.
-  const finalArticles = [...featuredArticles, ...processedArticles].slice(0, 60);
+  // Ausgewogene Auswahl bis 72 Artikel: zuerst kuratierte Hauptstories, danach
+  // bis zu 8 neueste Artikel pro Kernkategorie, schliesslich Auffuellen mit den
+  // insgesamt neuesten Artikeln (ohne Duplikate).
+  const targetLimit = 72;
+  const perCategoryCap = 8;
+  const coreCategories = [
+    "policy",
+    "safety",
+    "research",
+    "hardware",
+    "business",
+    "technisch",
+    "breaking-news",
+    "tools",
+  ];
+  const finalArticles = [...featuredArticles];
+  const pickedSlugs = new Set(finalArticles.map((a) => a.slug));
+
+  for (const cat of coreCategories) {
+    let addedForCat = 0;
+    for (const article of processedArticles) {
+      if (finalArticles.length >= targetLimit || addedForCat >= perCategoryCap) break;
+      if (pickedSlugs.has(article.slug) || article.categorySlug !== cat) continue;
+      finalArticles.push(article);
+      pickedSlugs.add(article.slug);
+      addedForCat++;
+    }
+  }
+
+  for (const article of processedArticles) {
+    if (finalArticles.length >= targetLimit) break;
+    if (pickedSlugs.has(article.slug)) continue;
+    finalArticles.push(article);
+    pickedSlugs.add(article.slug);
+  }
+
+  finalArticles.sort((a, b) => {
+    const aFeat = featuredArticles.some((f) => f.slug === a.slug) ? 1 : 0;
+    const bFeat = featuredArticles.some((f) => f.slug === b.slug) ? 1 : 0;
+    if (aFeat !== bFeat) return bFeat - aFeat;
+    return a.publishedAt < b.publishedAt ? 1 : a.publishedAt > b.publishedAt ? -1 : 0;
+  });
 
   const fileContent = `import { categories, type Category } from "./categories";
 

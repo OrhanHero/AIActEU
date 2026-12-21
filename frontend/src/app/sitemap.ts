@@ -10,6 +10,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "",
     "/kategorien",
     "/compliance",
+    "/forschung",
     "/ueber-uns",
     "/impressum",
     "/datenschutz",

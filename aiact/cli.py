@@ -4,7 +4,15 @@ import argparse
 import json
 from pathlib import Path
 
-from aiact import DatasetComponent, GPAIEvaluator, GPAISpec, ModelProfile, RiskClassifier, SBOMGenerator
+from aiact import (
+    DatasetComponent,
+    GPAIEvaluator,
+    GPAISpec,
+    ModelProfile,
+    RiskClassifier,
+    SBOMGenerator,
+    SMEEvaluationHarness,
+)
 
 
 def main() -> None:
@@ -16,6 +24,11 @@ def main() -> None:
     )
     parser.add_argument(
         "--evaluate-gpai", action="store_true", help="Evaluate General-Purpose AI model obligations"
+    )
+    parser.add_argument(
+        "--run-sme-eval",
+        action="store_true",
+        help="Run reproducible SME & advisory EU AI Act evaluation suite (Scenarios A-D)",
     )
     args = parser.parse_args()
 
@@ -68,6 +81,9 @@ def main() -> None:
             "missing_obligations": res_gpai.missing_obligations,
             "applicable_articles": res_gpai.applicable_articles,
         }
+
+    elif args.run_sme_eval:
+        report = SMEEvaluationHarness().run().to_dict()
 
     else:
         domain = config_data.get("domain", "general")

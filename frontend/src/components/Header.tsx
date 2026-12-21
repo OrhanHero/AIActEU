@@ -101,6 +101,7 @@ export function Header() {
   const { t } = useLanguage();
 
   const primaryLinks = [
+    { href: "/forschung", label: "Forschung" },
     { href: "/compliance", label: "Compliance" },
     { href: "/kategorien", label: "Themen" },
     { href: "/ueber-uns", label: t("navUeberUns") },
@@ -162,6 +163,7 @@ export function Header() {
             <SearchBox onSubmit={() => setMobileOpen(false)} />
             <nav className="flex flex-col gap-1 text-sm" aria-label="Mobile Navigation">
               {[
+                { href: "/forschung", label: "Forschung & Methodik" },
                 { href: "/compliance", label: "Compliance Center" },
                 { href: "/verzeichnis", label: "Modell-Register" },
                 { href: "/ki-analyse", label: "Benchmarks & KI-Analyse" },

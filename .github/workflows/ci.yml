@@ -2,9 +2,9 @@ name: CI Pipeline
 
 on:
   push:
-    branches: [ "main" ]
+    branches: [ "main", "GoogleAntigravityIDE" ]
   pull_request:
-    branches: [ "main" ]
+    branches: [ "main", "GoogleAntigravityIDE" ]
 
 jobs:
   lint-and-test:
@@ -37,4 +37,9 @@ jobs:
 
       - name: Run Test Suite
         run: |
-          if [ -d "tests" ]; then pytest tests/ -v; else echo "No tests folder configured yet."; fi
+          pytest tests/ -v
+
+      - name: Run Reproducible SME Evaluation Harness
+        run: |
+          python -m aiact.cli --run-sme-eval --output sme-eval-report.json
+          cat sme-eval-report.json

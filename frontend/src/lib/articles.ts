@@ -148,43 +148,10 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "meta-muse-glimmer-1-5-neues-offenes-ki-modell-fur-coding",
-    "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
-    "summary": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Meta AI",
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-20",
-    "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
-  },
-  {
-    "slug": "siri-apple-sucht-forscher-fur-ki-agenten-auf-dem-iphone",
-    "title": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
-    "summary": "Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (Siri, Apple)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
-    "publishedAt": "2026-12-20",
-    "aiGenerated": false,
-    "humanReviewed": false,
-    "editorsPick": true,
-    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
-  },
-  {
     "slug": "epstein-akten-ki-setzt-182-geschredderte-dokumente-zusammen",
     "title": "Epstein-Akten: KI setzt 182 geschredderte Dokumente zusammen",
     "summary": "Ein Student hat per KI 182 geschredderte Dokumente von Jeffrey Epsteins Privatinsel rekonstruiert. Grundlage waren FBI-Fotos der Schnipsel. (KI, Datenschutz)",
-    "categorySlug": "breaking-news",
+    "categorySlug": "policy",
     "tags": [
       "KI News"
     ],
@@ -247,6 +214,83 @@ export const articles: Article[] = [
     "sourceName": "TechCrunch – Artificial Intelligence",
     "sourceUrl": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
     "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "meta-muse-glimmer-1-5-neues-offenes-ki-modell-fur-coding",
+    "title": "Meta Muse Glimmer 1.5: Neues offenes KI-Modell für Coding",
+    "summary": "Metas neues KI-Modell Muse Glimmer 1.5 läuft lokal und überzeugt beim Coden. Bei reinem Faktenwissen zeigt es jedoch Schwächen.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Meta AI",
+      "EU AI Act"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Meta-Muse-Glimmer-1-5-Neues-offenes-KI-Modell-fuer-Coding-11567304.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "siri-apple-sucht-forscher-fur-ki-agenten-auf-dem-iphone",
+    "title": "Siri: Apple sucht Forscher für KI-Agenten auf dem iPhone",
+    "summary": "Apple entwickelt offenbar KI-Agenten, die Aufgaben direkt auf dem iPhone erledigen. (Siri, Apple)",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "Golem.de",
+    "sourceUrl": "https://www.golem.de/news/siri-apple-sucht-forscher-fuer-ki-agenten-auf-dem-iphone-2612-216584.html",
+    "publishedAt": "2026-12-20",
+    "aiGenerated": false,
+    "humanReviewed": false,
+    "editorsPick": true,
+    "editorsNote": "Sehr relevante Entwicklung für das europäische KI-Ökosystem – direkte Leseempfehlung."
+  },
+  {
+    "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
+    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+    "categorySlug": "business",
+    "tags": [
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "categorySlug": "business",
+    "tags": [
+      "Anthropic",
+      "AI Safety",
+      "Hardware"
+    ],
+    "sourceName": "TechCrunch – Artificial Intelligence",
+    "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+    "publishedAt": "2026-12-19",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "patterns-for-building-persistent-agents",
+    "title": "Patterns for building persistent agents",
+    "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
+    "categorySlug": "technisch",
+    "tags": [
+      "Agentic AI"
+    ],
+    "sourceName": "LangChain Blog",
+    "sourceUrl": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
+    "publishedAt": "2026-12-19",
     "aiGenerated": false,
     "humanReviewed": false
   },
@@ -324,20 +368,6 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "patterns-for-building-persistent-agents",
-    "title": "Patterns for building persistent agents",
-    "summary": "Six patterns for building persistent agents with LangSmith Managed Agents, each with the code to set it up.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/patterns-for-building-persistent-agents",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
     "slug": "ios-27-4-siri-ai-konnte-auf-den-homepod-kommen",
     "title": "iOS 27.4: Siri AI könnte auf den HomePod kommen",
     "summary": "Der Code der ersten Beta von iOS 27.4 deutet auf Siri AI auf dem Homepod und acht neue Sprachen für Apple Intelligence hin. (iOS, Apple)",
@@ -410,90 +440,60 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-an",
-    "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-    "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-    "categorySlug": "business",
+    "slug": "why-europe-s-search-data-sharing-mandate-puts-users-privacy-at-risk",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "summary": "Machine Intelligence",
+    "categorySlug": "research",
     "tags": [
+      "Google DeepMind",
+      "EU AI Act",
       "Hardware"
     ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-    "publishedAt": "2026-12-19",
+    "sourceName": "Google Research Blog",
+    "sourceUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
-    "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-    "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+    "slug": "mathematical-proof-discovery-with-gemini",
+    "title": "Mathematical proof discovery with Gemini",
+    "summary": "Algorithms & Theory",
+    "categorySlug": "research",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Google Research Blog",
+    "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
+    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+    "summary": "Health & Bioscience",
+    "categorySlug": "research",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Google Research Blog",
+    "sourceUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-apocalypse",
+    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
     "categorySlug": "business",
     "tags": [
-      "Anthropic",
       "AI Safety",
       "Hardware"
     ],
     "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-    "publishedAt": "2026-12-19",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-ohne-cloud-agenten-fotobearbeitung-gro-e-llms-jetzt-lokal-ohne-abo",
-    "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
-    "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "Agentic AI",
-      "Hardware"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "faktencheck-neues-openai-modell-astra-erkennt-geschriebenes-ohne-es-zu-sehen",
-    "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
-    "summary": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "llms-aus-europa-mistral-ist-mit-beeindruckenden-modellen-wieder-da",
-    "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
-    "summary": "Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "EU AI Act"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-update-deep-dive-sprechende-ki-agenten-verandern-den-kundenservice",
-    "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
-    "summary": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "OpenAI",
-      "Agentic AI"
-    ],
-    "sourceName": "Heise Online",
-    "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
     "publishedAt": "2026-12-18",
     "aiGenerated": false,
     "humanReviewed": false
@@ -599,6 +599,110 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
+    "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "NVIDIA",
+      "Hugging Face"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-co",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face",
+      "Agentic AI"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "multi-cluster-is-where-you-start-not-where-you-end-up",
+    "title": "Multi-cluster is where you start, not where you end up",
+    "summary": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+    "categorySlug": "tools",
+    "tags": [
+      "NVIDIA",
+      "EU AI Act"
+    ],
+    "sourceName": "Together AI Blog",
+    "sourceUrl": "https://www.together.ai/blog/multi-cluster-fine-tuning",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-ohne-cloud-agenten-fotobearbeitung-gro-e-llms-jetzt-lokal-ohne-abo",
+    "title": "KI ohne Cloud: Agenten, Fotobearbeitung & große LLMs jetzt lokal & ohne Abo",
+    "summary": "Welche Hardware reicht für lokale KI? Wir zeigen den Einstieg und testen große Sprachmodelle, Bild-KI und Agenten.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "Agentic AI",
+      "Hardware"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/bestenlisten/ratgeber/ki-ohne-cloud-agenten-fotobearbeitung-und-grosse-llms-jetzt-lokal-und-ohne-abo/dc486xv?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "faktencheck-neues-openai-modell-astra-erkennt-geschriebenes-ohne-es-zu-sehen",
+    "title": "Faktencheck: Neues OpenAI-Modell Astra erkennt Geschriebenes, ohne es zu sehen",
+    "summary": "Astra 6.3 soll Handgeschriebenes erkennen, Handy-PINs erraten, Würfel im Becher simulieren und vieles mehr. Wir haben die Clips reproduziert und gefactcheckt.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI",
+      "EU AI Act"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/Faktencheck-Neues-OpenAI-Modell-Astra-erkennt-Geschriebenes-ohne-es-zu-sehen-11566492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "llms-aus-europa-mistral-ist-mit-beeindruckenden-modellen-wieder-da",
+    "title": "LLMs aus Europa: Mistral ist mit beeindruckenden Modellen wieder da",
+    "summary": "Mistral hat die Preview seiner neuen NemoChonk-Modelle veröffentlicht, die neben Texten auch Bilder verarbeiten.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/LLMs-aus-Europa-Die-neuen-Mistral-Modelle-koennen-mit-der-Konkurrenz-mithalten-11565950.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "ki-update-deep-dive-sprechende-ki-agenten-verandern-den-kundenservice",
+    "title": "KI-Update Deep-Dive: Sprechende KI-Agenten verändern den Kundenservice",
+    "summary": "Natürlichere Gespräche, schnellere Antworten: Parloa und OpenAI wollen gemeinsam KI im Kundenservice verbessern.",
+    "categorySlug": "breaking-news",
+    "tags": [
+      "OpenAI",
+      "Agentic AI"
+    ],
+    "sourceName": "Heise Online",
+    "sourceUrl": "https://www.heise.de/news/KI-Update-Deep-Dive-Sprechende-KI-Agenten-veraendern-den-Kundenservice-11555608.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+    "publishedAt": "2026-12-18",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
     "slug": "understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-age",
     "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
     "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon Cl",
@@ -641,36 +745,6 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "arabic-asr-with-nvidia-nemotron-3-5-transcribe-why-the-prompt-language-matters",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "tools",
-    "tags": [
-      "NVIDIA",
-      "Hugging Face"
-    ],
-    "sourceName": "Hugging Face Blog",
-    "sourceUrl": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "the-finest-qwen4-harness-adapters-a-single-lora-adapter-for-efficient-agentic-co",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "tools",
-    "tags": [
-      "Hugging Face",
-      "Agentic AI"
-    ],
-    "sourceName": "Hugging Face Blog",
-    "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
     "slug": "raven-1-a-model-for-evaluating-agent-trajectories",
     "title": "raven-1: a model for evaluating agent trajectories",
     "summary": "raven-1 evaluates agent trajectories spanning millions of tokens at 90% of Opus 5.5's accuracy for 450x less, and points to the evidence behind each answer.",
@@ -686,265 +760,362 @@ export const articles: Article[] = [
     "humanReviewed": false
   },
   {
-    "slug": "agents-are-going-async",
-    "title": "Agents Are Going Async",
-    "summary": "Async subagents let an agent stay responsive while background workers run long tasks. How the orchestrator, notifications and approvals work in Deep Agents.",
-    "categorySlug": "technisch",
+    "slug": "these-10-charts-show-what-changed-in-ai-in-2026",
+    "title": "These 10 charts show what changed in AI in 2026",
+    "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c",
+    "categorySlug": "research",
     "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/agents-are-going-async",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "building-persistent-agents",
-    "title": "Building Persistent Agents",
-    "summary": "Persistent agents work toward goals, stay always on, improve over time, and span teams and tools. Learn how to design, observe, and govern their behavior.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/building-persistent-agents",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "langsmith-tool-gateway-secure-governed-tool-use-for-agents",
-    "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-    "summary": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/langsmith-tool-gateway",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "new-context-engineering-challenges-in-late-2026",
-    "title": "New context engineering challenges in late 2026",
-    "summary": "LangChain CEO Harrison Chase shares insights into the biggest harness engineering challenges with the emergence of proactive agents.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/context-engineering-challenges-late-2026",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "why-managed-agents-are-the-next-big-thing-in-agent-building",
-    "title": "Why managed agents are the next big thing in agent building",
-    "summary": "Managed Agents gives developers a managed way to build, run, and deploy Deep Agents with built-in runtime, streaming, sandboxes, evals, memory, and auth.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI",
       "AI Safety"
     ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/why-managed-agents-are-the-next-big-thing-in-agent-building",
-    "publishedAt": "2026-12-18",
+    "sourceName": "MIT Technology Review – AI",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+    "publishedAt": "2026-12-17",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "how-we-optimized-browser-use-for-deep-agents",
-    "title": "How We Optimized Browser Use for Deep Agents",
-    "summary": "We compared seven browser toolsets for Deep Agents, picked Stagehand from Browserbase, and tuned it with LangSmith traces and evals. Here's what we learned.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI",
-      "AI Safety"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/how-we-optimized-browser-use-for-deep-agents",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "how-to-build-proactive-always-on-agents-with-the-schedules-sdk-in-managed-agents",
-    "title": "How to Build Proactive, Always-On Agents with the Schedules SDK in Managed Agents",
-    "summary": "Most proactive agents run on a simple cron. Learn what scheduled runs unlock, from memory to smart triage, and how to add them to Managed Agents.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/proactive-agents",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "everything-we-shipped-at-interrupt",
-    "title": "Everything we shipped at Interrupt",
-    "summary": "From autonomous debugging to one-line deploys, here's every product LangChain launched at Interrupt 2026 to help teams build, test, and ship agents in production.",
-    "categorySlug": "technisch",
-    "tags": [
-      "Agentic AI"
-    ],
-    "sourceName": "LangChain Blog",
-    "sourceUrl": "https://www.langchain.com/blog/interrupt-2026-overview",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "lego-2-x-4-steine-kombinationsmoglichkeiten-fur-elf-legosteine-ausgerechnet",
-    "title": "Lego-2-x-4-Steine: Kombinationsmöglichkeiten für elf Legosteine ausgerechnet",
-    "summary": "Ein Mathematiker hat nach 20 Jahren die Zahl der möglichen Kombinationen gefunden. Hochleistungrechner und KI haben geholfen. (Lego, KI)",
-    "categorySlug": "breaking-news",
-    "tags": [
-      "KI News"
-    ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/lego-2-x-4-steine-kombinationsmoeglichkeiten-fuer-elf-legosteine-ausgerechnet-2612-216558.html",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden",
-    "title": "KI-Exportkontrollen: Nvidia-Verwaltungsrat soll zu Chipschmuggel befragt werden",
-    "summary": "Nach Jensen Huang und dem US-Handelsminister soll sich auch der Verwaltungsrat von Nvidia zum Chipschmuggel äußern. (Nvidia, KI)",
-    "categorySlug": "breaking-news",
+    "slug": "into-the-omniverse-how-developers-turn-ideas-into-simulations-with-frontier-ai-a",
+    "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+    "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building appl",
+    "categorySlug": "hardware",
     "tags": [
       "NVIDIA",
-      "RAG",
-      "Hardware"
+      "Agentic AI"
     ],
-    "sourceName": "Golem.de",
-    "sourceUrl": "https://www.golem.de/news/ki-exportkontrollen-nvidia-verwaltungsrat-soll-zu-chipschmuggel-befragt-werden-2612-216556.html",
-    "publishedAt": "2026-12-18",
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+    "publishedAt": "2026-12-17",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "a16z-star-martin-casado-on-why-we-shouldn-t-fear-an-ai-security-apocalypse",
-    "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-    "categorySlug": "business",
-    "tags": [
-      "AI Safety",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removin",
-    "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-    "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-    "categorySlug": "business",
-    "tags": [
-      "Google DeepMind",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration",
-    "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-    "categorySlug": "business",
-    "tags": [
-      "Anthropic",
-      "AI Safety",
-      "Hardware"
-    ],
-    "sourceName": "TechCrunch – Artificial Intelligence",
-    "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "mistral-5-inkling-interaction-perplexity-for-engineering",
-    "title": "Mistral 5, Inkling Interaction, Perplexity for Engineering ‍",
+    "slug": "adding-segmentation-and-text-free-pointing-to-vllm-for-molmo-3",
+    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
     "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
-    "categorySlug": "breaking-news",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "publishedAt": "2026-12-17",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "granite-switch-4-1-2-augmenting-frontier-models-with-granite-switch",
+    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "publishedAt": "2026-12-17",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "mapping-the-ai-evaluation-ecosystem-expertise-access-and-openness",
+    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face",
+      "AI Safety"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "publishedAt": "2026-12-17",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "smolswarm-learning-to-collaborate-through-self-distillation",
+    "title": "SmolSwarm: learning to collaborate through self-distillation",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
+    "categorySlug": "tools",
+    "tags": [
+      "Hugging Face"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/smolswarm",
+    "publishedAt": "2026-12-17",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "aliexpress-outlines-corrective-measures-to-terminate-breaches-of-the-digital-ser",
+    "title": "AliExpress outlines corrective measures to terminate breaches of the Digital Services Act",
+    "summary": "The European Commission has accepted AliExpress’ action plan to remedy its infringements of the Digital Services Act (DSA). The action plan, submitted by AliExpress in October, focuses on remedying its infringements related to its risk assessment and mitigation obligations under ",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/aliexpress-outlines-corrective-measures-terminate-breaches-digital-services-act",
+    "publishedAt": "2026-12-16",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "guidelines-on-trusted-flaggers-under-the-digital-services-act",
+    "title": "Guidelines on trusted flaggers under the Digital Services Act",
+    "summary": "The guidelines on trusted flaggers under the Digital Services Act (DSA) support the effective functioning of the mechanism and reinforce its safeguards. The Guidelines and their two annexes are available at the bottom of the page in all EU official languages. Trusted flaggers are",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/library/guidelines-trusted-flaggers-under-digital-services-act",
+    "publishedAt": "2026-12-16",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "building-planetary-resilience-against-disease-outbreaks",
+    "title": "Building planetary resilience against disease outbreaks",
+    "summary": "Earth AI",
+    "categorySlug": "research",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Google Research Blog",
+    "sourceUrl": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "publishedAt": "2026-12-16",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "bots-have-taken-over-the-internet-the-data-confirms-it",
+    "title": "Bots have taken over the internet. The data confirms it",
+    "summary": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a k",
+    "categorySlug": "research",
     "tags": [
       "KI News"
     ],
-    "sourceName": "TLDR AI",
-    "sourceUrl": "https://tldr.tech/ai/2026-12-18",
-    "publishedAt": "2026-12-18",
+    "sourceName": "MIT Technology Review – AI",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+    "publishedAt": "2026-12-16",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "why-europe-s-search-data-sharing-mandate-puts-users-privacy-at-risk",
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "summary": "Machine Intelligence",
+    "slug": "modernizing-enterprise-infrastructure-for-ai",
+    "title": "Modernizing enterprise infrastructure for AI",
+    "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical sys",
     "categorySlug": "research",
     "tags": [
-      "Google DeepMind",
-      "EU AI Act",
+      "KI News"
+    ],
+    "sourceName": "MIT Technology Review – AI",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+    "publishedAt": "2026-12-16",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "making-data-security-an-advantage-in-the-ai-era",
+    "title": "Making data security an advantage in the AI era",
+    "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental c",
+    "categorySlug": "research",
+    "tags": [
+      "AI Safety",
       "Hardware"
     ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "publishedAt": "2026-12-18",
+    "sourceName": "MIT Technology Review – AI",
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+    "publishedAt": "2026-12-16",
     "aiGenerated": false,
     "humanReviewed": false
   },
   {
-    "slug": "mathematical-proof-discovery-with-gemini",
-    "title": "Mathematical proof discovery with Gemini",
-    "summary": "Algorithms & Theory",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
-    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-    "summary": "Health & Bioscience",
-    "categorySlug": "research",
-    "tags": [
-      "Google DeepMind"
-    ],
-    "sourceName": "Google Research Blog",
-    "sourceUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-    "publishedAt": "2026-12-18",
-    "aiGenerated": false,
-    "humanReviewed": false
-  },
-  {
-    "slug": "multi-cluster-is-where-you-start-not-where-you-end-up",
-    "title": "Multi-cluster is where you start, not where you end up",
-    "summary": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
+    "slug": "hugging-face-memo-series",
+    "title": "Hugging Face Memo Series",
+    "summary": "(Keine Zusammenfassung verfügbar – Originalquelle prüfen.)",
     "categorySlug": "tools",
+    "tags": [
+      "Hugging Face"
+    ],
+    "sourceName": "Hugging Face Blog",
+    "sourceUrl": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "publishedAt": "2026-12-16",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "what-should-companies-invest-in-when-ai-models-keep-getting-better",
+    "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+    "summary": "Editor’s note: This post is part of the Nemotron Labs blog series, which explores how the latest open models, datasets and training techniques help businesses build specialized AI systems and applications on NVIDIA platforms. Each post highlights practical ways to use an open sta",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+    "publishedAt": "2026-12-14",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "commission-designates-amazon-s-and-microsoft-s-cloud-services-under-the-digital-",
+    "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
+    "summary": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act baertal Tue, 12/08/2026 - 09:16 The European Commission has today designated the first gatekeepers for cloud computing services under the Digital Markets Act (DMA): Amazon, with respect to",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act",
+    "publishedAt": "2026-12-08",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "perplexity-computer-runs-on-nvidia-accelerated-computing-speeding-productivity-a",
+    "title": "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA",
+    "summary": "Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running NVIDIA accelerated computing and NVIDIA Nemotron open models. Inside NVIDIA, Perplexity’s agent platform helps teams work faster and more accurately by connecting internal kno",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
+      "Agentic AI"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+    "publishedAt": "2026-12-08",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "import-ai-484-semi-autonomous-ai-research-google-s-cell-llm-and-a-love-letter-fo",
+    "title": "Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a love letter for an AI",
+    "summary": "Who decides about the moon?",
+    "categorySlug": "policy",
+    "tags": [
+      "Google DeepMind"
+    ],
+    "sourceName": "Import AI (Jack Clark Newsletter)",
+    "sourceUrl": "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai",
+    "publishedAt": "2026-12-07",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "american-manufacturing-needs-you-nvidia-s-suppliers-say",
+    "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+    "summary": "In many ways, the new industrial revolution underway can seem like something from a distant future. Detailed simulations show how to build and operate a factory before the first construction shovel hits the dirt. Robotics working alongside people on factory floors are making ever",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+    "publishedAt": "2026-12-07",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "nvidia-open-models-invite-researchers-to-break-ground-across-fields",
+    "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+    "summary": "Researchers are best equipped to solve the problems that have long stumped their fields. At NeurIPS, one of the world’s top machine learning conferences, NVIDIA is equipping researchers with open models they can own and adapt to tackle those challenges. The conference takes place",
+    "categorySlug": "hardware",
     "tags": [
       "NVIDIA",
       "EU AI Act"
     ],
-    "sourceName": "Together AI Blog",
-    "sourceUrl": "https://www.together.ai/blog/multi-cluster-fine-tuning",
-    "publishedAt": "2026-12-18",
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+    "publishedAt": "2026-12-07",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "call-for-evidence-on-the-digital-services-act-evaluation",
+    "title": "Call for evidence on the Digital Services Act evaluation",
+    "summary": "Opening: 04 December 2026 Closing: 22 January 2027 The Commission is seeking input for the evaluation of the Digital Services Act (DSA). This will help assess the extent to which the DSA has met its objectives and remains fit for purpose in ensuring a safe, predictable and trustw",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act",
+      "AI Safety"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/call-evidence-digital-services-act-evaluation",
+    "publishedAt": "2026-12-04",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "nvidia-s-gilad-shainer-the-network-connects-racks-of-servers-into-one-computer",
+    "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+    "summary": "When Gilad Shainer, senior vice president of networking at NVIDIA, looks at all the components of a super intelligence (SI) factory — from servers, CPUs, GPUs and LPUs to DPUs, NICs and switches — he sees one thing. “I see a single unit of computing,” he said Thursday in a spotli",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+    "publishedAt": "2026-12-03",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "light-switch-to-dimmer-nvidia-s-vladimir-troy-and-warren-barkley-on-data-centers",
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "summary": "The grid is built for rush hour. Traditional data centers work like a light switch, said Warren Barkley, vice president of super intelligence (SI) factories at NVIDIA: on or off. The next generation can work more like a dimmer, easing demand when the grid is under strain and incr",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "publishedAt": "2026-12-03",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "nvidia-s-sam-stanwyck-super-intelligence-simulation-and-error-correction-breakth",
+    "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+    "summary": "Accelerated computing is helping close the gap between today’s quantum processors and machines that can solve some of science’s hardest problems. At NVIDIA GTC Washington, D.C. on Wednesday, Sam Stanwyck, director of quantum product at NVIDIA, outlined progress on two fronts: bui",
+    "categorySlug": "hardware",
+    "tags": [
+      "NVIDIA",
+      "Hardware"
+    ],
+    "sourceName": "NVIDIA AI Blog",
+    "sourceUrl": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+    "publishedAt": "2026-12-03",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "eu-ban-on-ai-nudification-apps-starts-to-apply",
+    "title": "EU ban on AI ‘nudification' apps starts to apply",
+    "summary": "From 2 December 2026, the EU's Artificial Intelligence (AI) Act applies to AI systems that generate non-consensual sexually explicit and intimate content, including ‘nudification' apps, and child sexual abuse material. Such AI systems cannot be placed on the market of the Europea",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act",
+      "Hardware"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply",
+    "publishedAt": "2026-12-02",
+    "aiGenerated": false,
+    "humanReviewed": false
+  },
+  {
+    "slug": "consultation-on-the-draft-guidelines-on-prohibited-practices-for-ai-systems-gene",
+    "title": "Consultation on the draft guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material",
+    "summary": "Opening: 02 December 2026 Closing: 08 January 2027 The Commission is collecting feedback on a draft addendum to the guidelines on prohibited practices for AI systems generating non-consensual intimate material and child sexual abuse material. These concern the two prohibitions in",
+    "categorySlug": "policy",
+    "tags": [
+      "EU AI Act"
+    ],
+    "sourceName": "EU Digital Strategy – News",
+    "sourceUrl": "https://digital-strategy.ec.europa.eu/en/consultations/consultation-draft-guidelines-prohibited-practices-ai-systems-generating-non-consensual-intimate",
+    "publishedAt": "2026-12-02",
     "aiGenerated": false,
     "humanReviewed": false
   }

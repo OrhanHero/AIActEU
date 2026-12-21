@@ -28,6 +28,7 @@ export function Footer() {
         <div className="lg:col-span-2">
           <h3 className="mb-3 text-xs font-semibold text-foreground">Plattform</h3>
           <ul className="flex flex-col gap-2 text-xs">
+            <li><Link href="/forschung" className="hover:text-foreground">Forschung &amp; Methodik</Link></li>
             <li><Link href="/compliance" className="hover:text-foreground">Compliance Center</Link></li>
             <li><Link href="/verzeichnis" className="hover:text-foreground">Modell-Register</Link></li>
             <li><Link href="/ki-analyse" className="hover:text-foreground">Benchmarks</Link></li>

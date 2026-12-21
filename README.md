@@ -7,7 +7,7 @@
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
-> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md) · **Citation Metadata**: [`CITATION.cff`](CITATION.cff) · **Governance**: [`COMPLIANCE.md`](COMPLIANCE.md) · [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md)
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Page**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](docs/RESEARCH_METHODOLOGY.md) · **Citation Metadata**: [`CITATION.cff`](CITATION.cff) · **Governance**: [`COMPLIANCE.md`](COMPLIANCE.md) · [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md)
 
 ---
 
@@ -82,12 +82,13 @@ source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
 ```
 
-Run the CLI audit check, GPAI evaluation, or AI-SBOM generator:
+Run the CLI audit check, GPAI evaluation, AI-SBOM generator, or reproducible SME & advisory evaluation harness (Scenarios A–D):
 
 ```bash
 aiact-check --output report.json
 aiact-check --evaluate-gpai --output gpai-report.json
 aiact-check --generate-sbom --output sbom.json
+aiact-check --run-sme-eval --output sme-eval-report.json
 ```
 
 Use the Python API directly:
@@ -135,7 +136,7 @@ npm run build
 - [x] General-Purpose AI (GPAI) Article 53 transparency register & AI-SBOM generator
 - [x] Automated primary-source verification & Art. 50 transparency labeling pipeline (`aiacteu.de`)
 - [x] Role-based EU AI Act Compliance Center (*Provider* vs. *Deployer*) & statutory deadline monitor
-- [ ] Structured evaluation harness for comparing prompting strategies and agentic workflows on SME & tax-advisory compliance tasks
+- [x] Structured evaluation harness (`aiact/evaluator.py`, `--run-sme-eval`) for comparing EU AI Act classifications across SME & tax-advisory reference scenarios (Scenarios A–D)
 - [ ] Empirical benchmark dataset for traceability, citation accuracy, and hallucination rates across frontier and open-weight LLMs
 - [ ] Standardized SME/advisory compliance templates (Annex IV technical documentation & Art. 27 FRIA checklists)
 

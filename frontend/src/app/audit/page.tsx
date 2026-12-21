@@ -255,15 +255,15 @@ export default function AuditPage() {
                 </label>
 
                 {biometricIdentification && (
-                  <label className="flex items-center justify-between rounded-sm border border-rose-500/30 bg-rose-950/20 p-3">
+                  <label className="flex items-center justify-between rounded-sm border border-rose-500/40 bg-rose-50 dark:bg-rose-950/20 p-3">
                     <div>
-                      <span className="font-semibold text-rose-300">Öffentlich zugänglicher Raum</span>
-                      <p className="text-xs text-rose-200/70">Wird das System im öffentlichen Raum eingesetzt (Gefahr Art. 5 Verbot)?</p>
+                      <span className="font-semibold text-rose-700 dark:text-rose-300">Öffentlich zugänglicher Raum</span>
+                      <p className="text-xs text-rose-700/80 dark:text-rose-200/70">Wird das System im öffentlichen Raum eingesetzt (Gefahr Art. 5 Verbot)?</p>
                     </div>
                     <input
                       type="checkbox"checked={publicSpaceDeployment}
                       onChange={(e) => setPublicSpaceDeployment(e.target.checked)}
-                      className="h-5 w-5 accent-rose-500"
+                      className="h-5 w-5 accent-rose-600"
                     />
                   </label>
                 )}
@@ -294,22 +294,22 @@ export default function AuditPage() {
               {/* Risk Badge Card */}
               <div className={`mt-4 rounded-sm border p-5 ${
                 riskColor === "rose"
-                  ? "border-rose-500/50 bg-rose-950/30"
+                  ? "border-rose-500/40 bg-rose-50 dark:bg-rose-950/30"
                   : riskColor === "amber"
-                  ? "border-amber-500/50 bg-amber-950/30"
+                  ? "border-amber-500/40 bg-amber-50 dark:bg-amber-950/30"
                   : riskColor === "blue"
-                  ? "border-blue-500/50 bg-blue-950/30"
-                  : "border-emerald-500/50 bg-emerald-950/30"
+                  ? "border-blue-500/40 bg-blue-50 dark:bg-blue-950/30"
+                  : "border-emerald-500/40 bg-emerald-50 dark:bg-emerald-950/30"
               }`}>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-muted">Ermittelter Risiko-Tier</span>
                 <p className={`mt-1 font-serif-heading text-2xl font-black ${
                   riskColor === "rose"
-                    ? "text-rose-400"
+                    ? "text-rose-700 dark:text-rose-400"
                     : riskColor === "amber"
-                    ? "text-amber-400"
+                    ? "text-amber-700 dark:text-amber-400"
                     : riskColor === "blue"
-                    ? "text-blue-400"
-                    : "text-emerald-400"
+                    ? "text-blue-700 dark:text-blue-400"
+                    : "text-emerald-700 dark:text-emerald-400"
                 }`}>
                   {riskTier}
                 </p>

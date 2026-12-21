@@ -150,14 +150,12 @@ export default function Home() {
               Strukturierte Übersichten und Evaluierungs-Frameworks für Entwickler, KMU und Kanzleien.
             </p>
           </div>
-          <a
-            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/RESEARCH_METHODOLOGY.md"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            href="/forschung"
             className="text-sm font-medium text-foreground hover:text-cyan"
           >
-            Research Methodology (GitHub) ↗
-          </a>
+            Forschung &amp; Methodik →
+          </Link>
         </div>
 
         <div className="grid gap-6 md:grid-cols-3">
