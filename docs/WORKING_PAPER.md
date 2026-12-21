@@ -46,6 +46,14 @@ From a business-administration perspective (*Steuerberatung*, *Controlling*, *Un
 | **Limited / Transparency** (`limited_transparency`) | Title IV, Article 50 | Client-facing chatbots, tax-update briefing generators, management reporting drafts, synthetic media | Clear interaction disclosure & machine-readable labeling |
 | **Minimal** (`minimal`) | Title IV / Recital 94 | Deterministic invoice OCR with manual approval, classical cashflow forecasting, spam filtering, predictive maintenance | No additional high-risk conformity duties |
 
+### 2.1 Related Work & Literature Context
+
+The research design of **AIActEU** builds on three converging strands of peer-reviewed literature and international governance standards (full BibTeX archive in [`docs/references.bib`](references.bib)):
+
+* **EU AI Act Governance, Risk Classification & AI Documentation**: Early legal analyses by Veale & Zuiderveen Borgesius (2021) identified core structural ambiguities in the AI Act's horizontal risk-tier architecture, while Mökander et al. (2022) established auditing and post-market monitoring as operational backbones of conformity assessments. Laux et al. (2024) critically distinguish institutional trustworthiness from statutory risk acceptability, and Novelli et al. (2024) propose granular risk-assessment models moving beyond static Annex III checklists. Addressing foundation models specifically, Hacker et al. (2023) analyze regulatory allocation across value chains for large generative AI systems. On the engineering side, documentation standards pioneered by Mitchell et al. (2019) (*Model Cards*) and Gebru et al. (2021) (*Datasheets for Datasets*) inform AIActEU's AI-SBOM artifact model, complemented by the governance pattern catalogue of Lu et al. (2024) and institutional standards NIST AI RMF 1.0 / AI 600-1 (NIST, 2023, 2024) and ISO/IEC 42001 (2023). AIActEU addresses the practical **operationalization gap for SMEs and tax/management advisory practices** lacking dedicated legal engineering teams.
+* **Legal NLP Benchmarking & Hallucination Risk**: Guha et al. (2023) demonstrate with *LegalBench* that legal reasoning performance across LLMs varies sharply by task type (issue-spotting, rule-application, interpretation) rather than correlating linearly with general benchmarks. Complementary empirical work by Dahl et al. (2024) (*Large Legal Fictions*) quantifies pervasive legal hallucinations and fabricated statutory citations in general-purpose LLMs. These findings directly motivate **AIActEU's dual metric design** — combining risk-tier Macro-F1 with set-level article Jaccard similarity and containment — rather than relying on recall-only scoring that masks over-citation or hallucinated articles.
+* **Prompting Strategies, RAG Grounding & Agentic Self-Verification**: To ground LLM outputs in authoritative primary law and mitigate unverified claims, Lewis et al. (2020) introduced *Retrieval-Augmented Generation (RAG)*, which motivates AIActEU's `rag_grounded` statutory digest strategy. Stepwise reasoning and tool-augmented workflows established by Wei et al. (2022) (*Chain-of-Thought*), Yao et al. (2023) (*ReAct*), Shinn et al. (2023) (*Reflexion*), and Madaan et al. (2023) (*Self-Refine*) directly underpin the `agentic_verifier` two-pass strategy designed to catch false-positive *high-risk* over-classifications on `minimal` control cases and Article 6(3) derogation edge cases.
+
 ---
 
 ## 3. Research Questions & Methodological Design
@@ -141,11 +149,37 @@ python -m aiact.cli --run-benchmark \
 
 ## 8. References
 
+A complete machine-readable BibTeX bibliography of all 20 verified entries is provided in [`docs/references.bib`](references.bib).
+
+### Primary Regulation, Frameworks & Standards
 1. European Parliament & Council (2024). *Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)*. Official Journal of the European Union. [EUR-Lex CELEX:32024R1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj).
-2. European Commission / EU AI Office (2025–2026). *General-Purpose AI Code of Practice & Transparency Labelling Guidelines*. [digital-strategy.ec.europa.eu](https://digital-strategy.ec.europa.eu/en/policies/ai-office).
-3. National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. [NIST AI 100-1](https://doi.org/10.6028/NIST.AI.100-1).
-4. ISO/IEC (2023). *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*.
-5. Kahraman, O. (2026). *AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance* (Version 1.0.1). Zenodo. [doi:10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316). ORCID: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562). [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU).
+2. National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*. NIST AI 100-1. [doi:10.6028/NIST.AI.100-1](https://doi.org/10.6028/NIST.AI.100-1).
+3. National Institute of Standards and Technology (NIST) (2024). *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1. [doi:10.6028/NIST.AI.600-1](https://doi.org/10.6028/NIST.AI.600-1).
+4. ISO/IEC (2023). *ISO/IEC 42001:2023 — Information technology — Artificial intelligence — Management system*. International Organization for Standardization.
+
+### EU AI Act Governance, Risk Classification & Documentation
+5. Veale, M., & Zuiderveen Borgesius, F. (2021). *Demystifying the Draft EU Artificial Intelligence Act — Analysing the good, the bad, and the unclear elements of the proposed approach*. Computer Law Review International, 22(4), 97–112. [doi:10.9785/cri-2021-220402](https://doi.org/10.9785/cri-2021-220402).
+6. Mökander, J., Axente, M., Casolari, F., & Floridi, L. (2022). *Conformity Assessments and Post-market Monitoring: A Guide to the Role of Auditing in the Proposed European AI Regulation*. Minds and Machines, 32(2), 241–268. [doi:10.1007/s11023-021-09577-4](https://doi.org/10.1007/s11023-021-09577-4).
+7. Laux, J., Wachter, S., & Mittelstadt, B. (2024). *Trustworthy artificial intelligence and the European Union AI Act: On the conflation of trustworthiness and acceptability of risk*. Regulation & Governance, 18(1), 3–32. [doi:10.1111/rego.12512](https://doi.org/10.1111/rego.12512).
+8. Novelli, C., Casolari, F., Rotolo, A., Taddeo, M., & Floridi, L. (2024). *Taking AI risks seriously: a new assessment model for the AI Act*. AI & Society, 39(5), 2493–2497. [doi:10.1007/s00146-023-01723-z](https://doi.org/10.1007/s00146-023-01723-z).
+9. Hacker, P., Engel, A., & Mauer, M. (2023). *Regulating ChatGPT and other Large Generative AI Models*. Proceedings of the 2023 ACM Conference on Fairness, Accountability, and Transparency (FAccT '23), 1112–1123. [doi:10.1145/3593013.3594067](https://doi.org/10.1145/3593013.3594067).
+10. Lu, Q., Zhu, L., Xu, X., Whittle, J., Zowghi, D., & Jacquet, A. (2024). *Responsible AI Pattern Catalogue: A Collection of Best Practices for AI Governance and Engineering*. ACM Computing Surveys, 56(7). [doi:10.1145/3626234](https://doi.org/10.1145/3626234).
+11. Mitchell, M., Wu, S., Zaldivar, A., Barnes, P., Vasserman, L., et al. (2019). *Model Cards for Model Reporting*. Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT* '19), 220–229. [doi:10.1145/3287560.3287596](https://doi.org/10.1145/3287560.3287596).
+12. Gebru, T., Morgenstern, J., Vecchione, B., Vaughan, J. W., Wallach, H., et al. (2021). *Datasheets for Datasets*. Communications of the ACM, 64(12), 86–92. [doi:10.1145/3458723](https://doi.org/10.1145/3458723).
+
+### Legal NLP Benchmarking & Hallucination Risk
+13. Guha, N., Nyarko, J., Ho, D. E., Ré, C., Chilton, A., et al. (2023). *LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in Large Language Models*. Advances in Neural Information Processing Systems (NeurIPS 2023), 36, 44123–44279. [doi:10.52202/075280-1915](https://doi.org/10.52202/075280-1915).
+14. Dahl, M., Magesh, V., Suzgun, M., & Ho, D. E. (2024). *Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models*. Journal of Legal Analysis, 16(1), 64–93. [doi:10.1093/jla/laae003](https://doi.org/10.1093/jla/laae003).
+
+### Prompting Strategies, RAG & Agentic Self-Verification
+15. Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., et al. (2020). *Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks*. Advances in Neural Information Processing Systems (NeurIPS 2020), 33, 9459–9474. [arXiv:2005.11401](https://arxiv.org/abs/2005.11401).
+16. Wei, J., Wang, X., Schuurmans, D., Bosma, M., Ichter, B., et al. (2022). *Chain-of-Thought Prompting Elicits Reasoning in Large Language Models*. Advances in Neural Information Processing Systems (NeurIPS 2022), 35, 24824–24837. [doi:10.52202/068431-1800](https://doi.org/10.52202/068431-1800).
+17. Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., & Cao, Y. (2023). *ReAct: Synergizing Reasoning and Acting in Language Models*. ICLR 2023 / arXiv:2210.03629. [arXiv:2210.03629](https://arxiv.org/abs/2210.03629).
+18. Shinn, N., Cassano, F., Berman, E., Gopinath, A., Narasimhan, K., & Yao, S. (2023). *Reflexion: Language Agents with Verbal Reinforcement Learning*. NeurIPS 2023 / arXiv:2303.11366. [arXiv:2303.11366](https://arxiv.org/abs/2303.11366).
+19. Madaan, A., Tandon, N., Gupta, P., Hallinan, S., Gao, L., et al. (2023). *Self-Refine: Iterative Refinement with Self-Feedback*. Advances in Neural Information Processing Systems (NeurIPS 2023), 36, 46534–46594. [doi:10.52202/075280-2019](https://doi.org/10.52202/075280-2019).
+
+### Companion Software & Dataset Release
+20. Kahraman, O. (2026). *AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance* (Version 1.0.1). Zenodo. [doi:10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316). ORCID: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562). [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU).
 
 ```bibtex
 @software{kahraman2026aiacteu,

@@ -36,6 +36,169 @@ const rubric = [
   },
 ];
 
+const literatureGroups = [
+  {
+    category: "Normen, Gesetze & Standards",
+    items: [
+      {
+        cite: "European Parliament & Council (2024)",
+        title: "Regulation (EU) 2024/1689 (Artificial Intelligence Act)",
+        venue: "Official Journal of the European Union",
+        label: "EUR-Lex",
+        url: "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      },
+      {
+        cite: "NIST (2023)",
+        title: "Artificial Intelligence Risk Management Framework (AI RMF 1.0)",
+        venue: "NIST AI 100-1",
+        label: "10.6028/NIST.AI.100-1",
+        url: "https://doi.org/10.6028/NIST.AI.100-1",
+      },
+      {
+        cite: "NIST (2024)",
+        title: "AI RMF: Generative Artificial Intelligence Profile",
+        venue: "NIST AI 600-1",
+        label: "10.6028/NIST.AI.600-1",
+        url: "https://doi.org/10.6028/NIST.AI.600-1",
+      },
+      {
+        cite: "ISO/IEC (2023)",
+        title: "ISO/IEC 42001:2023 — Information technology — AI management system",
+        venue: "International Organization for Standardization",
+        label: "Standard",
+        url: null,
+      },
+    ],
+  },
+  {
+    category: "EU AI Act Governance, Risikoklassifizierung & Dokumentation",
+    items: [
+      {
+        cite: "Veale & Zuiderveen Borgesius (2021)",
+        title: "Demystifying the Draft EU Artificial Intelligence Act",
+        venue: "Computer Law Review International, 22(4), 97–112",
+        label: "10.9785/cri-2021-220402",
+        url: "https://doi.org/10.9785/cri-2021-220402",
+      },
+      {
+        cite: "Mökander et al. (2022)",
+        title: "Conformity Assessments and Post-market Monitoring: Auditing in the Proposed EU AI Regulation",
+        venue: "Minds and Machines, 32(2), 241–268",
+        label: "10.1007/s11023-021-09577-4",
+        url: "https://doi.org/10.1007/s11023-021-09577-4",
+      },
+      {
+        cite: "Laux, Wachter & Mittelstadt (2024)",
+        title: "Trustworthy artificial intelligence and the EU AI Act: Conflation of trustworthiness and risk",
+        venue: "Regulation & Governance, 18(1), 3–32",
+        label: "10.1111/rego.12512",
+        url: "https://doi.org/10.1111/rego.12512",
+      },
+      {
+        cite: "Novelli et al. (2024)",
+        title: "Taking AI risks seriously: a new assessment model for the AI Act",
+        venue: "AI & Society, 39(5), 2493–2497",
+        label: "10.1007/s00146-023-01723-z",
+        url: "https://doi.org/10.1007/s00146-023-01723-z",
+      },
+      {
+        cite: "Hacker, Engel & Mauer (2023)",
+        title: "Regulating ChatGPT and other Large Generative AI Models",
+        venue: "ACM FAccT '23, 1112–1123",
+        label: "10.1145/3593013.3594067",
+        url: "https://doi.org/10.1145/3593013.3594067",
+      },
+      {
+        cite: "Lu et al. (2024)",
+        title: "Responsible AI Pattern Catalogue: Best Practices for AI Governance and Engineering",
+        venue: "ACM Computing Surveys, 56(7)",
+        label: "10.1145/3626234",
+        url: "https://doi.org/10.1145/3626234",
+      },
+      {
+        cite: "Mitchell et al. (2019)",
+        title: "Model Cards for Model Reporting",
+        venue: "ACM FAT* '19, 220–229",
+        label: "10.1145/3287560.3287596",
+        url: "https://doi.org/10.1145/3287560.3287596",
+      },
+      {
+        cite: "Gebru et al. (2021)",
+        title: "Datasheets for Datasets",
+        venue: "Communications of the ACM, 64(12), 86–92",
+        label: "10.1145/3458723",
+        url: "https://doi.org/10.1145/3458723",
+      },
+    ],
+  },
+  {
+    category: "Legal-NLP Benchmarking & Halluzinationsrisiken",
+    items: [
+      {
+        cite: "Guha et al. (2023)",
+        title: "LegalBench: A Collaboratively Built Benchmark for Measuring Legal Reasoning in LLMs",
+        venue: "NeurIPS 2023, 36, 44123–44279",
+        label: "10.52202/075280-1915",
+        url: "https://doi.org/10.52202/075280-1915",
+      },
+      {
+        cite: "Dahl, Magesh, Suzgun & Ho (2024)",
+        title: "Large Legal Fictions: Profiling Legal Hallucinations in Large Language Models",
+        venue: "Journal of Legal Analysis, 16(1), 64–93",
+        label: "10.1093/jla/laae003",
+        url: "https://doi.org/10.1093/jla/laae003",
+      },
+    ],
+  },
+  {
+    category: "Prompting-Strategien, RAG & Agentic Self-Verification",
+    items: [
+      {
+        cite: "Lewis et al. (2020)",
+        title: "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        venue: "NeurIPS 2020, 33, 9459–9474",
+        label: "arXiv:2005.11401",
+        url: "https://arxiv.org/abs/2005.11401",
+      },
+      {
+        cite: "Wei et al. (2022)",
+        title: "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+        venue: "NeurIPS 2022, 35, 24824–24837",
+        label: "10.52202/068431-1800",
+        url: "https://doi.org/10.52202/068431-1800",
+      },
+      {
+        cite: "Yao et al. (2023)",
+        title: "ReAct: Synergizing Reasoning and Acting in Language Models",
+        venue: "ICLR 2023 / arXiv:2210.03629",
+        label: "arXiv:2210.03629",
+        url: "https://arxiv.org/abs/2210.03629",
+      },
+      {
+        cite: "Shinn et al. (2023)",
+        title: "Reflexion: Language Agents with Verbal Reinforcement Learning",
+        venue: "NeurIPS 2023 / arXiv:2303.11366",
+        label: "arXiv:2303.11366",
+        url: "https://arxiv.org/abs/2303.11366",
+      },
+      {
+        cite: "Madaan et al. (2023)",
+        title: "Self-Refine: Iterative Refinement with Self-Feedback",
+        venue: "NeurIPS 2023, 36, 46534–46594",
+        label: "10.52202/075280-2019",
+        url: "https://doi.org/10.52202/075280-2019",
+      },
+      {
+        cite: "Kahraman (2026)",
+        title: "AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance",
+        venue: "Zenodo (Version 1.0.1, MIT License)",
+        label: "10.5281/zenodo.25471316",
+        url: "https://doi.org/10.5281/zenodo.25471316",
+      },
+    ],
+  },
+];
+
 const bibtex = `@software{kahraman2026aiacteu,
   author       = {Kahraman, Orhan},
   title        = {{AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance}},
@@ -96,6 +259,14 @@ export default function ForschungPage() {
             className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
           >
             Baseline Report ↗
+          </a>
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/references.bib"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="rounded-full border border-border bg-surface px-4 py-2 font-medium text-foreground transition-colors hover:bg-surface-hover"
+          >
+            Literatur (references.bib) ↗
           </a>
           <a
             href="https://doi.org/10.5281/zenodo.25471316"
@@ -183,6 +354,63 @@ export default function ForschungPage() {
         </div>
       </section>
 
+      {/* Literatur & Stand der Forschung */}
+      <section className="border-b border-border py-12">
+        <div className="flex flex-wrap items-baseline justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-semibold tracking-tight text-foreground">
+              Literatur &amp; Stand der Forschung (20 geprüfte Referenzen)
+            </h2>
+            <p className="mt-1 text-sm text-muted">
+              Alle DOIs, arXiv-IDs und EUR-Lex-Links wurden live über OpenAlex, arXiv und EUR-Lex verifiziert.
+            </p>
+          </div>
+          <a
+            href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/references.bib"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-mono text-xs font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+          >
+            references.bib (BibTeX) ↗
+          </a>
+        </div>
+        <div className="mt-6 space-y-6">
+          {literatureGroups.map((group) => (
+            <div key={group.category} className="space-y-2.5">
+              <h3 className="font-mono text-xs font-semibold uppercase tracking-wide text-muted">
+                {group.category}
+              </h3>
+              <ul className="divide-y divide-border rounded-lg border border-border bg-surface">
+                {group.items.map((item) => (
+                  <li
+                    key={item.title}
+                    className="flex flex-col gap-1 px-4 py-3 text-sm sm:flex-row sm:items-baseline sm:justify-between sm:gap-4"
+                  >
+                    <div className="min-w-0">
+                      <span className="font-medium text-foreground">{item.cite}</span>
+                      <span className="text-muted"> — {item.title}. </span>
+                      <span className="text-xs text-muted">{item.venue}.</span>
+                    </div>
+                    {item.url ? (
+                      <a
+                        href={item.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="shrink-0 font-mono text-[11px] font-medium text-foreground underline decoration-border underline-offset-2 hover:decoration-foreground"
+                      >
+                        {item.label} ↗
+                      </a>
+                    ) : (
+                      <span className="shrink-0 font-mono text-[11px] text-muted">{item.label}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+      </section>
+
       {/* Akademischer Kontext & Zitieren */}
       <section className="py-12">
         <h2 className="text-xl font-semibold tracking-tight text-foreground">
@@ -265,6 +493,16 @@ export default function ForschungPage() {
                   className="hover:text-foreground hover:underline"
                 >
                   RESEARCH_METHODOLOGY.md ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/OrhanHero/AIActEU/blob/GoogleAntigravityIDE/docs/references.bib"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground hover:underline"
+                >
+                  Literaturverzeichnis (references.bib) ↗
                 </a>
               </li>
               <li>

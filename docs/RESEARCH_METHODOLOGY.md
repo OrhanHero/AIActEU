@@ -3,6 +3,7 @@
 **Project**: AIActEU ([aiacteu.de](https://aiacteu.de) · [github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU))  
 **Author**: Orhan Kahraman (B.A. Business Administration – Taxation / *Steuerberatung*, 5th Semester, IU International University of Applied Sciences)  
 **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562)  
+**DOI**: [10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316) · **Bibliography**: [`docs/references.bib`](./references.bib)  
 **Academic Contact**: [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org)  
 **Last Updated**: 2026-12-21  
 

@@ -1,9 +1,9 @@
 # OpenAI Codex for Open Source – Maintainer Grant Proposal (Archive)
 
 **Project**: AIActEU ([https://github.com/OrhanHero/AIActEU](https://github.com/OrhanHero/AIActEU) · [https://aiacteu.de](https://aiacteu.de))  
-**Author & Maintainer**: Orhan Kahraman (`OrhanHero` · [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) / [info@aiacteu.de](mailto:info@aiacteu.de))  
+**Author & Maintainer**: Orhan Kahraman (`OrhanHero` · [orhan.kahraman@iu-study.org](mailto:orhan.kahraman@iu-study.org) / [info@aiacteu.de](mailto:info@aiacteu.de)) · **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562) · **DOI**: [10.5281/zenodo.25471316](https://doi.org/10.5281/zenodo.25471316)  
 **Academic Context**: B.A. Business Administration (Taxation / *Steuerberatung*, 5th Semester), IU International University of Applied Sciences  
-**Related Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](./RESEARCH_METHODOLOGY.md)  
+**Related Research Methodology**: [`docs/RESEARCH_METHODOLOGY.md`](./RESEARCH_METHODOLOGY.md) · [`docs/references.bib`](./references.bib)  
 **Target Grant (Initial Proposal)**: 6 Months ChatGPT Pro (Codex Access) + OpenAI API Credits ($2,500 – $5,000)  
 **Original Draft Date**: September 2026 *(Metadata updated December 2026)*  
 
