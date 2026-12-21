@@ -5,11 +5,12 @@
 [![EU AI Act](https://img.shields.io/badge/Regulation-EU%202024%2F1689-1d4ed8.svg)](https://eur-lex.europa.eu/eli/reg/2024/1689/oj)
 [![Live Platform](https://img.shields.io/badge/Platform-aiacteu.de-0ea5e9.svg)](https://aiacteu.de)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--6323--3562-A6CE39.svg)](https://orcid.org/0009-0004-6323-3562)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Preprint-00CCBB.svg)](https://www.researchgate.net/publication/419630584_Operationalizing_the_EU_AI_Act_Regulation_EU_20241689_in_SMEs_and_Tax_Advisory_Practices_A_Deterministic_Baseline_and_Evaluation_Framework_for_Agentic_LLM_Workflows)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25471316.svg)](https://doi.org/10.5281/zenodo.25471316)
 
 An open-source **applied research prototype, compliance engine, and regulatory intelligence platform** investigating the practical implementation and methodical evaluation of the **European Union Artificial Intelligence Act (Regulation (EU) 2024/1689)** and agentic LLM workflows in small and medium-sized enterprises (SMEs / KMU) as well as tax and management advisory practices.
 
-> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`PDF`](docs/AIActEU_Working_Paper_v1.0.pdf) / [`MD`](docs/WORKING_PAPER.md) · **One-Page Exposé (DE)**: [`PDF`](docs/AIActEU_Research_Expose_v1.0.pdf) · **Dataset (32 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
+> **Live Platform**: [aiacteu.de](https://aiacteu.de) · **Research Explorer**: [aiacteu.de/forschung](https://aiacteu.de/forschung) · **Working Paper**: [`PDF`](docs/AIActEU_Working_Paper_v1.0.pdf) / [`MD`](docs/WORKING_PAPER.md) / [ResearchGate](https://www.researchgate.net/publication/419630584_Operationalizing_the_EU_AI_Act_Regulation_EU_20241689_in_SMEs_and_Tax_Advisory_Practices_A_Deterministic_Baseline_and_Evaluation_Framework_for_Agentic_LLM_Workflows) · **One-Page Exposé (DE)**: [`PDF`](docs/AIActEU_Research_Expose_v1.0.pdf) · **Dataset (32 Cases)**: [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) · **Citation**: [`CITATION.cff`](CITATION.cff)
 
 ## Research Artifacts
 
@@ -20,7 +21,8 @@ An open-source **applied research prototype, compliance engine, and regulatory i
 | **Benchmark Dataset (v1.0.0)** | [`benchmarks/sme_compliance_eval_v1.json`](benchmarks/sme_compliance_eval_v1.json) | 32 anonymized SME, controlling & tax-advisory cases across 4 sectors, 4 risk tiers & Art. 6(3) derogation edge cases |
 | **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8594**, 4×4 confusion matrix |
 | **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 32 cases, confusion matrix, and 5 prompting strategies |
-| **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, `--unstructured` prose-only mode & optional OpenAI API adapter |
+| **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, case-specific RAG retrieval, genuine two-pass `agentic_verifier`, `--unstructured` prose mode, OpenAI + local `openai_compatible` adapter & McNemar comparison |
+| **ResearchGate Preprint** | [Preprint v1.0 ↗](https://www.researchgate.net/publication/419630584_Operationalizing_the_EU_AI_Act_Regulation_EU_20241689_in_SMEs_and_Tax_Advisory_Practices_A_Deterministic_Baseline_and_Evaluation_Framework_for_Agentic_LLM_Workflows) | Indexed Working Paper v1.0 linked to Zenodo DOI `10.5281/zenodo.25471316` with 31 auto-linked references ([Author Profile](https://www.researchgate.net/profile/Orhan-Kahraman-2)) |
 | **Verified Bibliography (35 Entries)** | [`docs/references.bib`](docs/references.bib) | International & German (DACH) peer-reviewed literature across EU AI Act governance, automated compliance benchmarks (2024–2026), tax advisory, controlling, Legal-NLP & RAG/agentic prompting |
 
 ---
@@ -125,12 +127,21 @@ aiact-check --run-sme-eval --output sme-eval-report.json
 aiact-check --run-benchmark --output docs/results/baseline_eval_v1.json --markdown-out docs/results/BASELINE_EVAL_REPORT.md
 ```
 
-Run the 32-case benchmark live against an OpenAI model in prose-only mode (`--unstructured`, requires `OPENAI_API_KEY`):
+Run the 32-case benchmark live against an OpenAI model, a **local OpenAI-compatible runtime** (Ollama, LM Studio, vLLM), or compare multiple runs with pairwise McNemar tests:
 
 ```bash
+# OpenAI API (requires OPENAI_API_KEY)
 export OPENAI_API_KEY="sk-..."
-python -m aiact.cli --run-benchmark --adapter openai --unstructured --strategy rag_grounded --model gpt-4o-mini --output results.json --markdown-out report.md
+python -m aiact.cli --run-benchmark --adapter openai --unstructured --strategy rag_grounded --model gpt-4o-mini --output results_openai.json --markdown-out report_openai.md
+
+# Local open-weight model via Ollama / LM Studio / vLLM (no cloud key needed)
+python -m aiact.cli --run-benchmark --adapter openai_compatible --base-url http://localhost:11434/v1 --unstructured --strategy agentic_verifier --model qwen2.5:14b --output results_local.json --markdown-out report_local.md
+
+# Compare two or more benchmark reports (summary table + McNemar chi2)
+python -m aiact.cli --compare docs/results/baseline_eval_v1.json results_local.json --output comparison.json --markdown-out comparison.md
 ```
+
+> **Note:** `--strategy agentic_verifier` executes **two genuine LLM calls per case** (Pass 1 draft → Pass 2 independent statutory check against Art. 5, Annex III, Art. 6(3), Art. 27, and Art. 50) and logs per-case latency, prompt/completion tokens, and `verifier_revision_rate`.
 
 Use the Python API directly:
 
@@ -187,7 +198,7 @@ npm run build
 ## Academic Context & Author
 
 * **Author & Maintainer**: Orhan Kahraman
-* **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562)
+* **ORCID**: [0009-0004-6323-3562](https://orcid.org/0009-0004-6323-3562) · **ResearchGate**: [Orhan Kahraman](https://www.researchgate.net/profile/Orhan-Kahraman-2)
 * **Role**: Undergraduate Student (B.A. Business Administration – Specialization: Taxation / *Steuerberatung*, 5th Semester) & Open-Source Developer
 * **Academic Affiliation**: IU International University of Applied Sciences (*IU Internationale Hochschule*)
 * **Research Field**: Business Administration (Taxation / *Steuerberatung*), Corporate Planning & Controlling (*Unternehmensplanung & Controlling*), Digital Business Models (*Digitale Geschäftsmodelle*), and EU AI Act & AI Regulation

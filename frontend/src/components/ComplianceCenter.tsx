@@ -27,6 +27,16 @@ const rules: ComplianceRule[] = [
     officialUrl: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689",
   },
   {
+    article: "Art. 6(3)–(4) & 49(2)",
+    title: "Ausnahmeprüfung für schmale Anhang-III-Hilfsaufgaben",
+    role: "provider",
+    deadline: "Vollgeltung ab 02.08.2027",
+    obligation:
+      "Systeme in Anhang-III-Bereichen gelten nicht als Hochrisiko, sofern sie ausschließlich eng begrenzte Verfahrens- oder Vorbereitungsaufgaben ohne wesentlichen Einfluss auf die Entscheidung erfüllen.",
+    documentation: "Schriftliche Begründung der Ausnahme (Art. 6(4)) sowie Registrierung in der EU-Datenbank (Art. 49(2)).",
+    officialUrl: "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R1689",
+  },
+  {
     article: "Art. 9–15",
     title: "Hochrisiko-KI-Systeme (Anhang III)",
     role: "provider",
@@ -120,7 +130,7 @@ export function ComplianceCenter() {
           href="/audit"
           className="inline-flex items-center gap-1.5 rounded-sm bg-primary px-4 py-2 font-mono text-xs font-semibold text-primary-foreground transition-colors hover:bg-primary/90"
         >
-          <span>Risiko-Klassifikator starten →</span>
+          <span>KMU-Selbstcheck &amp; AI-SBOM starten →</span>
         </Link>
       </div>
 

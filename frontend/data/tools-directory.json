@@ -1,5 +1,5 @@
 {
-  "_comment": "Anbieter- & Tools-Verzeichnis (PROJEKTPLAN.md Abschnitt 7 'TOOLS & RESOURCES DIRECTORY'). Reine Link-Directory (Name/URL/Beschreibung) im Gegensatz zu data/sources.json, das ausschließlich RSS-fähige News-/Blog-Quellen für die Ingestion-Pipeline listet. Top 10 je Domäne, ausgewählt nach Marktrelevanz zum Stand 10/2026. Vor Veröffentlichung stichprobenartig auf tote Links prüfen (siehe EDITORIAL_POLICY.md Abschnitt 5, vierteljährliche Quellenprüfung).",
+  "_comment": "Anbieter- & Tools-Verzeichnis (PROJEKTPLAN.md Abschnitt 7 'TOOLS & RESOURCES DIRECTORY'). Reine Link-Directory (Name/URL/Beschreibung) im Gegensatz zu data/sources.json, das ausschließlich RSS-fähige News-/Blog-Quellen für die Ingestion-Pipeline listet. Top 10 je Domäne, ausgewählt nach Marktrelevanz. Stand 12/2026. Vor Veröffentlichung stichprobenartig auf tote Links prüfen (siehe EDITORIAL_POLICY.md Abschnitt 5, vierteljährliche Quellenprüfung).",
   "domains": [
     {
       "slug": "llm-labs",

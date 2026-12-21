@@ -62,6 +62,15 @@ export default function UeberUnsPage() {
             className="text-primary hover:underline"
           >
             ORCID (0009-0004-6323-3562)
+          </a>
+          ,{" "}
+          <a
+            href="https://www.researchgate.net/profile/Orhan-Kahraman-2"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-primary hover:underline"
+          >
+            ResearchGate
           </a>{" "}
           und{" "}
           <a

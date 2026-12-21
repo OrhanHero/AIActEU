@@ -1,6 +1,12 @@
 {
-  "_comment": "Kuratierte Forschungspublikationen/Reports (keine RSS-News, siehe /publikationen). Auswahl: Umwelt-/Ressourcenfußabdruck von KI sowie allgemeinere, oft zitierte AI-Landscape-/Safety-Reports. Alle URLs manuell verifiziert, Stand 10/2026.",
+  "_comment": "Kuratierte Forschungspublikationen/Reports (keine RSS-News, siehe /publikationen). Auswahl: EU AI Act & KMU-Governance, Umwelt-/Ressourcenfußabdruck von KI sowie AI-Landscape-/Safety-Reports. Alle URLs verifiziert, Stand 12/2026.",
   "topics": [
+    {
+      "slug": "eu-ai-act-governance",
+      "emoji": "⚖️",
+      "title": "EU AI Act & KMU-Governance",
+      "description": "Primärrecht, internationale Standards und aktuelle Compliance-Benchmarks (2024–2026)."
+    },
     {
       "slug": "umwelt-ressourcen",
       "emoji": "🌍",
@@ -21,6 +27,46 @@
     }
   ],
   "publications": [
+    {
+      "title": "Verordnung (EU) 2024/1689 über künstliche Intelligenz (EU AI Act)",
+      "authors": "Europäisches Parlament und Rat der Europäischen Union",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "publishedDate": "2024-07-12",
+      "topic": "eu-ai-act-governance",
+      "summary": "Verbindlicher europäischer Rechtsrahmen für KI-Systeme mit horizontalen Risikoklassen (Art. 5, Anhang III, Art. 6(3), Art. 50), Betreiber- und Anbieterpflichten (Art. 9–15, 26–27), GPAI-Vorgaben (Art. 51–55) sowie gestaffelten Übergangsfristen (Art. 111) bis 2027."
+    },
+    {
+      "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1)",
+      "authors": "National Institute of Standards and Technology (NIST)",
+      "url": "https://doi.org/10.6028/NIST.AI.600-1",
+      "publishedDate": "2024-07-26",
+      "topic": "eu-ai-act-governance",
+      "summary": "Ergänzendes Risikomanagement-Profil zum NIST AI RMF 1.0 speziell für generative KI-Systeme. Definiert Risiken wie Halluzinationen, Datenherkunft, Informationsintegrität und konkrete Maßnahmen für Governance, Messung und Steuerung."
+    },
+    {
+      "title": "COMPL-AI Framework: A Technical Interpretation and LLM Benchmarking Suite for the EU Artificial Intelligence Act",
+      "authors": "Guldimann, P., Spiridonov, A., Staab, R., Jovanović, N. M., Vero, M., Vechev, V. et al. — ETH Zürich / LatticeFlow / INSAIT",
+      "url": "https://arxiv.org/abs/2410.07959",
+      "publishedDate": "2024-10-10",
+      "topic": "eu-ai-act-governance",
+      "summary": "Erste umfassende technische Übersetzung der EU-AI-Act-Anforderungen in messbare Evaluierungs-Benchmarks für General-Purpose-AI-Modelle entlang technischer Robustheit, Fairness, Sicherheit und Transparenz."
+    },
+    {
+      "title": "AIReg-Bench: Benchmarking Language Models That Assess AI Regulation Compliance",
+      "authors": "Marino, B., Hunter, R., Schnabl, C., Jamali, Z., Kalpakos, M. E., Kashyap, M. et al.",
+      "url": "https://arxiv.org/abs/2510.01474",
+      "publishedDate": "2025-10-02",
+      "topic": "eu-ai-act-governance",
+      "summary": "Evaluiert Sprachmodelle direkt bei der Prüfung technischer Dokumentationsauszüge gegen Anforderungen der KI-Regulierung anhand von 120 annotierten Fällen und misst Erkennungsqualität für Compliance-Verstöße."
+    },
+    {
+      "title": "Operationalizing the EU AI Act (Regulation (EU) 2024/1689) in SMEs and Tax Advisory Practices: A Deterministic Baseline and Evaluation Framework for Agentic LLM Workflows",
+      "authors": "Kahraman, O. — IU Internationale Hochschule / AIActEU",
+      "url": "https://doi.org/10.5281/zenodo.25471316",
+      "publishedDate": "2026-12-21",
+      "topic": "eu-ai-act-governance",
+      "summary": "Open-Source-Working-Paper (v1.0, MIT) mit deterministischer EU-AI-Act-Klassifikations-Engine inkl. Art.-6(3)-Logik, anonymisiertem 32-Fälle-Benchmark für KMU und Steuerberatung sowie Phase-2-Evaluierungs-Harness für Cloud- und lokale OpenAI-kompatible LLMs."
+    },
     {
       "title": "Environmental Cost of Artificial Intelligence: Carbon, Water, and Land Footprints",
       "authors": "Aczel, M., Chamanara, S., Matin, M., Farsi, A., Marwala, T., Madani, K. — UNU-INWEH",

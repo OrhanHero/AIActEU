@@ -1,5 +1,5 @@
 {
-  "_comment": "Top-3-Benchmark-Plattformen lt. PROJEKTPLAN.md Abschnitt 7.3 'Benchmark & Evaluation Tools'. Auswahl nach Bekanntheit/Zitierhäufigkeit in der Community, Stand 10/2026. Reine Verzeichnis-Einträge, keine RSS-Quellen (Leaderboards ändern sich kontinuierlich, kein sinnvolles Feed-Format).",
+  "_comment": "Kuratiertes Verzeichnis führender Benchmark-Plattformen lt. PROJEKTPLAN.md Abschnitt 7.3 'Benchmark & Evaluation Tools'. Stand 12/2026. Reine Verzeichnis-Einträge, keine RSS-Quellen.",
   "benchmarks": [
     {
       "name": "LMArena (Chatbot Arena)",
@@ -24,6 +24,30 @@
       "description": "Holistische, mehrdimensionale Evaluation über viele Szenarien hinweg statt eines einzelnen Scores.",
       "misst": "Genauigkeit, Robustheit, Fairness, Bias, Toxizität, Effizienz – über zahlreiche Aufgaben und Modelle hinweg.",
       "updateFrequency": "Mehrmals jährlich (versionierte Releases)"
+    },
+    {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai",
+      "organization": "Artificial Analysis",
+      "description": "Unabhängige Vergleichsplattform für Sprachmodelle und API-Anbieter mit Fokus auf Qualität, Durchsatz, Latenz und Token-Preise.",
+      "misst": "Intelligence Index, Time to First Token (TTFT), Output-Geschwindigkeit (Tokens/s) und Kosten pro Million Tokens im Live-Vergleich.",
+      "updateFrequency": "Laufend (kontinuierliche Messläufe)"
+    },
+    {
+      "name": "COMPL-AI Framework",
+      "url": "https://arxiv.org/abs/2410.07959",
+      "organization": "ETH Zürich / LatticeFlow / INSAIT",
+      "description": "Erste technische Interpretations- und Benchmarking-Suite speziell für die GPAI-Anforderungen des EU AI Act (Verordnung (EU) 2024/1689).",
+      "misst": "Technische Robustheit, Cybersecurity, Fairness, Datenschutz und Transparenz von Foundation-Modellen entlang der EU-AI-Act-Kriterien.",
+      "updateFrequency": "Versionierte Research-Releases"
+    },
+    {
+      "name": "AIActEU SME Benchmark (v1.0)",
+      "url": "https://aiacteu.de/forschung",
+      "organization": "Orhan Kahraman / AIActEU",
+      "description": "Offener 32-Fälle-Benchmark für KMU, Controlling und Steuer-/Unternehmensberatung inklusive Art.-6(3)-Ausnahmefällen und lokalem/Cloud-Adapter.",
+      "misst": "Risikoklassen-Accuracy, Macro-F1, Artikel-Containment, Mean Article Jaccard, Latenz/Token-Telemetrie und paarweiser McNemar-Test.",
+      "updateFrequency": "Versionierte Open-Source-Releases (MIT)"
     }
   ]
 }

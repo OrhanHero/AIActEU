@@ -675,6 +675,15 @@ export default function ForschungPage() {
               >
                 ORCID: 0009-0004-6323-3562 ↗
               </a>
+              <span className="mx-2 text-muted">·</span>
+              <a
+                href="https://www.researchgate.net/profile/Orhan-Kahraman-2"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono text-xs font-medium text-foreground underline decoration-border underline-offset-4 hover:decoration-foreground"
+              >
+                ResearchGate ↗
+              </a>
             </p>
             <p>
               <a
@@ -710,6 +719,16 @@ export default function ForschungPage() {
                   className="hover:text-foreground hover:underline"
                 >
                   Working Paper v1.0 ↗
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.researchgate.net/publication/419630584_Operationalizing_the_EU_AI_Act_Regulation_EU_20241689_in_SMEs_and_Tax_Advisory_Practices_A_Deterministic_Baseline_and_Evaluation_Framework_for_Agentic_LLM_Workflows"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-foreground hover:underline"
+                >
+                  Working Paper Preprint (ResearchGate) ↗
                 </a>
               </li>
               <li>
