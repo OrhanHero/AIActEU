@@ -37,8 +37,8 @@ export type RelatedLink = {
 export const articles: Article[] = [
   {
     "slug": "anthropic-bremst-claude-us-senat-chip-exportkontrollen-gemini-helium-gpt-live-1-2-meta-muse-glimmer",
-    "title": "Anthropic bremst Claude aus Sicherheitsgründen – US-Senat verschärft Chip-Exportkontrollen, Google startet Gemini Helium & OpenAI stellt GPT-Live-1.2 vor",
-    "summary": "Jahresendspurt zwischen Sicherheitsbremsen, Geopolitik und neuen Modellgenerationen: Anthropic drosselt Claude angesichts eskalierender Sicherheitsdebatten, während der US-Senat neue Chip-Exportkontrollen verabschiedet und ein FAA-Whistleblower vor überhastetem KI-Einsatz in der US-Flugsicherung warnt – ein Lehrbuchfall für Hochrisiko-KI in kritischer Infrastruktur nach Anhang III des EU AI Act. Parallel dazu legen die Frontier-Labore nach: Google präsentiert ‚Gemini Helium‘, OpenAI startet ‚GPT-Live-1.2‘ mit Full-Duplex-Video sowie eine Studie zur Messbarkeit menschlicher Aufsicht (Art. 14), und Meta veröffentlicht mit ‚Muse Glimmer 1.5‘ ein neues offenes Coding-Modell.",
+    "title": "Anthropic drosselt Claude – neue Sicherheitsdebatte vor 2027",
+    "summary": "Anthropic schränkt Claude aus Sicherheitsgründen ein, während der US-Senat neue Chip-Exportkontrollen verabschiedet und ein FAA-Whistleblower vor unreifem KI-Einsatz in der Flugsicherung warnt. Gleichzeitig stellen Google (Gemini Helium), OpenAI (GPT-Live-1.2 & Human-Oversight-Studie) und Meta (Muse Glimmer 1.5) neue Modelle vor.",
     "categorySlug": "policy",
     "tags": [
       "Anthropic",

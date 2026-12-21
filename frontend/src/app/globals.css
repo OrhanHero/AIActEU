@@ -1,38 +1,38 @@
 @import "tailwindcss";
 
 :root,
-:root[data-theme="dark"] {
-  --background: #0b1020;
-  --foreground: #eef2ff;
-  --surface: #121a30;
-  --surface-hover: #182338;
-  --border: #24324d;
-  --border-subtle: #182338;
-  --primary: #4778ff;
-  --primary-foreground: #ffffff;
-  --cyan: #35d5f2;
-  --accent: #f4b942;
-  --muted: #94a3b8;
-  --muted-light: #64748b;
-  --status-ok: #34d399;
-  --status-warn: #f4b942;
-}
-
 :root[data-theme="light"] {
-  --background: #f8fafc;
-  --foreground: #0b1020;
+  --background: #faf9f7;
+  --foreground: #141413;
   --surface: #ffffff;
-  --surface-hover: #f1f5f9;
-  --border: #dce3ee;
-  --border-subtle: #e9eef5;
-  --primary: #2554d4;
-  --primary-foreground: #ffffff;
-  --cyan: #0284c7;
+  --surface-hover: #f3f1ec;
+  --border: #e6e3dc;
+  --border-subtle: #efede8;
+  --primary: #141413;
+  --primary-foreground: #faf9f7;
+  --cyan: #1e40af;
   --accent: #b45309;
-  --muted: #475569;
-  --muted-light: #64748b;
+  --muted: #5e5d59;
+  --muted-light: #8a8882;
   --status-ok: #15803d;
   --status-warn: #b45309;
+}
+
+:root[data-theme="dark"] {
+  --background: #111110;
+  --foreground: #f2f1ed;
+  --surface: #191918;
+  --surface-hover: #222220;
+  --border: #2a2a27;
+  --border-subtle: #20201e;
+  --primary: #f2f1ed;
+  --primary-foreground: #111110;
+  --cyan: #93c5fd;
+  --accent: #f59e0b;
+  --muted: #9e9d96;
+  --muted-light: #71706b;
+  --status-ok: #34d399;
+  --status-warn: #fbbf24;
 }
 
 @theme inline {
@@ -47,8 +47,8 @@
   --color-cyan: var(--cyan);
   --color-accent: var(--accent);
   --color-muted: var(--muted);
-  --font-sans: var(--font-sans), system-ui, sans-serif;
-  --font-serif: var(--font-sans), system-ui, sans-serif;
+  --font-sans: var(--font-sans), system-ui, -apple-system, sans-serif;
+  --font-serif: var(--font-sans), system-ui, -apple-system, sans-serif;
   --font-mono: var(--font-mono), ui-monospace, monospace;
 }
 
@@ -77,14 +77,14 @@ body {
 
 ::-webkit-scrollbar-thumb {
   background: var(--border);
-  border-radius: 2px;
+  border-radius: 9999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--primary);
+  background: var(--muted);
 }
 
-/* Editorial & Institutional Rules */
+/* Subtle Editorial Hairlines */
 .hairline-border {
   border: 1px solid var(--border);
 }
@@ -98,5 +98,5 @@ body {
 }
 
 .editorial-rule {
-  border-top: 2px solid var(--primary);
+  border-top: 1px solid var(--border);
 }

@@ -8,11 +8,11 @@ import { ArticleCard } from "./ArticleCard";
 type StreamId = "all" | "policy" | "models" | "safety" | "research";
 
 const streams: { id: StreamId; label: string; slugs?: string[] }[] = [
-  { id: "all", label: "Alle Briefings" },
-  { id: "policy", label: "Regulierung & EU", slugs: ["policy", "breaking-news"] },
-  { id: "models", label: "Neue KI-Modelle", slugs: ["models", "multimodal", "coding"] },
-  { id: "safety", label: "Safety & Governance", slugs: ["safety", "security"] },
-  { id: "research", label: "Forschung & Hardware", slugs: ["research", "hardware", "open-source"] },
+  { id: "all", label: "Alle" },
+  { id: "policy", label: "Regulierung", slugs: ["policy", "breaking-news"] },
+  { id: "models", label: "Modelle", slugs: ["models", "multimodal", "coding"] },
+  { id: "safety", label: "Sicherheit", slugs: ["safety", "security"] },
+  { id: "research", label: "Forschung", slugs: ["research", "hardware", "open-source"] },
 ];
 
 export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
@@ -23,26 +23,30 @@ export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
     ? articles.filter((a) => currentStream.slugs!.includes(a.categorySlug))
     : articles;
 
-  const visible = filtered.slice(0, 4);
+  const visible = filtered.slice(0, 6);
 
   return (
-    <section id="intelligence-dashboard" className="scroll-mt-20">
-      <div className="mb-5 flex flex-wrap items-end justify-between gap-4 border-b border-border pb-3">
+    <section id="aktuelles" className="scroll-mt-24">
+      <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <span className="font-mono text-[10px] font-bold uppercase tracking-[0.14em] text-cyan">
-            Intelligence-Dashboard
-          </span>
-          <h2 className="font-serif-heading mt-0.5 text-2xl font-bold tracking-tight text-foreground">
-            Aktuelle Entwicklungen nach Sektor
+          <h2 className="text-2xl font-semibold tracking-tight text-foreground sm:text-3xl">
+            Aktuelle Beiträge
           </h2>
+          <p className="mt-1.5 text-sm text-muted">
+            Kuratierte Entwicklungen aus Primärquellen, Forschung und europäischer Regulierung.
+          </p>
         </div>
-        <Link href="/kategorien" className="font-mono text-xs font-semibold text-primary hover:underline">
-          Alle 12 Themenfelder →
+        <Link href="/kategorien" className="text-sm font-medium text-foreground hover:text-cyan">
+          Alle Themenfelder →
         </Link>
       </div>
 
-      {/* Filter Tabs */}
-      <div role="tablist" aria-label="Intelligence-Sektoren" className="mb-6 flex flex-wrap gap-2">
+      {/* Calm Underline Filter Tabs */}
+      <div
+        role="tablist"
+        aria-label="Beitragsfilter"
+        className="mb-10 flex flex-wrap gap-6 border-b border-border"
+      >
         {streams.map((stream) => {
           const active = activeStream === stream.id;
           return (
@@ -52,10 +56,10 @@ export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
               type="button"
               aria-selected={active}
               onClick={() => setActiveStream(stream.id)}
-              className={`rounded-sm border px-3 py-1.5 font-mono text-xs transition-colors ${
+              className={`-mb-px border-b-2 pb-3 text-sm transition-colors ${
                 active
-                  ? "border-cyan bg-cyan/10 font-semibold text-cyan"
-                  : "border-border bg-surface text-muted hover:border-foreground/40 hover:text-foreground"
+                  ? "border-foreground font-medium text-foreground"
+                  : "border-transparent text-muted hover:text-foreground"
               }`}
             >
               {stream.label}
@@ -65,11 +69,9 @@ export function IntelligenceDashboard({ articles }: { articles: Article[] }) {
       </div>
 
       {visible.length === 0 ? (
-        <p className="rounded-sm border border-border bg-surface p-6 text-sm text-muted">
-          Keine aktuellen Meldungen in diesem Sektor.
-        </p>
+        <p className="py-8 text-sm text-muted">Keine aktuellen Beiträge in dieser Rubrik.</p>
       ) : (
-        <div className="grid gap-5 sm:grid-cols-2">
+        <div className="grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
           {visible.map((article) => (
             <ArticleCard key={article.slug} article={article} />
           ))}

@@ -16,13 +16,13 @@ const inter = Inter({
 const ibmPlexMono = IBM_Plex_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["400", "500", "600"],
   display: "swap",
 });
 
-const title = "AIActEU – European AI Intelligence & Governance";
+const title = "AIActEU – Europäische KI-Forschung & EU AI Act Compliance";
 const description =
-  "Europäische Informations- und Compliance-Plattform für künstliche Intelligenz, EU AI Act (EU 2024/1689), Forschung und Benchmarks.";
+  "Unabhängige Analysen zum EU AI Act (EU 2024/1689), KI-Forschung, Benchmarks und offene Compliance-Werkzeuge für KMU und Kanzleien.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "de_DE",
-    siteName: "AIActEU · European AI Intelligence",
+    siteName: "AIActEU",
     title,
     description,
   },
@@ -57,9 +57,9 @@ export default function RootLayout({
     >
       <head>
         <script
-          // Primärer Designmodus: Dark Mode (Midnight Navy), sofern Nutzer nicht explizit Light gewählt hat.
+          // Primärer Designmodus: Warmes Hell-Design (Light Mode), sofern Nutzer nicht explizit Dark gewählt hat.
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="light"?"light":"dark");}catch(e){document.documentElement.setAttribute("data-theme","dark");}`,
+            __html: `try{var t=localStorage.getItem("theme");document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(e){document.documentElement.setAttribute("data-theme","light");}`,
           }}
         />
       </head>

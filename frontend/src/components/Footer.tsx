@@ -2,93 +2,51 @@
 
 import Link from "next/link";
 import { LogoMark } from "./Header";
-import { AiGeneratedLabel } from "./AiGeneratedLabel";
 import { useLanguage } from "@/context/LanguageContext";
 
 const socialLinks = [
-  { label: "TikTok", href: "https://www.tiktok.com/@aiacteu" },
-  { label: "YouTube", href: "https://www.youtube.com/@AIActEU" },
-  { label: "X (Twitter)", href: "https://x.com/AIActEUR" },
   { label: "GitHub", href: "https://github.com/OrhanHero/AIActEU" },
+  { label: "YouTube", href: "https://www.youtube.com/@AIActEU" },
+  { label: "X", href: "https://x.com/AIActEUR" },
+  { label: "TikTok", href: "https://www.tiktok.com/@aiacteu" },
 ];
 
 export function Footer() {
   const { t } = useLanguage();
 
   return (
-    <footer className="mt-20 border-t-2 border-foreground bg-surface text-sm text-muted">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:px-8">
-        <div className="flex flex-col gap-3 lg:col-span-4">
+    <footer className="mt-24 border-t border-border bg-surface text-sm text-muted">
+      <div className="mx-auto grid max-w-6xl gap-10 px-5 py-14 sm:px-8 lg:grid-cols-12">
+        <div className="flex flex-col gap-3 lg:col-span-5">
           <Link href="/" className="flex items-center gap-2.5">
-            <LogoMark className="h-7 w-7" />
-            <span className="font-serif-heading text-xl font-bold tracking-tight text-foreground">
-              AIActEU
-            </span>
+            <LogoMark className="h-6 w-6" />
+            <span className="text-base font-semibold tracking-tight text-foreground">AIActEU</span>
           </Link>
-          <p className="text-xs leading-relaxed text-muted">{t("footerText")}</p>
-          <p className="mt-1 font-mono text-[11px] text-muted">
-            Open-Source Governance:{" "}
-            <a
-              href="https://github.com/OrhanHero/AIActEU"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-foreground underline decoration-border underline-offset-4 hover:decoration-primary"
-            >
-              github.com/OrhanHero/AIActEU
-            </a>
-          </p>
+          <p className="max-w-sm text-xs leading-relaxed text-muted">{t("footerText")}</p>
         </div>
 
         <div className="lg:col-span-2">
-          <h3 className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-widest text-foreground">
-            {t("footerLegal")}
-          </h3>
+          <h3 className="mb-3 text-xs font-semibold text-foreground">Plattform</h3>
           <ul className="flex flex-col gap-2 text-xs">
-            <li>
-              <Link href="/ueber-uns" className="transition-colors hover:text-foreground">
-                {t("navUeberUns")}
-              </Link>
-            </li>
-            <li>
-              <Link href="/compliance" className="transition-colors hover:text-foreground">
-                {t("complianceTitle")}
-              </Link>
-            </li>
-            <li>
-              <Link href="/impressum" className="transition-colors hover:text-foreground">
-                Impressum
-              </Link>
-            </li>
-            <li>
-              <Link href="/datenschutz" className="transition-colors hover:text-foreground">
-                Datenschutz
-              </Link>
-            </li>
+            <li><Link href="/compliance" className="hover:text-foreground">Compliance Center</Link></li>
+            <li><Link href="/verzeichnis" className="hover:text-foreground">Modell-Register</Link></li>
+            <li><Link href="/ki-analyse" className="hover:text-foreground">Benchmarks</Link></li>
+            <li><Link href="/audit" className="hover:text-foreground">Risiko-Klassifikator</Link></li>
           </ul>
         </div>
 
-        <div className="lg:col-span-4">
-          <h3 className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-widest text-foreground">
-            {t("footerRedaktion")}
-          </h3>
-          <p className="mb-3 text-xs leading-relaxed text-muted">{t("complianceDesc")}</p>
-          <div className="flex flex-wrap items-center gap-3">
-            <AiGeneratedLabel />
-            <a
-              href="https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-mono text-[11px] text-primary hover:underline"
-            >
-              EU-Leitfaden ↗
-            </a>
-          </div>
+        <div className="lg:col-span-3">
+          <h3 className="mb-3 text-xs font-semibold text-foreground">{t("footerLegal")}</h3>
+          <ul className="flex flex-col gap-2 text-xs">
+            <li><Link href="/ueber-uns" className="hover:text-foreground">{t("navUeberUns")}</Link></li>
+            <li><Link href="/quellen" className="hover:text-foreground">Quellenverzeichnis</Link></li>
+            <li><Link href="/impressum" className="hover:text-foreground">Impressum</Link></li>
+            <li><Link href="/datenschutz" className="hover:text-foreground">Datenschutz</Link></li>
+          </ul>
         </div>
 
         <div className="lg:col-span-2">
-          <h3 className="mb-3 font-mono text-[11px] font-semibold uppercase tracking-widest text-foreground">
-            Netzwerk
-          </h3>
+          <h3 className="mb-3 text-xs font-semibold text-foreground">Netzwerk</h3>
           <ul className="flex flex-col gap-2 text-xs">
             {socialLinks.map((social) => (
               <li key={social.href}>
@@ -96,10 +54,9 @@ export function Footer() {
                   href={social.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 transition-colors hover:text-foreground"
+                  className="hover:text-foreground"
                 >
-                  <span>{social.label}</span>
-                  <span className="text-[10px] text-muted">↗</span>
+                  {social.label} ↗
                 </a>
               </li>
             ))}
@@ -107,10 +64,10 @@ export function Footer() {
         </div>
       </div>
 
-      <div className="border-t border-border py-5 text-xs text-muted">
-        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
-          <span>© {new Date().getFullYear()} AIActEU · Europäischer KI- &amp; Governance-Informationsdienst</span>
-          <span className="font-mono text-[11px]">Verordnung (EU) 2024/1689</span>
+      <div className="border-t border-border/70 py-6 text-xs text-muted">
+        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-5 sm:px-8">
+          <span>© {new Date().getFullYear()} AIActEU · Europäische KI-Forschung &amp; Governance</span>
+          <span className="font-mono text-[11px]">Verordnung (EU) 2024/1689 · Art. 50 Transparenz</span>
         </div>
       </div>
     </footer>
