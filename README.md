@@ -20,7 +20,7 @@ An open-source **applied research prototype, compliance engine, and regulatory i
 | **Baseline Evaluation Report** | [`docs/results/BASELINE_EVAL_REPORT.md`](docs/results/BASELINE_EVAL_REPORT.md) | Deterministic rule-engine baseline: **100.00 % Accuracy**, **Macro-F1 1.0000**, **Mean Article Jaccard 0.8594**, 4×4 confusion matrix |
 | **Interactive Research Explorer** | [aiacteu.de/forschung](https://aiacteu.de/forschung) | Filterable web explorer for all 32 cases, confusion matrix, and 5 prompting strategies |
 | **Statistical Evaluation Engine** | [`aiact/benchmark.py`](aiact/benchmark.py) | Precision/Recall/Macro-F1, Jaccard article overlap, 5 prompting strategies, `--unstructured` prose-only mode & optional OpenAI API adapter |
-| **Verified Bibliography (20 Entries)** | [`docs/references.bib`](docs/references.bib) | Peer-reviewed EU AI Act, Legal-NLP, RAG/agentic prompting literature, and primary standards (all DOIs/arXiv IDs verified) |
+| **Verified Bibliography (30 Entries)** | [`docs/references.bib`](docs/references.bib) | International & German (DACH) peer-reviewed literature across EU AI Act governance, tax advisory, controlling, Legal-NLP & RAG/agentic prompting |
 
 ---
 

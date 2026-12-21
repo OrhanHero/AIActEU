@@ -188,6 +188,86 @@ const literatureGroups = [
         label: "10.52202/075280-2019",
         url: "https://doi.org/10.52202/075280-2019",
       },
+    ],
+  },
+  {
+    category: "Steuerberatung, Controlling & KI-Governance (DACH, 2025–2026)",
+    items: [
+      {
+        cite: "Santelmann (2026)",
+        title: "Governance für KI-Agenten: Eine risikobasierte Perspektive für Transparenz und Nachvollziehbarkeit",
+        venue: "HMD Praxis der Wirtschaftsinformatik, 63(5), 1286–1300",
+        label: "10.1365/s40702-026-01311-x",
+        url: "https://doi.org/10.1365/s40702-026-01311-x",
+      },
+      {
+        cite: "Herting, Kühn & Jakobi (2026)",
+        title: "Algorithmische Analyse rechtlicher Qualitätskriterien für Art. 13 KI-VO",
+        venue: "Datenschutz und Datensicherheit (DuD), 50(5), 283–288",
+        label: "10.1007/s11623-026-2249-x",
+        url: "https://doi.org/10.1007/s11623-026-2249-x",
+      },
+      {
+        cite: "Bissantz, Mertens & Schrage (2026)",
+        title: "Künstliche Intelligenz in der Unternehmenssteuerung",
+        venue: "Wirtschaftsinformatik & Management, 1–11",
+        label: "10.1365/s35764-026-00619-z",
+        url: "https://doi.org/10.1365/s35764-026-00619-z",
+      },
+      {
+        cite: "Ellmann (2026)",
+        title: "Verantwortungsvoller KI-Einsatz in der Praxis: Frameworks, Tools und regulatorische Einbettung in 15 Anwendungsfeldern",
+        venue: "Informatik Spektrum, 49(4–6), 113–129",
+        label: "10.1007/s00287-026-01614-9",
+        url: "https://doi.org/10.1007/s00287-026-01614-9",
+      },
+      {
+        cite: "Ulbrich (2026)",
+        title: "Wenn KI widerspricht – braucht es noch Partner?",
+        venue: "Controlling & Management Review, 70(6), 50–55",
+        label: "10.1007/s12176-026-1584-y",
+        url: "https://doi.org/10.1007/s12176-026-1584-y",
+      },
+      {
+        cite: "Coester (2025)",
+        title: "Die Bedeutung der holistischen Transparenz für die Vertrauenswürdigkeit von KI",
+        venue: "Datenschutz und Datensicherheit (DuD), 49(1), 16–20",
+        label: "10.1007/s11623-024-2032-9",
+        url: "https://doi.org/10.1007/s11623-024-2032-9",
+      },
+      {
+        cite: "Bräutigam & Kirchhoff (2025)",
+        title: "KI: Generative Sprachmodelle im Steuerrecht – Konzepte, technologische Entwicklungen und Praxiseinblick",
+        venue: "FinanzRundschau (FR), 107(1), 17–23",
+        label: "10.9785/fr-2025-1070102",
+        url: "https://doi.org/10.9785/fr-2025-1070102",
+      },
+      {
+        cite: "Mellinghoff & Böhner (2025)",
+        title: "Auswirkungen der KI-Verordnung der EU (KI-VO) auf die Steuerberatung",
+        venue: "DER BETRIEB, 2025(26), 1572–1584",
+        label: "WISO / Fachzeitschrift",
+        url: null,
+      },
+      {
+        cite: "Leitner & Frenkenberger (2025)",
+        title: "ChatGPT und Co. im Finanzbereich: Nutzungsverhalten und Herausforderungen",
+        venue: "KoR, 2025(2), 69–75",
+        label: "WISO / Fachzeitschrift",
+        url: null,
+      },
+      {
+        cite: "Römermann & Gothmann (2025)",
+        title: "Zukunft der Steuerberatung – KI zwingt eine gesamte Branche zum Rollenwechsel",
+        venue: "DER BETRIEB, 2025(39), 2389–2394",
+        label: "WISO / Fachzeitschrift",
+        url: null,
+      },
+    ],
+  },
+  {
+    category: "Eigenes Forschungsartefakt",
+    items: [
       {
         cite: "Kahraman (2026)",
         title: "AIActEU: Empirical Evaluation Framework and 32-Case SME Benchmark for EU AI Act Compliance",
@@ -359,10 +439,10 @@ export default function ForschungPage() {
         <div className="flex flex-wrap items-baseline justify-between gap-3">
           <div>
             <h2 className="text-xl font-semibold tracking-tight text-foreground">
-              Literatur &amp; Stand der Forschung (20 geprüfte Referenzen)
+              Literatur &amp; Stand der Forschung (30 geprüfte Referenzen)
             </h2>
             <p className="mt-1 text-sm text-muted">
-              Alle DOIs, arXiv-IDs und EUR-Lex-Links wurden live über OpenAlex, arXiv und EUR-Lex verifiziert.
+              Verifiziert über OpenAlex, Crossref, arXiv, EUR-Lex sowie WISO/IU-Fachdatenbanken (inkl. DACH-Steuerberatung, Controlling &amp; KI-Governance).
             </p>
           </div>
           <a
