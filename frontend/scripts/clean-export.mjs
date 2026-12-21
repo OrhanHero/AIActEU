@@ -47,18 +47,24 @@ const after = await countFiles(OUT_DIR);
 console.log(`clean-export: ${before} → ${after} Dateien in out/ (Prefetch-.txt entfernt)`);
 
 // Automatischer Sync in das lokale Benutzer-Syncverzeichnis, falls vorhanden
+// WICHTIG: Erst Assets (_next, images, labels) kopieren, kurz warten, dann HTML-Dateien
+// überschreiben – verhindert temporäre 404-Cache-Treffer beim Live-Sync!
 const SYNC_DIR = "D:/Documents/AIActEU";
 try {
   const { cp, access, constants } = await import("node:fs/promises");
   await access(SYNC_DIR, constants.F_OK);
-  // Alte Dateien im Sync-Ordner bereinigen und aktuellen Stand spiegeln
-  const existing = await readdir(SYNC_DIR, { withFileTypes: true });
-  for (const entry of existing) {
-    if (entry.name.startsWith(".")) continue;
-    await rm(join(SYNC_DIR, entry.name), { recursive: true, force: true });
+  const outEntries = await readdir(OUT_DIR, { withFileTypes: true });
+  const assetEntries = outEntries.filter((e) => e.name === "_next" || e.name === "images" || e.name === "labels");
+  const otherEntries = outEntries.filter((e) => !assetEntries.includes(e));
+
+  for (const entry of assetEntries) {
+    await cp(join(OUT_DIR, entry.name), join(SYNC_DIR, entry.name), { recursive: true, force: true });
   }
-  await cp(OUT_DIR, SYNC_DIR, { recursive: true, force: true });
-  console.log(`sync: Stand erfolgreich nach ${SYNC_DIR} gespiegelt.`);
+  await new Promise((r) => setTimeout(r, 3000));
+  for (const entry of otherEntries) {
+    await cp(join(OUT_DIR, entry.name), join(SYNC_DIR, entry.name), { recursive: true, force: true });
+  }
+  console.log(`sync: Stand assets-first erfolgreich nach ${SYNC_DIR} gespiegelt.`);
 } catch {
   // Verzeichnis nicht vorhanden (z. B. in GitHub Actions CI)
 }
